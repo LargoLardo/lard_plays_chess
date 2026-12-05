@@ -7,6 +7,15 @@ that one GPU forward pass serves many simulations.
 
 Values are in [-1, 1]. ``W[i]`` on a node accumulates values from the point of
 view of the player to move at that node, i.e. the player choosing child ``i``.
+
+Recurrent networks can think for longer on the positions that matter. With
+``deep_loops`` set, leaves are evaluated cheaply (``leaf_loops`` passes) and
+the root, plus any node that reaches ``refine_visits`` visits, is evaluated
+again at ``deep_loops`` passes. The deep result replaces the node's move
+priors, so it steers which moves get explored; the node's value is left as
+the search has already used it. Deep evaluations ride along with the next
+batch of leaves, so they cost a few extra passes over a handful of positions
+rather than a network call of their own.
 """
 from __future__ import annotations
 
@@ -38,10 +47,14 @@ class SearchConfig:
     dirichlet_eps: float = 0.0
     # stop early when the runner-up can no longer catch up in the time left
     smart_pruning: bool = True
+    # recurrent nets only: passes through the core per evaluation
+    leaf_loops: int = 0     # new leaves; 0 = the evaluator's default
+    deep_loops: int = 0     # 0 = no deep evaluations
+    refine_visits: int = 0  # deep-evaluate nodes with this many visits; 0 = the root only
 
 
 class Node:
-    __slots__ = ("moves", "P", "N", "W", "VL", "children", "v", "terminal", "pending")
+    __slots__ = ("moves", "P", "N", "W", "VL", "children", "v", "terminal", "pending", "deep")
 
     def __init__(self) -> None:
         self.moves: list[chess.Move] | None = None  # None until expanded
@@ -50,6 +63,7 @@ class Node:
         self.v = 0.0  # network value for the side to move here
         self.terminal: float | None = None  # exact value for the side to move here
         self.pending: list[chess.Move] | None = None
+        self.deep = False  # priors come from a deep evaluation
 
     def expand(self, moves: list[chess.Move], priors: np.ndarray, v: float) -> None:
         n = len(moves)
@@ -103,6 +117,14 @@ class MCTS:
         self.evaluator = evaluator
         self.cfg = cfg or SearchConfig()
         self.rng = rng or np.random.default_rng()
+        cfg = self.cfg
+        if cfg.deep_loops:
+            leaf = cfg.leaf_loops or getattr(evaluator, "default_loops", 1)
+            if cfg.deep_loops <= leaf:
+                raise ValueError(f"deep_loops ({cfg.deep_loops}) must exceed the leaf depth ({leaf})")
+            if getattr(evaluator, "halt_tol", None) is not None:
+                raise ValueError("deep evaluations need fixed-depth leaves, not adaptive halting")
+            self._leaf_depth = leaf
         self.cache: dict = {}
         self.root: Node | None = None
         self._root_fen: str | None = None
@@ -133,30 +155,43 @@ class MCTS:
                 if node is None or node.moves is None:
                     node = None
                     break
+        deep = self.cfg.deep_loops > 0
         if node is None:
             node = Node()
             moves = list(board.legal_moves)
-            priors, v = self._evaluate_single(board, moves)
+            priors, v, node_deep = self._evaluate_single(board, moves, deep)
             node.expand(moves, priors, v)
+            node.deep = node_deep
+        elif deep and not node.deep:
+            node.P = self._evaluate_single(board, node.moves, True)[0]
+            node.deep = True
         self.root = node
         self._root_fen = start_fen
         self._root_stack = list(stack)
 
-    def _evaluate_single(self, board: chess.Board, moves: list[chess.Move]):
+    def _evaluate_single(self, board: chess.Board, moves: list[chess.Move], deep: bool = False):
+        """-> (priors, value, deep). A deep request keeps any value already cached."""
         key = board._transposition_key()
         hit = self.cache.get(key)
-        if hit is not None:
+        if hit is not None and (hit[2] or not deep):
             return hit
         tokens, meta = encode_board(board)
-        logits, values = self.evaluator(tokens[None], meta[None])
+        loops = self.cfg.deep_loops if deep else self.cfg.leaf_loops
+        logits, values = self._eval(tokens[None], meta[None], loops)
         priors = _softmax(logits[0][legal_move_indices(board, moves)], self.cfg.policy_temperature)
-        self._cache_put(key, priors, float(values[0]))
-        return priors, float(values[0])
+        v = hit[1] if hit is not None else float(values[0])
+        self._cache_put(key, priors, v, deep)
+        return priors, v, deep
 
-    def _cache_put(self, key, priors: np.ndarray, v: float) -> None:
+    def _eval(self, tokens: np.ndarray, metas: np.ndarray, loops=None):
+        if not loops:  # plain call, so any (tokens, meta) callable works as an evaluator
+            return self.evaluator(tokens, metas)
+        return self.evaluator(tokens, metas, loops=loops)
+
+    def _cache_put(self, key, priors: np.ndarray, v: float, deep: bool = False) -> None:
         if len(self.cache) >= self.cfg.cache_size:
             self.cache.clear()
-        self.cache[key] = (priors, v)
+        self.cache[key] = (priors, v, deep)
 
     # ------------------------------------------------------------- selection
 
@@ -172,12 +207,17 @@ class MCTS:
         u = c * node.P * (math.sqrt(total) if total > 0 else 1.0) / (1 + n)
         return int(np.argmax(q + u))
 
-    def _descend(self, board: chess.Board):
+    def _descend(self, board: chess.Board, refine: list | None = None):
         """Walk from the root to a leaf, pushing moves on ``board``.
-        Returns (path, leaf, status); status is 'terminal', 'new', 'cached' or 'collision'."""
+        Returns (path, leaf, status); status is 'terminal', 'new', 'cached' or 'collision'.
+        Nodes passed on the way that have earned a deep evaluation go on ``refine``."""
         node = self.root
         path: list[tuple[Node, int]] = []
         while True:
+            if refine is not None and not node.deep and node.visits() >= self.cfg.refine_visits:
+                node.deep = True  # queued; never queued twice
+                t, m = encode_board(board)
+                refine.append((node, board._transposition_key(), legal_move_indices(board, node.moves), t, m))
             i = self._select(node, not path)
             path.append((node, i))
             board.push(node.moves[i])
@@ -197,6 +237,7 @@ class MCTS:
                 hit = self.cache.get(board._transposition_key())
                 if hit is not None:
                     child.expand(moves, hit[0], hit[1])
+                    child.deep = hit[2]
                     return path, child, "cached"
                 child.pending = moves
                 return path, child, "new"
@@ -222,10 +263,11 @@ class MCTS:
         keys, idxs = [], []
         tokens, metas = [], []
         collisions: list[list] = []
+        refine: list | None = [] if cfg.deep_loops and cfg.refine_visits else None
         done = 0
         target = min(cfg.batch_size, budget)
         while done + len(leaves) < target and len(collisions) < cfg.max_collisions:
-            path, leaf, status = self._descend(board)
+            path, leaf, status = self._descend(board, refine)
             if status == "new":
                 t, m = encode_board(board)
                 tokens.append(t)
@@ -249,12 +291,22 @@ class MCTS:
             for node, i in path:
                 node.VL[i] -= 1
 
+        r = len(refine) if refine else 0
+        if r:
+            # deep positions first: the network loops on that prefix only
+            counts = [cfg.deep_loops] * r + [self._leaf_depth] * len(leaves)
+            logits, values = self.evaluator(np.stack([q[3] for q in refine] + tokens),
+                                            np.stack([q[4] for q in refine] + metas), loops=counts)
+            for j, (node, key, idx, _, _) in enumerate(refine):
+                node.P = _softmax(logits[j][idx], cfg.policy_temperature)
+                self._cache_put(key, node.P, node.v, True)
+        elif leaves:
+            logits, values = self._eval(np.stack(tokens), np.stack(metas), cfg.leaf_loops)
         if leaves:
-            logits, values = self.evaluator(np.stack(tokens), np.stack(metas))
             for j, (path, leaf) in enumerate(leaves):
                 moves = leaf.pending
-                priors = _softmax(logits[j][idxs[j]], cfg.policy_temperature)
-                v = float(values[j])
+                priors = _softmax(logits[r + j][idxs[j]], cfg.policy_temperature)
+                v = float(values[r + j])
                 self._cache_put(keys[j], priors, v)
                 leaf.expand(moves, priors, v)
                 self._backup(path, v, True)

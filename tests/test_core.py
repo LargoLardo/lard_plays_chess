@@ -1,3 +1,4 @@
+import math
 import random
 
 import chess
@@ -193,3 +194,235 @@ def test_time_allocation():
     assert allocate(5, 0, ply=100) <= 1.0
     assert allocate(0.1, 0, ply=100) >= 0.02
     assert allocate(60, 5, ply=60) > 4
+
+
+def _batch(n=16, seed=3):
+    boards = [b.copy() for b, _ in zip(random_positions(4, seed=seed), range(n))]
+    enc = [encode_board(b) for b in boards]
+    return torch.from_numpy(np.stack([e[0] for e in enc])), torch.from_numpy(np.stack([e[1] for e in enc]))
+
+
+def test_recurrent_depth_fixed_and_sampled():
+    torch.manual_seed(0)
+    model = ChessNet(PRESETS["tiny-rec"]).eval()
+    tokens, meta = _batch()
+    p_default, _ = model(tokens, meta)
+    p3, _ = model(tokens, meta, loops=3)
+    p1, _ = model(tokens, meta, loops=1)
+    assert torch.equal(p_default, p3)  # eval mode uses cfg.loops = 3
+    assert not torch.allclose(p1, p3)
+    model.train()
+    assert {model.pick_loops(None) for _ in range(300)} == {2, 3, 4}
+    policy, value = model(tokens, meta)
+    (policy_loss(policy, torch.zeros(16, 1, dtype=torch.long), torch.ones(16, 1)) +
+     value_loss(value, torch.rand(16))).backward()
+    assert model.inject.weight.grad is not None
+
+
+def test_adaptive_depth_matches_fixed_depth_per_position():
+    torch.manual_seed(0)
+    model = ChessNet(PRESETS["tiny-rec"]).eval()
+    with torch.no_grad():  # default init gives near-constant outputs; spread them out
+        for m in model.modules():
+            if isinstance(m, torch.nn.Linear):
+                m.weight.mul_(8)
+    tokens, meta = _batch()
+    fixed = {r: model(tokens, meta, loops=r) for r in range(1, 7)}
+
+    def kl(r):  # change between pass r-1 and pass r, per position
+        terms = []
+        for new, old in zip(fixed[r], fixed[r - 1]):
+            lp, lq = torch.log_softmax(new, -1), torch.log_softmax(old, -1)
+            terms.append((lp.exp() * (lp - lq)).sum(-1))
+        return terms[0] + terms[1]
+
+    s = kl(2).sort().values  # threshold between the 8th and 9th value: half the batch stops at pass 2
+    tol = ((s[7] + s[8]) / 2).item()
+    p, v, used = model.adaptive(tokens, meta, tol, max_loops=6)
+    assert torch.equal(used == 2, kl(2) < tol)
+    assert len(set(used.tolist())) > 1
+    for i, r in enumerate(used.tolist()):
+        assert torch.allclose(p[i], fixed[r][0][i], atol=1e-4)
+        assert torch.allclose(v[i], fixed[r][1][i], atol=1e-4)
+    _, _, used = model.adaptive(tokens, meta, 0.0, max_loops=5)
+    assert (used == 5).all()
+    _, _, used = model.adaptive(tokens, meta, 1e9, max_loops=5)
+    assert (used == 2).all()  # min_loops = cfg.loops_min = 2
+
+
+def test_non_recurrent_net_is_unchanged():
+    model = ChessNet(PRESETS["tiny"]).eval()
+    assert not any("inject" in k for k in model.state_dict())
+    tokens, meta = _batch(4)
+    with pytest.raises(ValueError):
+        model(tokens, meta, loops=2)
+    with pytest.raises(ValueError):
+        model.adaptive(tokens, meta, 1e-3)
+
+
+def test_evaluator_counts_block_passes():
+    model = ChessNet(PRESETS["tiny-rec"])
+    tokens, meta = (t.numpy() for t in _batch(8))
+    ev = Evaluator(model, "cpu", loops=4)
+    ev(tokens, meta)
+    assert ev.block_passes == 8 * 4 * model.cfg.n_layers
+    ev = Evaluator(model, "cpu", halt_tol=1e9)
+    ev(tokens, meta)
+    assert ev.block_passes == 8 * 2 * model.cfg.n_layers  # stops at min_loops
+
+
+def _spread(model, scale=8):
+    """Default init gives near-constant outputs; spread them out so depth matters."""
+    with torch.no_grad():
+        for m in model.modules():
+            if isinstance(m, torch.nn.Linear):
+                m.weight.mul_(scale)
+    return model
+
+
+def test_recurrent_net_starts_from_the_plain_nets_weights():
+    torch.manual_seed(5)
+    plain = ChessNet(PRESETS["small"])
+    after_plain = torch.get_rng_state()
+    torch.manual_seed(5)
+    rec = ChessNet(PRESETS["rec8-pl"])
+    assert torch.equal(torch.get_rng_state(), after_plain)  # data order etc. unaffected
+    rs = rec.state_dict()
+    for k, v in plain.state_dict().items():
+        assert torch.equal(v, rs[k]), k
+    assert set(rs) - set(plain.state_dict()) == {"inject_ln.weight", "inject_ln.bias",
+                                                  "inject.weight", "inject.bias"}
+
+
+def test_train_schedules():
+    rng = random.Random(0)
+    rec8 = ChessNet(PRESETS["rec8-pl"])
+    assert {rec8.train_schedule(rng) for _ in range(200)} == {(0, 1), (1, 2)}
+    rec4 = ChessNet(PRESETS["rec4-pl"])
+    seen = {rec4.train_schedule(rng) for _ in range(500)}
+    assert seen == {(n, n + k) for n in range(4) for k in (1, 2)}
+    assert ChessNet(PRESETS["tiny"]).train_schedule(rng) == (0, 1)
+    state = torch.get_rng_state()
+    rec4.train_schedule(rng)
+    assert torch.equal(torch.get_rng_state(), state)
+
+
+def test_progressive_loss_detaches_only_the_warmup_passes():
+    torch.manual_seed(0)
+    model = _spread(ChessNet(PRESETS["tiny-rec"]))
+    tokens, meta = _batch(8)
+    target = torch.zeros(8, 1, dtype=torch.long), torch.ones(8, 1)
+
+    def grads(detach):
+        model.zero_grad()
+        policy, value = model(tokens, meta, loops=3, detach=detach)
+        (policy_loss(policy, *target) + value_loss(value, torch.full((8,), 0.3))).backward()
+        return policy.detach(), {n: p.grad.clone() for n, p in model.named_parameters() if p.grad is not None}
+
+    p_full, g_full = grads(0)
+    p_pl, g_pl = grads(2)
+    assert torch.allclose(p_full, p_pl, atol=1e-5)  # same forward computation
+    assert set(g_pl) == set(g_full)  # the trained pass still reaches every weight ...
+    assert not torch.allclose(g_full["blocks.0.ff1.weight"], g_pl["blocks.0.ff1.weight"])  # ... by a shorter path
+    with pytest.raises(ValueError):
+        model(tokens, meta, loops=2, detach=2)
+
+
+def test_mixed_depth_batch_matches_each_position_alone():
+    torch.manual_seed(0)
+    model = _spread(ChessNet(PRESETS["tiny-rec"])).eval()
+    tokens, meta = _batch(6)
+    counts = [5, 5, 3, 2, 2, 1]
+    p, v = model.forward_mixed(tokens, meta, counts)
+    for i, c in enumerate(counts):
+        pi, vi = model(tokens[i:i + 1], meta[i:i + 1], loops=c)
+        assert torch.allclose(p[i], pi[0], atol=1e-4) and torch.allclose(v[i], vi[0], atol=1e-4)
+    with pytest.raises(ValueError):
+        model.forward_mixed(tokens, meta, [1, 2, 2, 2, 2, 2])
+    ev = Evaluator(model, "cpu")
+    ev(tokens.numpy(), meta.numpy(), loops=counts)
+    assert ev.block_passes == sum(counts) * model.cfg.n_layers
+
+
+def test_near_best_counts_moves_within_two_points():
+    from neurochess.train import near_best
+    idx = torch.tensor([[10, 20, 30], [10, 20, -1], [10, 20, 30]])
+    # weights exp((wp - best) / 0.02): 20 is 1 point worse than 10, 30 is 3 points worse
+    w = torch.tensor([1.0, math.exp(-0.5), math.exp(-1.5)])
+    prob = torch.stack([w / w.sum(), torch.tensor([w[0], w[1], 0.0]) / (w[0] + w[1]), w / w.sum()])
+    policy = torch.zeros(3, 64)
+    policy[0, 20] = policy[1, 10] = policy[2, 30] = 1.0
+    assert near_best(policy, idx, prob).tolist() == [True, True, False]
+    policy[2] = 0.0
+    policy[2, 40] = 1.0  # not among the stored lines
+    assert not near_best(policy, idx, prob)[2]
+
+
+class _Recorder:
+    """Wraps an Evaluator and records the depth of every position it evaluates."""
+
+    def __init__(self, ev):
+        self.ev, self.calls = ev, []
+        self.default_loops, self.halt_tol = ev.default_loops, None
+
+    def __call__(self, tokens, meta, loops=None):
+        depth = loops if isinstance(loops, list) else [loops or self.default_loops] * len(tokens)
+        self.calls.append(depth)
+        return self.ev(tokens, meta, loops=loops)
+
+
+def test_search_deep_evaluates_root_and_busy_nodes():
+    torch.manual_seed(0)
+    model = _spread(ChessNet(PRESETS["tiny-rec"]), 4)
+    rec = _Recorder(Evaluator(model, "cpu", loops=1))
+    board = chess.Board("r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4")
+    mcts = MCTS(rec, SearchConfig(batch_size=8, deep_loops=3, refine_visits=6, smart_pruning=False))
+    mcts.search(board, nodes=600)
+    assert rec.calls[0] == [3]  # a new root is evaluated deep straight away
+    deep = [n for c in rec.calls[1:] for n in c if n == 3]
+    assert deep and all(set(c) <= {1, 3} for c in rec.calls)
+    # the root's priors are the deep network's
+    tokens, meta = encode_board(board)
+    with torch.no_grad():
+        logits, _ = model(torch.from_numpy(tokens[None]), torch.from_numpy(meta[None]), loops=3)
+    from neurochess.mcts import _softmax
+    want = _softmax(logits[0].numpy()[legal_move_indices(board, mcts.root.moves)], 1.2)
+    assert np.allclose(mcts.root.P, want, atol=1e-5) and mcts.root.deep
+
+    # every node with enough visits got its deep evaluation (allowing for a
+    # batch's worth of simulations passing through before the first completes)
+    def walk(node):
+        if node is None or node.moves is None:
+            return
+        if node.visits() >= 6 + 8:
+            assert node.deep
+        for child in node.children:
+            walk(child)
+    walk(mcts.root)
+
+    # root only: no refinement inside the tree, but a reused root that was
+    # never deep-evaluated gets a deep evaluation of its own
+    rec.calls.clear()
+    mcts = MCTS(rec, SearchConfig(batch_size=8, deep_loops=3, smart_pruning=False))
+    mcts.search(board, nodes=100)
+    assert rec.calls[0] == [3] and all(set(c) == {1} for c in rec.calls[1:])
+    child = next(c for c in mcts.root.children if c is not None and c.moves)
+    assert not child.deep
+    board.push(mcts.root.moves[mcts.root.children.index(child)])
+    rec.calls.clear()
+    mcts.search(board, nodes=8)
+    assert mcts.root is child and rec.calls[0] == [3] and child.deep
+
+
+def test_search_without_deep_settings_calls_evaluator_plainly():
+    calls = []
+
+    class Plain(UniformEvaluator):
+        def __call__(self, tokens, meta):  # no loops argument at all
+            calls.append(len(tokens))
+            return super().__call__(tokens, meta)
+
+    MCTS(Plain(), SearchConfig(batch_size=8)).search(chess.Board(), nodes=64)
+    assert sum(calls) >= 64
+    with pytest.raises(ValueError):
+        MCTS(Evaluator(ChessNet(PRESETS["tiny-rec"]), "cpu", loops=3), SearchConfig(deep_loops=2))

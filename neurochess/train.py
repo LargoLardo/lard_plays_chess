@@ -10,6 +10,7 @@ import copy
 import json
 import math
 import os
+import random
 import time
 
 import torch
@@ -32,19 +33,35 @@ def ema_update(ema: torch.nn.Module, model: torch.nn.Module, decay: float) -> No
         pe.lerp_(pm.detach(), 1.0 - decay)
 
 
-def compute_losses(model: ChessNet, batch: dict, value_weight: float):
-    policy, value = model(batch["tokens"], batch["meta"])
+def near_best(policy: torch.Tensor, idx: torch.Tensor, prob: torch.Tensor, points: float = 2.0,
+              temperature: float = 0.02) -> torch.Tensor:
+    """Per position: is the network's top move within ``points`` win-probability
+    points (0-100 scale) of Stockfish's best? Eval targets weight each move by
+    exp((wp - wp_best) / temperature) (prepare_evals.py), so a move's loss is
+    temperature * ln(p_best / p_move). Moves outside the stored lines count as misses.
+    Only meaningful for Stockfish-eval shards, not game shards."""
+    hit = idx == policy.argmax(dim=1, keepdim=True)
+    p_pick = (prob.float() * hit).sum(1)
+    limit = prob[:, 0].float() * math.exp(-points / (100 * temperature))
+    return hit.any(1) & (p_pick >= limit * (1 - 1e-4))
+
+
+def compute_losses(model: ChessNet, batch: dict, value_weight: float,
+                   loops: int | None = None, detach: int = 0):
+    policy, value = model(batch["tokens"], batch["meta"], loops=loops, detach=detach)
     lp = policy_loss(policy, batch["pol_idx"], batch["pol_p"])
     lv = value_loss(value, batch["value"])
     with torch.no_grad():
         acc = (policy.argmax(dim=1) == batch["pol_idx"][:, 0]).float().mean()
+        near2 = near_best(policy, batch["pol_idx"], batch["pol_p"]).float().mean()
         v_err = (model.expected_value(value) - batch["value"]).abs().mean()
     return lp + value_weight * lv, {"policy": lp.item(), "value": lv.item(),
-                                    "acc": acc.item(), "v_mae": v_err.item()}
+                                    "acc": acc.item(), "v_mae": v_err.item(), "near2": near2.item()}
 
 
 @torch.no_grad()
-def evaluate(model: ChessNet, loader, device, amp_dtype, value_weight: float, max_batches: int) -> dict:
+def evaluate(model: ChessNet, loader, device, amp_dtype, value_weight: float, max_batches: int,
+             loops: int | None = None) -> dict:
     model.eval()
     sums: dict[str, float] = {}
     n = 0
@@ -53,7 +70,7 @@ def evaluate(model: ChessNet, loader, device, amp_dtype, value_weight: float, ma
             break
         batch = {k: v.to(device, non_blocking=True) for k, v in batch.items()}
         with autocast(device, amp_dtype):
-            _, stats = compute_losses(model, batch, value_weight)
+            _, stats = compute_losses(model, batch, value_weight, loops=loops)
         for k, v in stats.items():
             sums[k] = sums.get(k, 0.0) + v
         n += 1
@@ -87,6 +104,8 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--eval-every", type=int, default=5000)
     ap.add_argument("--eval-batches", type=int, default=50)
     ap.add_argument("--save-every", type=int, default=5000)
+    ap.add_argument("--keep", type=int, nargs="*", default=[],
+                    help="also keep the checkpoint at these steps, as step-N.pt")
     ap.add_argument("--seed", type=int, default=0)
     args = ap.parse_args(argv)
 
@@ -143,13 +162,17 @@ def main(argv: list[str] | None = None) -> None:
         json.dump(vars(args), f, indent=2)
     log = open(os.path.join(args.out, "log.csv"), "a")
     if log.tell() == 0:
-        log.write("step,split,policy,value,acc,v_mae,lr\n")
+        log.write("step,split,policy,value,acc,v_mae,lr,near2\n")
 
     def save(name: str) -> None:
         save_checkpoint(os.path.join(args.out, name), model,
                         ema=ema.state_dict() if ema is not None else None,
                         optimizer=opt.state_dict(), step=step)
 
+    # Loop counts for recurrent nets come from their own RNG, so torch's RNG
+    # (and with it everything else) runs the same as for the plain network.
+    schedule_rng = random.Random(f"{args.seed}:{step}")
+    deep_val = cfg.train_depth if cfg.recurrent and cfg.train_depth != cfg.loops else None
     running: dict[str, float] = {}
     t0 = time.time()
     seen_since = 0
@@ -162,8 +185,9 @@ def main(argv: list[str] | None = None) -> None:
         for g in opt.param_groups:
             g["lr"] = lr
         batch = {k: v.to(device, non_blocking=True) for k, v in batch.items()}
+        detach, loops = model.train_schedule(schedule_rng)
         with autocast(device, amp_dtype):
-            loss, stats = compute_losses(train_model, batch, args.value_weight)
+            loss, stats = compute_losses(train_model, batch, args.value_weight, loops=loops, detach=detach)
         opt.zero_grad(set_to_none=True)
         scaler.scale(loss).backward()
         scaler.unscale_(opt)
@@ -185,16 +209,24 @@ def main(argv: list[str] | None = None) -> None:
                   f"acc {avg['acc']:.3f}  v_mae {avg['v_mae']:.3f}  lr {lr:.2e}  "
                   f"{seen_since / dt:,.0f} pos/s", flush=True)
             log.write(f"{step},train,{avg['policy']:.5f},{avg['value']:.5f},{avg['acc']:.4f},"
-                      f"{avg['v_mae']:.4f},{lr:.3e}\n")
+                      f"{avg['v_mae']:.4f},{lr:.3e},{avg['near2']:.4f}\n")
             log.flush()
             running, t0, seen_since = {}, time.time(), 0
 
         if val_loader is not None and step % args.eval_every == 0:
             ev = evaluate(ema or model, val_loader, device, amp_dtype, args.value_weight, args.eval_batches)
-            model.train()
             print(f"  val @ {step}: policy {ev['policy']:.4f}  value {ev['value']:.4f}  "
-                  f"acc {ev['acc']:.3f}  v_mae {ev['v_mae']:.3f}", flush=True)
-            log.write(f"{step},val,{ev['policy']:.5f},{ev['value']:.5f},{ev['acc']:.4f},{ev['v_mae']:.4f},\n")
+                  f"acc {ev['acc']:.3f}  near2 {ev['near2']:.3f}  v_mae {ev['v_mae']:.3f}", flush=True)
+            log.write(f"{step},val,{ev['policy']:.5f},{ev['value']:.5f},{ev['acc']:.4f},{ev['v_mae']:.4f},,"
+                      f"{ev['near2']:.4f}\n")
+            if deep_val:  # does thinking longer than the default help yet?
+                dv = evaluate(ema or model, val_loader, device, amp_dtype, args.value_weight,
+                              args.eval_batches, loops=deep_val)
+                print(f"  val @ {step}, {deep_val} loops: policy {dv['policy']:.4f}  value {dv['value']:.4f}  "
+                      f"acc {dv['acc']:.3f}  near2 {dv['near2']:.4f}", flush=True)
+                log.write(f"{step},val{deep_val},{dv['policy']:.5f},{dv['value']:.5f},{dv['acc']:.4f},"
+                          f"{dv['v_mae']:.4f},,{dv['near2']:.4f}\n")
+            model.train()
             log.flush()
             total = ev["policy"] + args.value_weight * ev["value"]
             if total < best_val:
@@ -203,6 +235,8 @@ def main(argv: list[str] | None = None) -> None:
 
         if step % args.save_every == 0:
             save("last.pt")
+        if step in args.keep:
+            save(f"step-{step}.pt")
 
     save("last.pt")
     print(f"finished at step {step}; checkpoints in {args.out}")

@@ -26,6 +26,10 @@ class Engine:
             "MoveOverhead": 150,  # ms kept in reserve for network lag
             "PolicyTemperature": 120,  # percent
             "Compile": False,
+            "Loops": 0,          # recurrent nets: core passes per evaluation; 0 = the net's default
+            "HaltTol": "",       # recurrent nets: adaptive depth threshold, e.g. 0.001; empty = fixed
+            "DeepLoops": 0,      # recurrent nets: core passes for the root and busy nodes; 0 = off
+            "RefineVisits": 0,   # deep-evaluate nodes once they have this many visits; 0 = root only
         }
         self.board = chess.Board()
         self.mcts: MCTS | None = None
@@ -42,10 +46,15 @@ class Engine:
         from .evaluator import Evaluator
         if not self.options["Weights"]:
             raise RuntimeError("no weights: pass --weights or setoption name Weights value <path>")
+        halt = self.options["HaltTol"]
         evaluator = Evaluator.from_checkpoint(self.options["Weights"], self.options["Device"] or None,
-                                              compile_model=bool(self.options["Compile"]))
+                                              compile_model=bool(self.options["Compile"]),
+                                              loops=int(self.options["Loops"]) or None,
+                                              halt_tol=float(halt) if halt else None)
         cfg = SearchConfig(batch_size=int(self.options["BatchSize"]),
-                           policy_temperature=int(self.options["PolicyTemperature"]) / 100.0)
+                           policy_temperature=int(self.options["PolicyTemperature"]) / 100.0,
+                           deep_loops=int(self.options["DeepLoops"]),
+                           refine_visits=int(self.options["RefineVisits"]))
         self.mcts = MCTS(evaluator, cfg)
         # warm up so the first real move is not slowed by lazy initialisation
         self.mcts.search(chess.Board(), nodes=cfg.batch_size)
@@ -63,6 +72,10 @@ class Engine:
         self.out("option name MoveOverhead type spin default 150 min 0 max 5000")
         self.out("option name PolicyTemperature type spin default 120 min 10 max 500")
         self.out("option name Compile type check default false")
+        self.out("option name Loops type spin default 0 min 0 max 64")
+        self.out("option name HaltTol type string default <empty>")
+        self.out("option name DeepLoops type spin default 0 min 0 max 64")
+        self.out("option name RefineVisits type spin default 0 min 0 max 1000000")
         self.out("uciok")
 
     def cmd_setoption(self, args: list[str]) -> None:
@@ -81,7 +94,8 @@ class Engine:
                     self.options[key] = int(value)
                 else:
                     self.options[key] = "" if value == "<empty>" else value
-                if key in ("Weights", "Device", "BatchSize", "PolicyTemperature", "Compile"):
+                if key in ("Weights", "Device", "BatchSize", "PolicyTemperature", "Compile",
+                           "Loops", "HaltTol", "DeepLoops", "RefineVisits"):
                     self.mcts = None
                 return
 
