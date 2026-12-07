@@ -1,47 +1,63 @@
 # lard_plays_chess
 
-Can a chess network be just as strong with fewer weights, by reusing them?
+Can a chess network be just as strong with fewer weights, if it reuses them?
 
-A normal network sends the board through a stack of different blocks, each with its own
-weights. A **looped** network has only a couple of blocks and sends the board through
-them several times. It does the same amount of work per position with a fraction of the
-weights. This repo tests that idea on [neurochess](https://github.com/evanzyang91/neurochess),
+A normal network passes the board through a stack of blocks, each with its own weights. A
+**looped** network has only a couple of blocks and passes the board through them several
+times, so it does the same amount of work per position with a fraction of the weights.
+This repo tests that idea on [neurochess](https://github.com/evanzyang91/neurochess),
 Evan Yang's transformer chess engine.
+
+The short answer: looping makes a small network much stronger, but not as strong as a big
+one, and it doesn't make it any faster.
 
 ## Result
 
-Three networks, each trained with neurochess's full recipe (218,100 steps on 63M positions
+Three networks were trained with neurochess's full recipe (218,100 steps on 63M positions
 from the Lichess evaluation database):
 
-| Network | Blocks | Weights | Passes per position | Top move matches Stockfish | Elo, 400 positions searched per move | Elo, 0.2 s per move |
-| --- | --- | --- | --- | --- | --- | --- |
-| `small` (neurochess) | 8 | 14.5M | 8 | 56.5% | 0 (reference) | 0 (reference) |
-| `rec2` | 2, looped 4 times | 5.1M | 8 | 54.9% | −31 | −53 |
-| `plain2` | 2 | 5.0M | 2 | 51.9% | −167 | −54 |
+- `small`: neurochess's own network, 8 blocks.
+- `rec2`: 2 blocks looped 4 times. That is the same 8 block passes per position as
+  `small`, with a third of the weights.
+- `plain2`: the same 2 blocks, run once.
 
-Elo is measured against `small` over 400 games (200 openings, each played with both
-colours). The 95% intervals are in [runs/full/summary.txt](runs/full/summary.txt).
+Each played `small` for 400 games: 200 openings, each played with both colours. The last
+two columns give Elo against `small`, with 95% intervals.
 
-- **Looping helps, but doesn't fully replace weights.** When each engine searches the same
-  number of positions, `rec2` comes within 31 Elo of `small` with a third of the weights.
-  It beats the plain 2-block net by 154 Elo when they play each other.
-- **Looping doesn't save time.** Four loops of 2 blocks cost about as much as 8 blocks, so
-  at a fixed time per move `rec2` searches no more than `small` and loses by 53 Elo.
-  `plain2` is cheaper, so it searches 1.7 times as many positions. That makes up for its
-  weaker network, but only to the same −54.
+| Network | Weights | Block passes | Top move matches Stockfish | 400 positions searched per move | 0.2 s per move |
+| --- | --- | --- | --- | --- | --- |
+| `small` | 14.5M | 8 | 56.5% | reference | reference |
+| `rec2` | 5.1M | 8 | 54.9% | −31 [−55, −8] | −53 [−77, −29] |
+| `plain2` | 5.0M | 2 | 51.9% | −167 [−195, −142] | −54 [−78, −31] |
 
-## Earlier experiments
+**When each engine searches the same number of positions, looping makes up most of the
+missing weights.** `rec2` scores 45.5% against `small` (+87 =190 −123), 31 Elo behind. Against
+`plain2`, the same blocks without the loop, it wins by 154 Elo.
+
+**At a fixed time per move, looping buys nothing.** Four loops of 2 blocks cost about as
+much as 8 blocks. So at 0.2 s per move `rec2` searches no more positions than `small`, and
+falls 53 Elo behind. `plain2` is cheaper and searches 1.7 times as many positions in the
+same time, which makes up for its weaker network. Played against each other at 0.2 s,
+`rec2` and `plain2` tie: −9 Elo [−32, +15].
+
+`rec2` also plays rapid on Lichess as
+[RecurrentLardo](https://lichess.org/@/RecurrentLardo).
+
+## How it got here
+
+Each run has its own folder in `runs/`, in this order:
 
 | Folder | Question | Answer |
 | --- | --- | --- |
-| `runs/pilot` | Do more loops make a looped net stronger? | Barely. Accuracy stops improving at about 8 passes. |
+| `runs/pilot` | Do more loops make a looped network stronger? | Barely. Accuracy stops improving at about 8 passes. |
 | `runs/pl` | With a different training loss and a smarter search, can a looped engine beat `small` at 0.2 s per move? | No: −60 and −90 Elo. |
 | `runs/diag` | Why do extra loops help so little? | Strength follows the number of distinct weights. The second pass mostly redoes the first. |
-| `runs/params` | How much strength does each weight buy? (short training) | `rec2` tied `small` with 35% of the weights. Full training (above) opened a 31 Elo gap. |
-| `runs/full` | Does that hold with full training? | The result above. |
+| `runs/params` | How much strength does each weight buy? (short training) | `rec2` tied `small` with 35% of the weights. |
+| `runs/full` | Does that hold with full training? | Not quite: `rec2` falls 31 Elo behind (the result above). |
+| `runs/followup` | Do the 16-bit release weights play like the originals? Are `rec2` and `plain2` really tied at 0.2 s? | Yes to both. |
 
-`runs/pl`, `runs/params` and `runs/full` each have a plan, written before any results,
-and the games from their matches.
+`runs/pl`, `runs/params`, `runs/full` and `runs/followup` each have a plan, written before
+any of their games were played, and the games themselves.
 
 ## Running it
 
@@ -52,7 +68,9 @@ pytest
 ```
 
 The trained networks are in the [fp16-weights release](https://github.com/LargoLardo/lard_plays_chess/releases/tag/fp16-weights):
-28 files, 467 MB. To play one, or to match two:
+28 files, 467 MB. They are 16-bit copies, which play the same as the originals: over 400
+games against them, each final network's copy scored within 3 Elo, and every interval
+included 0. To play one, or to match two:
 
 ```bash
 python -m neurochess.uci --weights full-rec2-218k.pt
@@ -60,19 +78,24 @@ python scripts/arena.py --weights full-rec2-218k.pt --loops 4 \
     --opponent-weights full-small-218k.pt --nodes 400
 ```
 
+To connect the engine to a Lichess bot account, see [docs/lichess.md](docs/lichess.md).
+
 To rerun the main experiment, run `bash scripts/full.sh`. It downloads the data itself,
 takes about 2.75 days on an M4 Pro, and picks up where it left off if stopped.
+After it, `bash scripts/fp16_all.sh` makes the 16-bit copies and `bash scripts/followup.sh`
+reruns the follow-up matches.
 
 ## What's added to neurochess
 
 - `neurochess/model.py`: looped networks, and presets for them (`rec1`, `rec2`, `rec4`,
-  `rec8`) and for plain nets of the same sizes (`plain1`, `plain2`, `plain4`).
+  `rec8`) and for plain networks of the same sizes (`plain1`, `plain2`, `plain4`).
 - `neurochess/train.py`: a random loop count in training, and `--keep` for extra
   checkpoints.
 - Search and play: choose the loop count with `--loops` in `scripts/arena.py`, or with the
   `Loops` option in the UCI engine. `arena.py` also reports Elo paired by opening.
-- `scripts/`: a pipeline per experiment (`pilot.sh`, `pl.sh`, `params.sh`, `full.sh`), the
-  analysis tools they use, and `fp16_export.py`, which made the release files.
+- `scripts/`: a pipeline per experiment (`pilot.sh`, `pl.sh`, `params.sh`, `full.sh`,
+  `followup.sh`), the analysis tools they use, and `fp16_export.py`, which made the
+  release files.
 
 ## Credit
 

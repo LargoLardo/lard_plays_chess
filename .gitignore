@@ -11,3 +11,4 @@ checkpoints/
 !runs/**/*.pgn
 *.zst
 .venv/
+weights/

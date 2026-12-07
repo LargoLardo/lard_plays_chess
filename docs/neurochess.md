@@ -1,9 +1,5 @@
 # neurochess
 
-> This copy adds experiments on looped (recurrent) networks; see [RECURRENT.md](RECURRENT.md).
-> The engine itself is Evan Yang's [neurochess](https://github.com/evanzyang91/neurochess),
-> used with his permission.
-
 A chess engine whose only chess knowledge is a neural network. A transformer
 looks at the board and outputs a move distribution and a win probability; a
 batched Monte-Carlo tree search (PUCT) turns those into a move. There is no
@@ -212,7 +208,7 @@ The engine speaks UCI:
 python -m neurochess.uci --weights runs/base/best.pt
 ```
 
-See [docs/lichess.md](docs/lichess.md) for connecting it to a Lichess BOT
+See [docs/lichess.md](lichess.md) for connecting it to a Lichess BOT
 account with `lichess-bot`. At 10+0 the time manager spends roughly 13–15
 seconds per move in the opening and middlegame, less as the clock runs down,
 and never more than a fifth of the remaining time.
