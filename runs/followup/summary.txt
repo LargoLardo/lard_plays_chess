@@ -1,0 +1,10 @@
+1. 16-bit copy vs original, 400 simulations each
+   net      elo (copy - original)      same game with both colours
+   small    +2 [-12, +15]              45 of 200 pairs
+   rec2x4   -3 [-19, +12]              32 of 200 pairs
+   plain2   -2 [-19, +16]              34 of 200 pairs
+
+2. rec2x4 vs plain2 directly, 0.2 s per move
+   -9 [-32, +15]
+   ours: 400 simulations per move, 0.153 s per move, 8.00 block passes per evaluation
+   theirs: 691 simulations per move, 0.145 s per move, 2.00 block passes per evaluation

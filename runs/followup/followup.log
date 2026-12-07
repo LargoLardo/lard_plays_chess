@@ -1,0 +1,28 @@
+=== started  Mon Dec  7 19:51:39 EST 2026  (JOBS=6)
+=== match-nodes-fp16-small  Mon Dec  7 19:51:39 EST 2026
+=== match-nodes-fp16-rec2  Mon Dec  7 19:51:39 EST 2026
+=== match-nodes-fp16-plain2  Mon Dec  7 19:51:39 EST 2026
+=== match-nodes-ckpt-small-025k  Mon Dec  7 19:51:39 EST 2026
+=== match-nodes-ckpt-small-050k  Mon Dec  7 19:51:39 EST 2026
+=== match-nodes-ckpt-small-100k  Mon Dec  7 19:51:39 EST 2026
+=== started  Mon Dec  7 20:12:35 EST 2026  (JOBS=6)
+=== match-nodes-fp16-small  Mon Dec  7 20:12:35 EST 2026
+=== match-nodes-fp16-rec2  Mon Dec  7 20:12:35 EST 2026
+=== match-nodes-fp16-plain2  Mon Dec  7 20:12:35 EST 2026
+--- nodes fp16-plain2: paired by opening (200 pairs): elo diff -2, 95% interval [-19, +16]
+--- nodes fp16-small: paired by opening (200 pairs): elo diff +2, 95% interval [-12, +15]
+--- nodes fp16-rec2: paired by opening (200 pairs): elo diff -3, 95% interval [-19, +12]
+=== started  Mon Dec  7 21:38:52 EST 2026  (JOBS=6)
+=== match-time-rec2x4-vs-plain2  Mon Dec  7 21:38:52 EST 2026
+--- time rec2x4-vs-plain2: paired by opening (200 pairs): elo diff -9, 95% interval [-32, +15]
+=== finished  Mon Dec  7 23:22:25 EST 2026
+1. 16-bit copy vs original, 400 simulations each
+   net      elo (copy - original)      same game with both colours
+   small    +2 [-12, +15]              45 of 200 pairs
+   rec2x4   -3 [-19, +12]              32 of 200 pairs
+   plain2   -2 [-19, +16]              34 of 200 pairs
+
+2. rec2x4 vs plain2 directly, 0.2 s per move
+   -9 [-32, +15]
+   ours: 400 simulations per move, 0.153 s per move, 8.00 block passes per evaluation
+   theirs: 691 simulations per move, 0.145 s per move, 2.00 block passes per evaluation
