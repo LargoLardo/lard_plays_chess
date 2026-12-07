@@ -48,7 +48,7 @@ blocks, 14.54M weights), with 95% intervals.
 | `runs/pl` ([plan](runs/pl/PREREGISTERED.md)) | With a progressive loss and a search that varies depth, can a looped engine beat `small` at 0.2 s per move? | No: `rec8-pl` −90 [−118, −63], `rec4-pl` −60 [−88, −32]. |
 | `runs/diag` | Why do extra loops help so little? | The plateau tracks the number of distinct weights. Pass 2 mostly recomputes from the board. |
 | `runs/params` ([plan](runs/params/PLAN.md), [table](runs/params/summary.txt)) | How much strength does each weight buy, and does looping buy more? (7% of neurochess's training) | At 400 simulations, `rec2`×4 ties `small` (−14 [−48, +20]) with 35% of the weights. Looping beats a plain net of the same size for 1- and 2-block cores, not for 4. At 0.2 s per move, `plain4` +54 [+16, +93]. |
-| `runs/full` ([plan](runs/full/PLAN.md)) | Does that hold with neurochess's full training (218,100 steps over 63M positions)? | At 400 simulations: `rec2`×4 vs `small` −31 [−55, −8], `plain2` vs `small` −167 [−195, −142], `rec2`×4 vs `plain2` +154 [+128, +183]. The 0.2 s matches are still running. |
+| `runs/full` ([plan](runs/full/PLAN.md), [table](runs/full/summary.txt)) | Does that hold with neurochess's full training (218,100 steps over 63M positions)? | Partly. At 400 simulations, `rec2`×4 is now narrowly behind `small` (−31 [−55, −8]), and looping still beats the plain net of the same size (`rec2`×4 vs `plain2` +154 [+128, +183]; `plain2` vs `small` −167 [−195, −142]). At 0.2 s per move, both lose to `small` by the same margin: `rec2`×4 −53 [−77, −29], `plain2` −54 [−78, −31]. |
 
 ## Reproducing
 
@@ -56,3 +56,9 @@ The pipelines download the Lichess evaluation database themselves and prepare it
 `scripts/prepare_evals.py`. For example, `bash scripts/full.sh` takes about 2.75 days on
 an M4 Pro, and rerunning it resumes where it stopped. Checkpoints are not in the
 repository: they are too large (233 MB each for `small`, including optimizer state).
+
+`scripts/fp16_export.py` keeps only the weights the engine plays with, in 16-bit floats,
+an eighth of a checkpoint's size. `scripts/fp16_all.sh` exports all 28 distinct nets
+(467 MB) and checks each against its original on 20,480 held-out positions. They pick the
+same top move on at least 99.9% of positions, and the win probability moves by under
+0.3 points ([check](runs/fp16/check.txt)).

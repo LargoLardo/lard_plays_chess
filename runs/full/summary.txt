@@ -1,0 +1,31 @@
+engine     weights passes  top1 near2 puzzles  elo@400 sims           elo@0.2s               sims@0.2s
+small       14.54M    8.0  56.5  67.0    77.6  0 (reference)          0 (reference)          
+rec2x4       5.06M    8.0  54.9  65.4    74.4   -31 [-55,-8]           -53 [-77,-29]         397/406
+plain2       5.00M    2.0  51.9  62.5    68.0  -167 [-195,-142]        -54 [-78,-31]         671/404
+
+rec2x4 vs plain2 directly, 400 simulations each: paired by opening (200 pairs): elo diff +154, 95% interval [+128, +183]
+
+held-out simplified positions (no search):
+
+small: core 8 blocks, 14.5M params, trained on 1-1 loops
+  fixed 1           8.0 passes  top1 56.6%  near2 67.5%  pol_ce 1.491  v_mae 5.1
+
+rec2: core 2 blocks, 5.1M params, trained on 2-6 loops
+  fixed 1           2.0 passes  top1 38.6%  near2 48.6%  pol_ce 2.030  v_mae 12.5
+  fixed 2           4.0 passes  top1 52.5%  near2 63.4%  pol_ce 1.602  v_mae 6.4
+  fixed 3           6.0 passes  top1 54.2%  near2 65.1%  pol_ce 1.553  v_mae 5.8
+  fixed 4           8.0 passes  top1 55.0%  near2 65.7%  pol_ce 1.535  v_mae 5.6
+  fixed 5          10.0 passes  top1 55.3%  near2 66.0%  pol_ce 1.530  v_mae 5.6
+  fixed 6          12.0 passes  top1 55.2%  near2 66.1%  pol_ce 1.530  v_mae 5.6
+  fixed 8          16.0 passes  top1 55.2%  near2 66.1%  pol_ce 1.532  v_mae 5.6
+  fixed 10         20.0 passes  top1 55.1%  near2 66.0%  pol_ce 1.535  v_mae 5.6
+  fixed 12         24.0 passes  top1 55.1%  near2 66.0%  pol_ce 1.536  v_mae 5.6
+  adaptive 0.03     8.1 passes  top1 54.6%  near2 65.6%  pol_ce 1.535  v_mae 5.6
+  adaptive 0.01    10.0 passes  top1 55.1%  near2 65.9%  pol_ce 1.532  v_mae 5.6
+  adaptive 0.003   12.4 passes  top1 55.1%  near2 66.0%  pol_ce 1.532  v_mae 5.6
+  adaptive 0.001   15.0 passes  top1 55.0%  near2 66.0%  pol_ce 1.534  v_mae 5.6
+
+plain2: core 2 blocks, 5.0M params, trained on 1-1 loops
+  fixed 1           2.0 passes  top1 51.6%  near2 62.3%  pol_ce 1.630  v_mae 6.3
+
+wrote 15 rows to runs/full/sweep-end.csv
