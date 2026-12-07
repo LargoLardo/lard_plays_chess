@@ -1,5 +1,9 @@
 # neurochess
 
+> This copy adds experiments on looped (recurrent) networks; see [RECURRENT.md](RECURRENT.md).
+> The engine itself is Evan Yang's [neurochess](https://github.com/evanzyang91/neurochess),
+> used with his permission.
+
 A chess engine whose only chess knowledge is a neural network. A transformer
 looks at the board and outputs a move distribution and a win probability; a
 batched Monte-Carlo tree search (PUCT) turns those into a move. There is no

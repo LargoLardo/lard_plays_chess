@@ -1,0 +1,34 @@
+{
+  "data": [
+    "data/full/v2_end",
+    "data/full/v2_gen"
+  ],
+  "val": [
+    "data/full/val_end"
+  ],
+  "out": "runs/full/small",
+  "preset": "small",
+  "resume": "",
+  "init": "runs/full/small-s2/last.pt",
+  "batch_size": 512,
+  "steps": 52100,
+  "lr": 0.0003,
+  "warmup": 1000,
+  "weight_decay": 0.01,
+  "grad_clip": 1.0,
+  "value_weight": 1.0,
+  "ema": 0.999,
+  "policy_k": 8,
+  "clock_dropout": 0.1,
+  "workers": 0,
+  "mix": 8,
+  "device": "mps",
+  "no_amp": false,
+  "compile": false,
+  "log_every": 100,
+  "eval_every": 4000,
+  "eval_batches": 50,
+  "save_every": 1000,
+  "keep": [],
+  "seed": 0
+}

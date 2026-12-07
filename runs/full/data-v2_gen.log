@@ -1,0 +1,13 @@
+=== data v2_gen, try 1  Sat Dec  5 01:38:35 EST 2026
+1,000,000 positions from 3,606,316 lines (130s)
+2,000,000 positions from 7,369,898 lines (253s)
+3,000,000 positions from 10,823,470 lines (355s)
+4,000,000 positions from 14,392,860 lines (449s)
+5,000,000 positions from 17,968,528 lines (563s)
+6,000,000 positions from 21,507,144 lines (685s)
+7,000,000 positions from 24,993,734 lines (770s)
+8,000,000 positions from 28,488,532 lines (897s)
+9,000,000 positions from 32,126,300 lines (1003s)
+10,000,000 positions from 35,774,008 lines (1115s)
+11,000,000 positions from 39,378,754 lines (1194s)
+done: 11,000,000 positions -> data/full/v2_gen.tmp

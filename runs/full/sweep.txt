@@ -1,0 +1,24 @@
+20,000 puzzles, 46,155 positions to solve; median rating 1405
+
+small: core 8 blocks, 14.5M params, trained on 1-1 loops
+  fixed 1           8.0 passes  top1 56.5%  near2 67.0%  pol_ce 1.450  v_mae 4.0  puzzles 77.6%  (97 87 70 45 18)
+
+rec2: core 2 blocks, 5.1M params, trained on 2-6 loops
+  fixed 1           2.0 passes  top1 38.7%  near2 48.6%  pol_ce 2.060  v_mae 8.4  puzzles 51.7%  (80 54 32 16 6)
+  fixed 2           4.0 passes  top1 52.6%  near2 63.2%  pol_ce 1.562  v_mae 4.8  puzzles 69.3%  (93 77 57 33 12)
+  fixed 3           6.0 passes  top1 54.2%  near2 64.9%  pol_ce 1.509  v_mae 4.4  puzzles 73.1%  (95 81 62 39 14)
+  fixed 4           8.0 passes  top1 54.9%  near2 65.4%  pol_ce 1.490  v_mae 4.3  puzzles 74.4%  (95 83 64 41 17)
+  fixed 5          10.0 passes  top1 55.1%  near2 65.7%  pol_ce 1.486  v_mae 4.2  puzzles 74.9%  (95 83 65 42 16)
+  fixed 6          12.0 passes  top1 55.1%  near2 65.7%  pol_ce 1.487  v_mae 4.2  puzzles 74.9%  (95 83 65 42 16)
+  fixed 8          16.0 passes  top1 55.1%  near2 65.7%  pol_ce 1.490  v_mae 4.2  puzzles 74.6%  (95 83 65 42 16)
+  fixed 10         20.0 passes  top1 55.0%  near2 65.6%  pol_ce 1.492  v_mae 4.2  puzzles 74.6%  (95 83 65 42 15)
+  fixed 12         24.0 passes  top1 55.0%  near2 65.6%  pol_ce 1.493  v_mae 4.2  puzzles 74.5%  (95 83 65 42 15)
+  adaptive 0.03     8.4 passes  top1 54.9%  near2 65.5%  pol_ce 1.490  v_mae 4.3  puzzles 74.7%  (95 83 65 42 16)
+  adaptive 0.01    10.4 passes  top1 55.0%  near2 65.6%  pol_ce 1.488  v_mae 4.2  puzzles 74.6%  (95 83 65 41 16)
+  adaptive 0.003   13.0 passes  top1 55.1%  near2 65.6%  pol_ce 1.489  v_mae 4.2  puzzles 74.6%  (95 83 65 42 16)
+  adaptive 0.001   15.6 passes  top1 55.0%  near2 65.6%  pol_ce 1.491  v_mae 4.2  puzzles 74.5%  (95 83 65 42 16)
+
+plain2: core 2 blocks, 5.0M params, trained on 1-1 loops
+  fixed 1           2.0 passes  top1 51.9%  near2 62.5%  pol_ce 1.584  v_mae 4.9  puzzles 68.0%  (93 75 54 30 12)
+
+wrote 15 rows to runs/full/sweep.csv

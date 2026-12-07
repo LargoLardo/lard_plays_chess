@@ -1,0 +1,8 @@
+=== data ft_end, try 1  Fri Dec  4 23:46:15 EST 2026
+1,000,000 positions from 5,259,574 lines (461s)
+2,000,000 positions from 10,601,218 lines (796s)
+3,000,000 positions from 16,184,516 lines (1166s)
+4,000,000 positions from 21,747,096 lines (1520s)
+5,000,000 positions from 27,446,932 lines (1886s)
+6,000,000 positions from 32,818,812 lines (2275s)
+done: 6,000,000 positions -> data/full/ft_end.tmp

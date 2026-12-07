@@ -1,0 +1,37 @@
+{
+  "data": [
+    "data/full/evals"
+  ],
+  "val": [
+    "data/full/val"
+  ],
+  "out": "runs/full/rec2-s1",
+  "preset": "rec2",
+  "resume": "",
+  "init": "",
+  "batch_size": 512,
+  "steps": 150000,
+  "lr": 0.001,
+  "warmup": 2000,
+  "weight_decay": 0.01,
+  "grad_clip": 1.0,
+  "value_weight": 1.0,
+  "ema": 0.999,
+  "policy_k": 8,
+  "clock_dropout": 0.1,
+  "workers": 0,
+  "mix": 4,
+  "device": "mps",
+  "no_amp": false,
+  "compile": false,
+  "log_every": 100,
+  "eval_every": 5000,
+  "eval_batches": 50,
+  "save_every": 1000,
+  "keep": [
+    25000,
+    50000,
+    100000
+  ],
+  "seed": 0
+}

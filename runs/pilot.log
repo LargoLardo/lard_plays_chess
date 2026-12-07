@@ -1,0 +1,732 @@
+=== small  Wed Dec  2 21:43:16 EST 2026
+model: small  14.5M params  device=mps  amp=None
+step     100  policy 8.1098  value 3.8912  acc 0.002  v_mae 0.184  lr 5.00e-05  1,085 pos/s
+step     200  policy 5.6073  value 3.4328  acc 0.027  v_mae 0.184  lr 1.00e-04  1,080 pos/s
+step     300  policy 5.1340  value 3.3078  acc 0.046  v_mae 0.179  lr 1.50e-04  1,081 pos/s
+step     400  policy 4.8806  value 3.2099  acc 0.062  v_mae 0.163  lr 2.00e-04  1,095 pos/s
+step     500  policy 4.6184  value 3.1524  acc 0.097  v_mae 0.151  lr 2.50e-04  1,093 pos/s
+step     600  policy 4.3874  value 3.0723  acc 0.115  v_mae 0.136  lr 3.00e-04  1,099 pos/s
+step     700  policy 4.0351  value 3.0393  acc 0.151  v_mae 0.131  lr 3.50e-04  1,104 pos/s
+step     800  policy 3.5329  value 3.0157  acc 0.195  v_mae 0.128  lr 4.00e-04  1,117 pos/s
+step     900  policy 3.2810  value 2.9769  acc 0.215  v_mae 0.125  lr 4.50e-04  1,115 pos/s
+step    1000  policy 3.1245  value 2.9645  acc 0.230  v_mae 0.123  lr 5.00e-04  1,109 pos/s
+step    1100  policy 2.9927  value 2.9283  acc 0.245  v_mae 0.121  lr 5.50e-04  1,104 pos/s
+step    1200  policy 2.9280  value 2.9158  acc 0.252  v_mae 0.119  lr 6.00e-04  1,111 pos/s
+step    1300  policy 2.8383  value 2.9068  acc 0.268  v_mae 0.118  lr 6.50e-04  1,113 pos/s
+step    1400  policy 2.8001  value 2.8980  acc 0.269  v_mae 0.116  lr 7.00e-04  1,086 pos/s
+step    1500  policy 2.7317  value 2.8754  acc 0.280  v_mae 0.116  lr 7.50e-04  1,088 pos/s
+step    1600  policy 2.7002  value 2.8765  acc 0.285  v_mae 0.114  lr 8.00e-04  1,092 pos/s
+step    1700  policy 2.6562  value 2.8460  acc 0.290  v_mae 0.111  lr 8.50e-04  1,090 pos/s
+step    1800  policy 2.6001  value 2.8256  acc 0.295  v_mae 0.111  lr 9.00e-04  1,091 pos/s
+step    1900  policy 2.5705  value 2.8269  acc 0.299  v_mae 0.110  lr 9.50e-04  1,088 pos/s
+step    2000  policy 2.5452  value 2.8337  acc 0.307  v_mae 0.110  lr 1.00e-03  1,091 pos/s
+  val @ 2000: policy 2.2951  value 2.4734  acc 0.357  v_mae 0.094
+step    2100  policy 2.5091  value 2.8198  acc 0.309  v_mae 0.109  lr 1.00e-03  962 pos/s
+step    2200  policy 2.4837  value 2.8182  acc 0.312  v_mae 0.110  lr 1.00e-03  1,093 pos/s
+step    2300  policy 2.4491  value 2.7907  acc 0.318  v_mae 0.106  lr 9.99e-04  1,092 pos/s
+step    2400  policy 2.3907  value 2.7786  acc 0.327  v_mae 0.106  lr 9.98e-04  1,086 pos/s
+step    2500  policy 2.3812  value 2.7638  acc 0.328  v_mae 0.104  lr 9.97e-04  1,093 pos/s
+step    2600  policy 2.3616  value 2.7474  acc 0.334  v_mae 0.103  lr 9.96e-04  1,090 pos/s
+step    2700  policy 2.3299  value 2.7381  acc 0.337  v_mae 0.102  lr 9.94e-04  1,086 pos/s
+step    2800  policy 2.3114  value 2.7340  acc 0.340  v_mae 0.101  lr 9.92e-04  1,091 pos/s
+step    2900  policy 2.2959  value 2.7281  acc 0.344  v_mae 0.100  lr 9.90e-04  1,087 pos/s
+step    3000  policy 2.2775  value 2.7081  acc 0.346  v_mae 0.098  lr 9.88e-04  1,088 pos/s
+step    3100  policy 2.2573  value 2.7035  acc 0.349  v_mae 0.099  lr 9.85e-04  1,078 pos/s
+step    3200  policy 2.2366  value 2.6956  acc 0.354  v_mae 0.097  lr 9.82e-04  1,090 pos/s
+step    3300  policy 2.2309  value 2.6846  acc 0.351  v_mae 0.096  lr 9.79e-04  1,086 pos/s
+step    3400  policy 2.2102  value 2.6913  acc 0.354  v_mae 0.097  lr 9.76e-04  1,094 pos/s
+step    3500  policy 2.1939  value 2.6819  acc 0.361  v_mae 0.095  lr 9.73e-04  1,088 pos/s
+step    3600  policy 2.1870  value 2.6642  acc 0.362  v_mae 0.094  lr 9.69e-04  1,086 pos/s
+step    3700  policy 2.1710  value 2.6406  acc 0.364  v_mae 0.092  lr 9.65e-04  1,085 pos/s
+step    3800  policy 2.1567  value 2.6333  acc 0.369  v_mae 0.091  lr 9.61e-04  1,094 pos/s
+step    3900  policy 2.1277  value 2.6298  acc 0.375  v_mae 0.091  lr 9.56e-04  1,090 pos/s
+step    4000  policy 2.1282  value 2.6201  acc 0.371  v_mae 0.091  lr 9.52e-04  1,092 pos/s
+  val @ 4000: policy 1.9744  value 2.3074  acc 0.417  v_mae 0.080
+step    4100  policy 2.1155  value 2.6273  acc 0.372  v_mae 0.091  lr 9.47e-04  957 pos/s
+step    4200  policy 2.0841  value 2.5866  acc 0.381  v_mae 0.094  lr 9.42e-04  1,095 pos/s
+step    4300  policy 2.0860  value 2.5696  acc 0.380  v_mae 0.091  lr 9.36e-04  1,041 pos/s
+step    4400  policy 2.0705  value 2.5664  acc 0.383  v_mae 0.091  lr 9.31e-04  1,055 pos/s
+step    4500  policy 2.0540  value 2.5614  acc 0.389  v_mae 0.090  lr 9.25e-04  1,062 pos/s
+step    4600  policy 2.0503  value 2.5456  acc 0.386  v_mae 0.090  lr 9.19e-04  1,091 pos/s
+step    4700  policy 2.0415  value 2.5318  acc 0.384  v_mae 0.087  lr 9.13e-04  1,095 pos/s
+step    4800  policy 2.0239  value 2.5220  acc 0.394  v_mae 0.087  lr 9.06e-04  1,097 pos/s
+step    4900  policy 2.0150  value 2.5101  acc 0.396  v_mae 0.086  lr 9.00e-04  1,088 pos/s
+step    5000  policy 2.0082  value 2.5077  acc 0.398  v_mae 0.086  lr 8.93e-04  1,087 pos/s
+step    5100  policy 2.0165  value 2.5155  acc 0.394  v_mae 0.086  lr 8.86e-04  1,084 pos/s
+step    5200  policy 2.0104  value 2.5001  acc 0.395  v_mae 0.085  lr 8.79e-04  1,088 pos/s
+step    5300  policy 1.9794  value 2.4946  acc 0.402  v_mae 0.085  lr 8.72e-04  1,092 pos/s
+step    5400  policy 1.9866  value 2.4843  acc 0.401  v_mae 0.083  lr 8.64e-04  1,073 pos/s
+step    5500  policy 1.9757  value 2.4874  acc 0.404  v_mae 0.083  lr 8.57e-04  1,083 pos/s
+step    5600  policy 1.9746  value 2.4748  acc 0.404  v_mae 0.082  lr 8.49e-04  1,075 pos/s
+step    5700  policy 1.9738  value 2.4605  acc 0.407  v_mae 0.080  lr 8.41e-04  1,084 pos/s
+step    5800  policy 1.9496  value 2.4789  acc 0.407  v_mae 0.082  lr 8.32e-04  1,094 pos/s
+step    5900  policy 1.9541  value 2.4667  acc 0.406  v_mae 0.081  lr 8.24e-04  1,087 pos/s
+step    6000  policy 1.9604  value 2.4487  acc 0.402  v_mae 0.080  lr 8.16e-04  1,093 pos/s
+  val @ 6000: policy 1.8612  value 2.2351  acc 0.445  v_mae 0.072
+step    6100  policy 1.9463  value 2.4537  acc 0.410  v_mae 0.081  lr 8.07e-04  953 pos/s
+step    6200  policy 1.9375  value 2.4370  acc 0.412  v_mae 0.078  lr 7.98e-04  1,074 pos/s
+step    6300  policy 1.9381  value 2.4424  acc 0.411  v_mae 0.079  lr 7.89e-04  1,079 pos/s
+step    6400  policy 1.9252  value 2.4328  acc 0.414  v_mae 0.079  lr 7.80e-04  1,083 pos/s
+step    6500  policy 1.9251  value 2.4257  acc 0.414  v_mae 0.079  lr 7.71e-04  1,077 pos/s
+step    6600  policy 1.9145  value 2.4216  acc 0.420  v_mae 0.078  lr 7.61e-04  1,070 pos/s
+step    6700  policy 1.9076  value 2.4292  acc 0.416  v_mae 0.077  lr 7.52e-04  1,084 pos/s
+step    6800  policy 1.9041  value 2.4244  acc 0.421  v_mae 0.077  lr 7.42e-04  1,082 pos/s
+step    6900  policy 1.9074  value 2.4091  acc 0.420  v_mae 0.076  lr 7.33e-04  1,089 pos/s
+step    7000  policy 1.9037  value 2.4103  acc 0.420  v_mae 0.076  lr 7.23e-04  1,078 pos/s
+step    7100  policy 1.8876  value 2.4058  acc 0.423  v_mae 0.077  lr 7.13e-04  1,076 pos/s
+step    7200  policy 1.9012  value 2.3887  acc 0.419  v_mae 0.074  lr 7.03e-04  1,057 pos/s
+step    7300  policy 1.8865  value 2.4016  acc 0.425  v_mae 0.076  lr 6.93e-04  1,063 pos/s
+step    7400  policy 1.8740  value 2.3828  acc 0.426  v_mae 0.073  lr 6.82e-04  1,081 pos/s
+step    7500  policy 1.8772  value 2.3768  acc 0.427  v_mae 0.074  lr 6.72e-04  1,083 pos/s
+step    7600  policy 1.8778  value 2.3699  acc 0.424  v_mae 0.073  lr 6.62e-04  1,084 pos/s
+step    7700  policy 1.8705  value 2.3677  acc 0.425  v_mae 0.073  lr 6.51e-04  1,084 pos/s
+step    7800  policy 1.8597  value 2.3694  acc 0.431  v_mae 0.073  lr 6.40e-04  1,084 pos/s
+step    7900  policy 1.8692  value 2.3638  acc 0.425  v_mae 0.072  lr 6.30e-04  1,083 pos/s
+step    8000  policy 1.8536  value 2.3601  acc 0.429  v_mae 0.072  lr 6.19e-04  1,085 pos/s
+  val @ 8000: policy 1.7994  value 2.1794  acc 0.459  v_mae 0.067
+step    8100  policy 1.8488  value 2.3480  acc 0.433  v_mae 0.072  lr 6.08e-04  955 pos/s
+step    8200  policy 1.8483  value 2.3819  acc 0.434  v_mae 0.073  lr 5.98e-04  1,077 pos/s
+step    8300  policy 1.8792  value 2.4943  acc 0.423  v_mae 0.077  lr 5.87e-04  1,085 pos/s
+step    8400  policy 1.8727  value 2.4650  acc 0.426  v_mae 0.075  lr 5.76e-04  1,084 pos/s
+step    8500  policy 1.8646  value 2.4584  acc 0.428  v_mae 0.076  lr 5.65e-04  1,085 pos/s
+step    8600  policy 1.8734  value 2.4448  acc 0.426  v_mae 0.074  lr 5.54e-04  1,084 pos/s
+step    8700  policy 1.8631  value 2.4276  acc 0.430  v_mae 0.073  lr 5.43e-04  1,085 pos/s
+step    8800  policy 1.8604  value 2.4261  acc 0.426  v_mae 0.073  lr 5.32e-04  1,086 pos/s
+step    8900  policy 1.8507  value 2.4302  acc 0.431  v_mae 0.073  lr 5.21e-04  1,085 pos/s
+step    9000  policy 1.8412  value 2.4099  acc 0.433  v_mae 0.072  lr 5.10e-04  1,085 pos/s
+step    9100  policy 1.8341  value 2.4192  acc 0.434  v_mae 0.072  lr 4.99e-04  1,080 pos/s
+step    9200  policy 1.8337  value 2.4106  acc 0.433  v_mae 0.071  lr 4.88e-04  1,082 pos/s
+step    9300  policy 1.8356  value 2.3946  acc 0.439  v_mae 0.070  lr 4.77e-04  1,082 pos/s
+step    9400  policy 1.8226  value 2.3991  acc 0.435  v_mae 0.071  lr 4.66e-04  1,082 pos/s
+step    9500  policy 1.8360  value 2.3970  acc 0.432  v_mae 0.071  lr 4.55e-04  1,085 pos/s
+step    9600  policy 1.8215  value 2.3857  acc 0.435  v_mae 0.069  lr 4.44e-04  1,085 pos/s
+step    9700  policy 1.8159  value 2.3841  acc 0.436  v_mae 0.069  lr 4.33e-04  1,086 pos/s
+step    9800  policy 1.8184  value 2.3887  acc 0.435  v_mae 0.070  lr 4.23e-04  1,086 pos/s
+step    9900  policy 1.8115  value 2.3653  acc 0.440  v_mae 0.068  lr 4.12e-04  1,086 pos/s
+step   10000  policy 1.8128  value 2.3764  acc 0.439  v_mae 0.069  lr 4.01e-04  1,086 pos/s
+  val @ 10000: policy 1.7565  value 2.1341  acc 0.472  v_mae 0.063
+step   10100  policy 1.8080  value 2.3771  acc 0.443  v_mae 0.069  lr 3.90e-04  960 pos/s
+step   10200  policy 1.8082  value 2.3542  acc 0.441  v_mae 0.068  lr 3.80e-04  1,085 pos/s
+step   10300  policy 1.7983  value 2.3651  acc 0.441  v_mae 0.068  lr 3.69e-04  1,085 pos/s
+step   10400  policy 1.7951  value 2.3520  acc 0.445  v_mae 0.067  lr 3.59e-04  1,084 pos/s
+step   10500  policy 1.7893  value 2.3415  acc 0.447  v_mae 0.066  lr 3.48e-04  1,085 pos/s
+step   10600  policy 1.7877  value 2.3587  acc 0.446  v_mae 0.068  lr 3.38e-04  1,086 pos/s
+step   10700  policy 1.7804  value 2.3462  acc 0.447  v_mae 0.067  lr 3.28e-04  1,086 pos/s
+step   10800  policy 1.7917  value 2.3375  acc 0.445  v_mae 0.065  lr 3.18e-04  1,085 pos/s
+step   10900  policy 1.7785  value 2.3402  acc 0.448  v_mae 0.067  lr 3.07e-04  1,085 pos/s
+step   11000  policy 1.7840  value 2.3395  acc 0.447  v_mae 0.066  lr 2.97e-04  1,084 pos/s
+step   11100  policy 1.7729  value 2.3325  acc 0.450  v_mae 0.066  lr 2.88e-04  1,079 pos/s
+step   11200  policy 1.7726  value 2.3346  acc 0.449  v_mae 0.065  lr 2.78e-04  1,079 pos/s
+step   11300  policy 1.7725  value 2.3311  acc 0.449  v_mae 0.065  lr 2.68e-04  1,078 pos/s
+step   11400  policy 1.7705  value 2.3160  acc 0.452  v_mae 0.064  lr 2.59e-04  1,085 pos/s
+step   11500  policy 1.7565  value 2.3205  acc 0.454  v_mae 0.064  lr 2.49e-04  1,085 pos/s
+step   11600  policy 1.7671  value 2.3184  acc 0.452  v_mae 0.064  lr 2.40e-04  1,085 pos/s
+step   11700  policy 1.7493  value 2.3145  acc 0.462  v_mae 0.064  lr 2.31e-04  1,081 pos/s
+step   11800  policy 1.7564  value 2.3042  acc 0.450  v_mae 0.063  lr 2.22e-04  1,084 pos/s
+step   11900  policy 1.7546  value 2.2953  acc 0.456  v_mae 0.062  lr 2.13e-04  1,085 pos/s
+step   12000  policy 1.7511  value 2.3041  acc 0.455  v_mae 0.063  lr 2.05e-04  1,084 pos/s
+  val @ 12000: policy 1.7249  value 2.1049  acc 0.480  v_mae 0.060
+step   12100  policy 1.7428  value 2.3028  acc 0.457  v_mae 0.063  lr 1.96e-04  954 pos/s
+step   12200  policy 1.7377  value 2.2987  acc 0.460  v_mae 0.063  lr 1.88e-04  1,086 pos/s
+step   12300  policy 1.7481  value 2.2948  acc 0.459  v_mae 0.063  lr 1.79e-04  1,076 pos/s
+step   12400  policy 1.7590  value 2.3313  acc 0.454  v_mae 0.065  lr 1.71e-04  1,086 pos/s
+step   12500  policy 1.7603  value 2.3242  acc 0.454  v_mae 0.064  lr 1.64e-04  1,086 pos/s
+step   12600  policy 1.7571  value 2.3276  acc 0.455  v_mae 0.065  lr 1.56e-04  1,085 pos/s
+step   12700  policy 1.7546  value 2.3189  acc 0.454  v_mae 0.064  lr 1.48e-04  1,084 pos/s
+step   12800  policy 1.7503  value 2.3175  acc 0.456  v_mae 0.064  lr 1.41e-04  1,084 pos/s
+step   12900  policy 1.7418  value 2.3168  acc 0.460  v_mae 0.064  lr 1.34e-04  1,083 pos/s
+step   13000  policy 1.7511  value 2.3256  acc 0.455  v_mae 0.065  lr 1.27e-04  1,084 pos/s
+step   13100  policy 1.7354  value 2.3094  acc 0.460  v_mae 0.064  lr 1.20e-04  1,079 pos/s
+step   13200  policy 1.7363  value 2.2973  acc 0.459  v_mae 0.063  lr 1.14e-04  1,084 pos/s
+step   13300  policy 1.7358  value 2.3110  acc 0.457  v_mae 0.064  lr 1.07e-04  1,085 pos/s
+step   13400  policy 1.7379  value 2.2995  acc 0.460  v_mae 0.062  lr 1.01e-04  1,086 pos/s
+step   13500  policy 1.7260  value 2.3016  acc 0.465  v_mae 0.062  lr 9.52e-05  1,085 pos/s
+step   13600  policy 1.7322  value 2.3059  acc 0.460  v_mae 0.063  lr 8.94e-05  1,084 pos/s
+step   13700  policy 1.7183  value 2.3008  acc 0.467  v_mae 0.063  lr 8.39e-05  1,084 pos/s
+step   13800  policy 1.7283  value 2.2854  acc 0.462  v_mae 0.062  lr 7.86e-05  1,085 pos/s
+step   13900  policy 1.7217  value 2.2931  acc 0.463  v_mae 0.062  lr 7.35e-05  1,086 pos/s
+step   14000  policy 1.7210  value 2.2887  acc 0.464  v_mae 0.062  lr 6.86e-05  1,085 pos/s
+  val @ 14000: policy 1.6996  value 2.0774  acc 0.487  v_mae 0.058
+step   14100  policy 1.7250  value 2.2822  acc 0.461  v_mae 0.062  lr 6.39e-05  958 pos/s
+step   14200  policy 1.7172  value 2.2868  acc 0.466  v_mae 0.062  lr 5.95e-05  1,085 pos/s
+step   14300  policy 1.7196  value 2.2910  acc 0.464  v_mae 0.062  lr 5.53e-05  1,085 pos/s
+step   14400  policy 1.7146  value 2.2725  acc 0.464  v_mae 0.061  lr 5.13e-05  1,084 pos/s
+step   14500  policy 1.7199  value 2.2832  acc 0.464  v_mae 0.062  lr 4.75e-05  1,082 pos/s
+step   14600  policy 1.7177  value 2.2759  acc 0.464  v_mae 0.061  lr 4.40e-05  1,084 pos/s
+step   14700  policy 1.7155  value 2.2811  acc 0.462  v_mae 0.062  lr 4.07e-05  1,085 pos/s
+step   14800  policy 1.7112  value 2.2710  acc 0.467  v_mae 0.061  lr 3.77e-05  1,084 pos/s
+step   14900  policy 1.7156  value 2.2726  acc 0.467  v_mae 0.061  lr 3.49e-05  1,085 pos/s
+step   15000  policy 1.7162  value 2.2847  acc 0.466  v_mae 0.062  lr 3.23e-05  1,086 pos/s
+step   15100  policy 1.7125  value 2.2780  acc 0.467  v_mae 0.061  lr 3.00e-05  1,080 pos/s
+step   15200  policy 1.7076  value 2.2678  acc 0.468  v_mae 0.061  lr 2.79e-05  1,082 pos/s
+step   15300  policy 1.7087  value 2.2653  acc 0.468  v_mae 0.061  lr 2.60e-05  1,084 pos/s
+step   15400  policy 1.7143  value 2.2706  acc 0.467  v_mae 0.061  lr 2.44e-05  1,083 pos/s
+step   15500  policy 1.7110  value 2.2765  acc 0.468  v_mae 0.061  lr 2.31e-05  1,084 pos/s
+step   15600  policy 1.7052  value 2.2621  acc 0.469  v_mae 0.061  lr 2.20e-05  1,084 pos/s
+step   15700  policy 1.7094  value 2.2776  acc 0.466  v_mae 0.061  lr 2.11e-05  1,085 pos/s
+step   15800  policy 1.7079  value 2.2725  acc 0.465  v_mae 0.061  lr 2.05e-05  1,085 pos/s
+step   15900  policy 1.7122  value 2.2715  acc 0.468  v_mae 0.061  lr 2.01e-05  1,081 pos/s
+step   16000  policy 1.7051  value 2.2644  acc 0.467  v_mae 0.061  lr 2.00e-05  1,079 pos/s
+  val @ 16000: policy 1.6876  value 2.0642  acc 0.491  v_mae 0.057
+finished at step 16000; checkpoints in runs/pilot/small
+=== rec1  Wed Dec  2 23:49:57 EST 2026
+model: rec1  3.5M params  device=mps  amp=None
+step     100  policy 8.1535  value 3.9275  acc 0.002  v_mae 0.184  lr 5.00e-05  1,042 pos/s
+step     200  policy 5.7177  value 3.4465  acc 0.021  v_mae 0.184  lr 1.00e-04  968 pos/s
+step     300  policy 5.1982  value 3.3156  acc 0.045  v_mae 0.181  lr 1.50e-04  1,031 pos/s
+step     400  policy 5.0473  value 3.2384  acc 0.057  v_mae 0.171  lr 2.00e-04  1,013 pos/s
+step     500  policy 4.9401  value 3.1823  acc 0.064  v_mae 0.158  lr 2.50e-04  986 pos/s
+step     600  policy 4.8035  value 3.1065  acc 0.077  v_mae 0.141  lr 3.00e-04  1,004 pos/s
+step     700  policy 4.6459  value 3.0754  acc 0.099  v_mae 0.135  lr 3.50e-04  1,025 pos/s
+step     800  policy 4.2944  value 3.0583  acc 0.126  v_mae 0.132  lr 4.00e-04  1,004 pos/s
+step     900  policy 3.9624  value 3.0250  acc 0.151  v_mae 0.130  lr 4.50e-04  1,002 pos/s
+step    1000  policy 3.7366  value 3.0147  acc 0.163  v_mae 0.128  lr 5.00e-04  1,022 pos/s
+step    1100  policy 3.5784  value 3.0007  acc 0.176  v_mae 0.129  lr 5.50e-04  1,028 pos/s
+step    1200  policy 3.4819  value 2.9761  acc 0.181  v_mae 0.127  lr 6.00e-04  1,001 pos/s
+step    1300  policy 3.3628  value 2.9623  acc 0.196  v_mae 0.126  lr 6.50e-04  1,025 pos/s
+step    1400  policy 3.2847  value 2.9690  acc 0.201  v_mae 0.125  lr 7.00e-04  983 pos/s
+step    1500  policy 3.2109  value 2.9371  acc 0.207  v_mae 0.124  lr 7.50e-04  978 pos/s
+step    1600  policy 3.1468  value 2.9446  acc 0.218  v_mae 0.123  lr 8.00e-04  990 pos/s
+step    1700  policy 3.0910  value 2.9219  acc 0.220  v_mae 0.120  lr 8.50e-04  989 pos/s
+step    1800  policy 3.0240  value 2.8966  acc 0.227  v_mae 0.120  lr 9.00e-04  1,034 pos/s
+step    1900  policy 2.9654  value 2.9009  acc 0.235  v_mae 0.119  lr 9.50e-04  1,017 pos/s
+step    2000  policy 2.9292  value 2.8907  acc 0.239  v_mae 0.118  lr 1.00e-03  984 pos/s
+  val @ 2000: policy 2.6475  value 2.5525  acc 0.293  v_mae 0.103
+step    2100  policy 2.8666  value 2.8851  acc 0.251  v_mae 0.117  lr 1.00e-03  906 pos/s
+step    2200  policy 2.8173  value 2.8724  acc 0.255  v_mae 0.117  lr 1.00e-03  1,037 pos/s
+step    2300  policy 2.7779  value 2.8539  acc 0.263  v_mae 0.114  lr 9.99e-04  972 pos/s
+step    2400  policy 2.7141  value 2.8403  acc 0.271  v_mae 0.113  lr 9.98e-04  990 pos/s
+step    2500  policy 2.6753  value 2.8214  acc 0.275  v_mae 0.110  lr 9.97e-04  1,048 pos/s
+step    2600  policy 2.6248  value 2.8353  acc 0.283  v_mae 0.113  lr 9.96e-04  1,013 pos/s
+step    2700  policy 2.5846  value 2.8103  acc 0.289  v_mae 0.110  lr 9.94e-04  1,040 pos/s
+step    2800  policy 2.5515  value 2.8098  acc 0.296  v_mae 0.109  lr 9.92e-04  989 pos/s
+step    2900  policy 2.5172  value 2.8157  acc 0.301  v_mae 0.109  lr 9.90e-04  979 pos/s
+step    3000  policy 2.4734  value 2.7789  acc 0.306  v_mae 0.105  lr 9.88e-04  988 pos/s
+step    3100  policy 2.4519  value 2.7682  acc 0.306  v_mae 0.105  lr 9.85e-04  917 pos/s
+step    3200  policy 2.4271  value 2.7817  acc 0.315  v_mae 0.106  lr 9.82e-04  966 pos/s
+step    3300  policy 2.3952  value 2.7588  acc 0.319  v_mae 0.103  lr 9.79e-04  1,023 pos/s
+step    3400  policy 2.3848  value 2.7618  acc 0.319  v_mae 0.105  lr 9.76e-04  1,021 pos/s
+step    3500  policy 2.3536  value 2.7518  acc 0.327  v_mae 0.102  lr 9.73e-04  936 pos/s
+step    3600  policy 2.3441  value 2.7382  acc 0.329  v_mae 0.101  lr 9.69e-04  1,023 pos/s
+step    3700  policy 2.3364  value 2.7402  acc 0.332  v_mae 0.101  lr 9.65e-04  954 pos/s
+step    3800  policy 2.2954  value 2.7101  acc 0.338  v_mae 0.098  lr 9.61e-04  1,018 pos/s
+step    3900  policy 2.2860  value 2.7165  acc 0.341  v_mae 0.099  lr 9.56e-04  1,021 pos/s
+step    4000  policy 2.2750  value 2.7156  acc 0.339  v_mae 0.100  lr 9.52e-04  979 pos/s
+  val @ 4000: policy 2.1053  value 2.3984  acc 0.385  v_mae 0.088
+step    4100  policy 2.2688  value 2.7049  acc 0.340  v_mae 0.098  lr 9.47e-04  807 pos/s
+step    4200  policy 2.2243  value 2.7097  acc 0.349  v_mae 0.106  lr 9.42e-04  944 pos/s
+step    4300  policy 2.2362  value 2.6610  acc 0.349  v_mae 0.100  lr 9.36e-04  986 pos/s
+step    4400  policy 2.2131  value 2.6749  acc 0.352  v_mae 0.101  lr 9.31e-04  954 pos/s
+step    4500  policy 2.1984  value 2.6484  acc 0.357  v_mae 0.098  lr 9.25e-04  915 pos/s
+step    4600  policy 2.1831  value 2.6388  acc 0.359  v_mae 0.098  lr 9.19e-04  953 pos/s
+step    4700  policy 2.1760  value 2.6297  acc 0.357  v_mae 0.096  lr 9.13e-04  993 pos/s
+step    4800  policy 2.1535  value 2.6357  acc 0.365  v_mae 0.098  lr 9.06e-04  1,031 pos/s
+step    4900  policy 2.1485  value 2.6056  acc 0.369  v_mae 0.095  lr 9.00e-04  943 pos/s
+step    5000  policy 2.1556  value 2.5904  acc 0.362  v_mae 0.094  lr 8.93e-04  927 pos/s
+step    5100  policy 2.1436  value 2.6057  acc 0.368  v_mae 0.094  lr 8.86e-04  983 pos/s
+step    5200  policy 2.1449  value 2.5822  acc 0.365  v_mae 0.092  lr 8.79e-04  997 pos/s
+step    5300  policy 2.1072  value 2.5656  acc 0.374  v_mae 0.091  lr 8.72e-04  983 pos/s
+step    5400  policy 2.1055  value 2.5816  acc 0.375  v_mae 0.092  lr 8.64e-04  966 pos/s
+step    5500  policy 2.0975  value 2.5813  acc 0.375  v_mae 0.092  lr 8.57e-04  919 pos/s
+step    5600  policy 2.0970  value 2.5659  acc 0.374  v_mae 0.090  lr 8.49e-04  945 pos/s
+step    5700  policy 2.0988  value 2.5567  acc 0.376  v_mae 0.089  lr 8.41e-04  957 pos/s
+step    5800  policy 2.0736  value 2.5672  acc 0.380  v_mae 0.090  lr 8.32e-04  940 pos/s
+step    5900  policy 2.0715  value 2.5678  acc 0.380  v_mae 0.091  lr 8.24e-04  985 pos/s
+step    6000  policy 2.0808  value 2.5443  acc 0.380  v_mae 0.088  lr 8.16e-04  958 pos/s
+  val @ 6000: policy 1.9609  value 2.3205  acc 0.418  v_mae 0.079
+step    6100  policy 2.0726  value 2.5306  acc 0.380  v_mae 0.087  lr 8.07e-04  900 pos/s
+step    6200  policy 2.0555  value 2.5267  acc 0.387  v_mae 0.086  lr 7.98e-04  1,038 pos/s
+step    6300  policy 2.0526  value 2.5190  acc 0.385  v_mae 0.085  lr 7.89e-04  1,004 pos/s
+step    6400  policy 2.0481  value 2.5270  acc 0.384  v_mae 0.088  lr 7.80e-04  983 pos/s
+step    6500  policy 2.0433  value 2.5165  acc 0.385  v_mae 0.086  lr 7.71e-04  1,011 pos/s
+step    6600  policy 2.0309  value 2.5262  acc 0.391  v_mae 0.087  lr 7.61e-04  950 pos/s
+step    6700  policy 2.0211  value 2.5193  acc 0.391  v_mae 0.085  lr 7.52e-04  924 pos/s
+step    6800  policy 2.0160  value 2.5128  acc 0.394  v_mae 0.085  lr 7.42e-04  950 pos/s
+step    6900  policy 2.0078  value 2.5031  acc 0.398  v_mae 0.084  lr 7.33e-04  914 pos/s
+step    7000  policy 2.0130  value 2.4945  acc 0.392  v_mae 0.083  lr 7.23e-04  969 pos/s
+step    7100  policy 2.0027  value 2.4908  acc 0.398  v_mae 0.084  lr 7.13e-04  975 pos/s
+step    7200  policy 2.0034  value 2.4847  acc 0.396  v_mae 0.082  lr 7.03e-04  965 pos/s
+step    7300  policy 1.9951  value 2.4915  acc 0.399  v_mae 0.084  lr 6.93e-04  914 pos/s
+step    7400  policy 1.9835  value 2.4710  acc 0.400  v_mae 0.081  lr 6.82e-04  925 pos/s
+step    7500  policy 1.9831  value 2.4721  acc 0.400  v_mae 0.082  lr 6.72e-04  1,010 pos/s
+step    7600  policy 1.9878  value 2.4664  acc 0.396  v_mae 0.081  lr 6.62e-04  1,021 pos/s
+step    7700  policy 1.9724  value 2.4684  acc 0.402  v_mae 0.081  lr 6.51e-04  936 pos/s
+step    7800  policy 1.9728  value 2.4580  acc 0.401  v_mae 0.080  lr 6.40e-04  928 pos/s
+step    7900  policy 1.9700  value 2.4645  acc 0.400  v_mae 0.080  lr 6.30e-04  952 pos/s
+step    8000  policy 1.9661  value 2.4477  acc 0.402  v_mae 0.079  lr 6.19e-04  976 pos/s
+  val @ 8000: policy 1.8858  value 2.2647  acc 0.440  v_mae 0.074
+step    8100  policy 1.9606  value 2.4545  acc 0.407  v_mae 0.080  lr 6.08e-04  847 pos/s
+step    8200  policy 1.9611  value 2.4714  acc 0.404  v_mae 0.080  lr 5.98e-04  983 pos/s
+step    8300  policy 1.9909  value 2.5861  acc 0.397  v_mae 0.085  lr 5.87e-04  908 pos/s
+step    8400  policy 1.9856  value 2.5580  acc 0.396  v_mae 0.083  lr 5.76e-04  929 pos/s
+step    8500  policy 1.9742  value 2.5439  acc 0.404  v_mae 0.083  lr 5.65e-04  984 pos/s
+step    8600  policy 1.9808  value 2.5344  acc 0.400  v_mae 0.081  lr 5.54e-04  1,024 pos/s
+step    8700  policy 1.9667  value 2.5256  acc 0.405  v_mae 0.081  lr 5.43e-04  941 pos/s
+step    8800  policy 1.9646  value 2.5166  acc 0.404  v_mae 0.080  lr 5.32e-04  948 pos/s
+step    8900  policy 1.9602  value 2.5324  acc 0.404  v_mae 0.082  lr 5.21e-04  961 pos/s
+step    9000  policy 1.9494  value 2.5015  acc 0.407  v_mae 0.079  lr 5.10e-04  938 pos/s
+step    9100  policy 1.9428  value 2.5163  acc 0.407  v_mae 0.080  lr 4.99e-04  947 pos/s
+step    9200  policy 1.9393  value 2.5016  acc 0.410  v_mae 0.079  lr 4.88e-04  916 pos/s
+step    9300  policy 1.9374  value 2.4904  acc 0.414  v_mae 0.078  lr 4.77e-04  889 pos/s
+step    9400  policy 1.9313  value 2.4969  acc 0.413  v_mae 0.078  lr 4.66e-04  929 pos/s
+step    9500  policy 1.9405  value 2.4897  acc 0.408  v_mae 0.078  lr 4.55e-04  949 pos/s
+step    9600  policy 1.9327  value 2.4868  acc 0.408  v_mae 0.077  lr 4.44e-04  923 pos/s
+step    9700  policy 1.9177  value 2.4796  acc 0.413  v_mae 0.076  lr 4.33e-04  917 pos/s
+step    9800  policy 1.9179  value 2.4786  acc 0.413  v_mae 0.077  lr 4.23e-04  909 pos/s
+step    9900  policy 1.9189  value 2.4587  acc 0.413  v_mae 0.075  lr 4.12e-04  943 pos/s
+step   10000  policy 1.9149  value 2.4775  acc 0.414  v_mae 0.077  lr 4.01e-04  922 pos/s
+  val @ 10000: policy 1.8402  value 2.2170  acc 0.449  v_mae 0.070
+step   10100  policy 1.9090  value 2.4690  acc 0.417  v_mae 0.076  lr 3.90e-04  829 pos/s
+step   10200  policy 1.9116  value 2.4594  acc 0.416  v_mae 0.076  lr 3.80e-04  953 pos/s
+step   10300  policy 1.9034  value 2.4604  acc 0.418  v_mae 0.076  lr 3.69e-04  980 pos/s
+step   10400  policy 1.8974  value 2.4504  acc 0.422  v_mae 0.074  lr 3.59e-04  1,001 pos/s
+step   10500  policy 1.8981  value 2.4368  acc 0.420  v_mae 0.074  lr 3.48e-04  1,093 pos/s
+step   10600  policy 1.8906  value 2.4369  acc 0.421  v_mae 0.074  lr 3.38e-04  1,036 pos/s
+step   10700  policy 1.8831  value 2.4402  acc 0.421  v_mae 0.074  lr 3.28e-04  1,063 pos/s
+step   10800  policy 1.8873  value 2.4331  acc 0.423  v_mae 0.073  lr 3.18e-04  1,004 pos/s
+step   10900  policy 1.8780  value 2.4360  acc 0.421  v_mae 0.074  lr 3.07e-04  1,018 pos/s
+step   11000  policy 1.8882  value 2.4293  acc 0.423  v_mae 0.073  lr 2.97e-04  967 pos/s
+step   11100  policy 1.8761  value 2.4340  acc 0.422  v_mae 0.073  lr 2.88e-04  1,007 pos/s
+step   11200  policy 1.8725  value 2.4262  acc 0.425  v_mae 0.072  lr 2.78e-04  966 pos/s
+step   11300  policy 1.8682  value 2.4260  acc 0.427  v_mae 0.072  lr 2.68e-04  963 pos/s
+step   11400  policy 1.8732  value 2.4121  acc 0.428  v_mae 0.071  lr 2.59e-04  1,028 pos/s
+step   11500  policy 1.8647  value 2.4129  acc 0.428  v_mae 0.071  lr 2.49e-04  1,041 pos/s
+step   11600  policy 1.8749  value 2.4122  acc 0.424  v_mae 0.071  lr 2.40e-04  937 pos/s
+step   11700  policy 1.8545  value 2.4081  acc 0.436  v_mae 0.071  lr 2.31e-04  1,000 pos/s
+step   11800  policy 1.8588  value 2.4050  acc 0.425  v_mae 0.071  lr 2.22e-04  1,016 pos/s
+step   11900  policy 1.8570  value 2.3881  acc 0.431  v_mae 0.069  lr 2.13e-04  949 pos/s
+step   12000  policy 1.8508  value 2.3952  acc 0.430  v_mae 0.070  lr 2.05e-04  993 pos/s
+  val @ 12000: policy 1.8095  value 2.1826  acc 0.459  v_mae 0.067
+step   12100  policy 1.8435  value 2.3965  acc 0.432  v_mae 0.070  lr 1.96e-04  877 pos/s
+step   12200  policy 1.8422  value 2.3990  acc 0.436  v_mae 0.071  lr 1.88e-04  932 pos/s
+step   12300  policy 1.8470  value 2.4041  acc 0.433  v_mae 0.070  lr 1.79e-04  993 pos/s
+step   12400  policy 1.8621  value 2.4217  acc 0.428  v_mae 0.072  lr 1.71e-04  976 pos/s
+step   12500  policy 1.8596  value 2.4182  acc 0.429  v_mae 0.072  lr 1.64e-04  972 pos/s
+step   12600  policy 1.8532  value 2.4165  acc 0.431  v_mae 0.072  lr 1.56e-04  1,008 pos/s
+step   12700  policy 1.8568  value 2.4053  acc 0.430  v_mae 0.070  lr 1.48e-04  1,018 pos/s
+step   12800  policy 1.8431  value 2.4014  acc 0.435  v_mae 0.070  lr 1.41e-04  940 pos/s
+step   12900  policy 1.8356  value 2.3973  acc 0.436  v_mae 0.070  lr 1.34e-04  962 pos/s
+step   13000  policy 1.8488  value 2.4163  acc 0.431  v_mae 0.071  lr 1.27e-04  982 pos/s
+step   13100  policy 1.8301  value 2.3958  acc 0.435  v_mae 0.071  lr 1.20e-04  1,006 pos/s
+step   13200  policy 1.8381  value 2.3850  acc 0.432  v_mae 0.070  lr 1.14e-04  1,066 pos/s
+step   13300  policy 1.8317  value 2.3948  acc 0.435  v_mae 0.071  lr 1.07e-04  1,005 pos/s
+step   13400  policy 1.8317  value 2.3813  acc 0.433  v_mae 0.069  lr 1.01e-04  1,027 pos/s
+step   13500  policy 1.8243  value 2.3925  acc 0.438  v_mae 0.069  lr 9.52e-05  955 pos/s
+step   13600  policy 1.8282  value 2.3900  acc 0.434  v_mae 0.070  lr 8.94e-05  988 pos/s
+step   13700  policy 1.8164  value 2.3835  acc 0.442  v_mae 0.069  lr 8.39e-05  1,000 pos/s
+step   13800  policy 1.8270  value 2.3705  acc 0.437  v_mae 0.068  lr 7.86e-05  1,022 pos/s
+step   13900  policy 1.8210  value 2.3815  acc 0.436  v_mae 0.069  lr 7.35e-05  1,019 pos/s
+step   14000  policy 1.8168  value 2.3697  acc 0.437  v_mae 0.068  lr 6.86e-05  1,002 pos/s
+  val @ 14000: policy 1.7855  value 2.1496  acc 0.465  v_mae 0.064
+step   14100  policy 1.8184  value 2.3689  acc 0.435  v_mae 0.068  lr 6.39e-05  857 pos/s
+step   14200  policy 1.8126  value 2.3718  acc 0.441  v_mae 0.069  lr 5.95e-05  984 pos/s
+step   14300  policy 1.8160  value 2.3762  acc 0.442  v_mae 0.068  lr 5.53e-05  977 pos/s
+step   14400  policy 1.8114  value 2.3583  acc 0.440  v_mae 0.068  lr 5.13e-05  977 pos/s
+step   14500  policy 1.8171  value 2.3672  acc 0.440  v_mae 0.068  lr 4.75e-05  1,006 pos/s
+step   14600  policy 1.8149  value 2.3586  acc 0.441  v_mae 0.068  lr 4.40e-05  999 pos/s
+step   14700  policy 1.8150  value 2.3670  acc 0.439  v_mae 0.068  lr 4.07e-05  985 pos/s
+step   14800  policy 1.8128  value 2.3579  acc 0.442  v_mae 0.068  lr 3.77e-05  981 pos/s
+step   14900  policy 1.8179  value 2.3575  acc 0.443  v_mae 0.068  lr 3.49e-05  986 pos/s
+step   15000  policy 1.8116  value 2.3691  acc 0.441  v_mae 0.068  lr 3.23e-05  993 pos/s
+step   15100  policy 1.8112  value 2.3597  acc 0.442  v_mae 0.067  lr 3.00e-05  1,002 pos/s
+step   15200  policy 1.8029  value 2.3558  acc 0.444  v_mae 0.067  lr 2.79e-05  1,000 pos/s
+step   15300  policy 1.8051  value 2.3509  acc 0.445  v_mae 0.067  lr 2.60e-05  1,017 pos/s
+step   15400  policy 1.8128  value 2.3515  acc 0.440  v_mae 0.067  lr 2.44e-05  999 pos/s
+step   15500  policy 1.8052  value 2.3594  acc 0.446  v_mae 0.067  lr 2.31e-05  953 pos/s
+step   15600  policy 1.8005  value 2.3447  acc 0.444  v_mae 0.067  lr 2.20e-05  961 pos/s
+step   15700  policy 1.8089  value 2.3645  acc 0.442  v_mae 0.067  lr 2.11e-05  1,049 pos/s
+step   15800  policy 1.8022  value 2.3552  acc 0.444  v_mae 0.067  lr 2.05e-05  953 pos/s
+step   15900  policy 1.8104  value 2.3558  acc 0.441  v_mae 0.067  lr 2.01e-05  1,016 pos/s
+step   16000  policy 1.8023  value 2.3553  acc 0.447  v_mae 0.068  lr 2.00e-05  1,042 pos/s
+  val @ 16000: policy 1.7732  value 2.1362  acc 0.468  v_mae 0.063
+finished at step 16000; checkpoints in runs/pilot/rec1
+=== rec4  Thu Dec  3 02:10:12 EST 2026
+model: rec4  8.2M params  device=mps  amp=None
+step     100  policy 8.2131  value 3.8920  acc 0.002  v_mae 0.184  lr 5.00e-05  1,044 pos/s
+step     200  policy 5.8036  value 3.4672  acc 0.020  v_mae 0.184  lr 1.00e-04  1,058 pos/s
+step     300  policy 5.2323  value 3.3227  acc 0.043  v_mae 0.181  lr 1.50e-04  1,007 pos/s
+step     400  policy 5.0512  value 3.2442  acc 0.056  v_mae 0.172  lr 2.00e-04  1,031 pos/s
+step     500  policy 4.8942  value 3.2197  acc 0.068  v_mae 0.166  lr 2.50e-04  1,057 pos/s
+step     600  policy 4.6775  value 3.1788  acc 0.091  v_mae 0.159  lr 3.00e-04  981 pos/s
+step     700  policy 4.4636  value 3.0979  acc 0.115  v_mae 0.141  lr 3.50e-04  1,055 pos/s
+step     800  policy 4.1825  value 3.0695  acc 0.140  v_mae 0.134  lr 4.00e-04  1,077 pos/s
+step     900  policy 3.7977  value 3.0322  acc 0.173  v_mae 0.133  lr 4.50e-04  1,167 pos/s
+step    1000  policy 3.4854  value 3.0228  acc 0.199  v_mae 0.131  lr 5.00e-04  1,059 pos/s
+step    1100  policy 3.2453  value 2.9879  acc 0.213  v_mae 0.128  lr 5.50e-04  1,098 pos/s
+step    1200  policy 3.1458  value 2.9759  acc 0.221  v_mae 0.127  lr 6.00e-04  1,082 pos/s
+step    1300  policy 3.0118  value 2.9451  acc 0.239  v_mae 0.123  lr 6.50e-04  1,083 pos/s
+step    1400  policy 2.9363  value 2.9582  acc 0.242  v_mae 0.124  lr 7.00e-04  1,089 pos/s
+step    1500  policy 2.8586  value 2.9481  acc 0.252  v_mae 0.125  lr 7.50e-04  1,076 pos/s
+step    1600  policy 2.8073  value 2.9199  acc 0.261  v_mae 0.119  lr 8.00e-04  1,062 pos/s
+step    1700  policy 2.7338  value 2.9105  acc 0.268  v_mae 0.119  lr 8.50e-04  1,073 pos/s
+step    1800  policy 2.6674  value 2.8955  acc 0.278  v_mae 0.119  lr 9.00e-04  1,038 pos/s
+step    1900  policy 2.6307  value 2.8859  acc 0.283  v_mae 0.117  lr 9.50e-04  1,094 pos/s
+step    2000  policy 2.5701  value 2.9027  acc 0.293  v_mae 0.118  lr 1.00e-03  1,013 pos/s
+  val @ 2000: policy 2.3312  value 2.5253  acc 0.342  v_mae 0.099
+step    2100  policy 2.5344  value 2.8771  acc 0.298  v_mae 0.115  lr 1.00e-03  914 pos/s
+step    2200  policy 2.4694  value 2.8381  acc 0.305  v_mae 0.111  lr 1.00e-03  1,035 pos/s
+step    2300  policy 2.4530  value 2.8445  acc 0.310  v_mae 0.112  lr 9.99e-04  978 pos/s
+step    2400  policy 2.4087  value 2.8054  acc 0.318  v_mae 0.108  lr 9.98e-04  1,076 pos/s
+step    2500  policy 2.3783  value 2.7940  acc 0.320  v_mae 0.108  lr 9.97e-04  974 pos/s
+step    2600  policy 2.3670  value 2.8009  acc 0.324  v_mae 0.109  lr 9.96e-04  1,103 pos/s
+step    2700  policy 2.3337  value 2.8133  acc 0.329  v_mae 0.110  lr 9.94e-04  1,079 pos/s
+step    2800  policy 2.3080  value 2.7822  acc 0.335  v_mae 0.106  lr 9.92e-04  964 pos/s
+step    2900  policy 2.3028  value 2.7698  acc 0.336  v_mae 0.103  lr 9.90e-04  990 pos/s
+step    3000  policy 2.2644  value 2.7503  acc 0.345  v_mae 0.102  lr 9.88e-04  1,074 pos/s
+step    3100  policy 2.2698  value 2.7426  acc 0.338  v_mae 0.102  lr 9.85e-04  1,121 pos/s
+step    3200  policy 2.2442  value 2.7736  acc 0.344  v_mae 0.105  lr 9.82e-04  1,116 pos/s
+step    3300  policy 2.2328  value 2.7279  acc 0.346  v_mae 0.100  lr 9.79e-04  1,108 pos/s
+step    3400  policy 2.2332  value 2.7756  acc 0.343  v_mae 0.105  lr 9.76e-04  1,171 pos/s
+step    3500  policy 2.2115  value 2.7622  acc 0.351  v_mae 0.103  lr 9.73e-04  1,044 pos/s
+step    3600  policy 2.1986  value 2.7681  acc 0.356  v_mae 0.105  lr 9.69e-04  1,084 pos/s
+step    3700  policy 2.1939  value 2.7322  acc 0.355  v_mae 0.101  lr 9.65e-04  1,136 pos/s
+step    3800  policy 2.1682  value 2.6897  acc 0.365  v_mae 0.095  lr 9.61e-04  1,080 pos/s
+step    3900  policy 2.1605  value 2.7583  acc 0.364  v_mae 0.104  lr 9.56e-04  1,108 pos/s
+step    4000  policy 2.1493  value 2.6859  acc 0.360  v_mae 0.096  lr 9.52e-04  1,011 pos/s
+  val @ 4000: policy 1.9753  value 2.3650  acc 0.414  v_mae 0.084
+step    4100  policy 2.1348  value 2.6887  acc 0.367  v_mae 0.096  lr 9.47e-04  1,011 pos/s
+step    4200  policy 2.1139  value 2.6572  acc 0.370  v_mae 0.100  lr 9.42e-04  1,119 pos/s
+step    4300  policy 2.1002  value 2.6319  acc 0.374  v_mae 0.096  lr 9.36e-04  1,148 pos/s
+step    4400  policy 2.0902  value 2.6291  acc 0.378  v_mae 0.096  lr 9.31e-04  1,089 pos/s
+step    4500  policy 2.0780  value 2.6105  acc 0.377  v_mae 0.094  lr 9.25e-04  1,018 pos/s
+step    4600  policy 2.0738  value 2.6069  acc 0.381  v_mae 0.095  lr 9.19e-04  1,138 pos/s
+step    4700  policy 2.0673  value 2.5911  acc 0.379  v_mae 0.092  lr 9.13e-04  1,139 pos/s
+step    4800  policy 2.0572  value 2.6418  acc 0.384  v_mae 0.098  lr 9.06e-04  1,125 pos/s
+step    4900  policy 2.0562  value 2.6377  acc 0.382  v_mae 0.099  lr 9.00e-04  1,097 pos/s
+step    5000  policy 2.0438  value 2.5676  acc 0.387  v_mae 0.092  lr 8.93e-04  1,110 pos/s
+step    5100  policy 2.0430  value 2.5792  acc 0.388  v_mae 0.091  lr 8.86e-04  1,061 pos/s
+step    5200  policy 2.0438  value 2.5654  acc 0.386  v_mae 0.091  lr 8.79e-04  1,138 pos/s
+step    5300  policy 2.0135  value 2.5453  acc 0.393  v_mae 0.089  lr 8.72e-04  1,096 pos/s
+step    5400  policy 2.0177  value 2.5600  acc 0.394  v_mae 0.089  lr 8.64e-04  1,134 pos/s
+step    5500  policy 2.0109  value 2.5708  acc 0.394  v_mae 0.090  lr 8.57e-04  1,071 pos/s
+step    5600  policy 2.0128  value 2.5600  acc 0.392  v_mae 0.089  lr 8.49e-04  1,169 pos/s
+step    5700  policy 2.0048  value 2.5316  acc 0.397  v_mae 0.087  lr 8.41e-04  1,038 pos/s
+step    5800  policy 1.9997  value 2.5914  acc 0.398  v_mae 0.092  lr 8.32e-04  1,160 pos/s
+step    5900  policy 2.0000  value 2.5314  acc 0.395  v_mae 0.087  lr 8.24e-04  1,227 pos/s
+step    6000  policy 1.9923  value 2.5166  acc 0.396  v_mae 0.085  lr 8.16e-04  1,102 pos/s
+  val @ 6000: policy 1.8790  value 2.2855  acc 0.436  v_mae 0.075
+step    6100  policy 1.9903  value 2.5117  acc 0.398  v_mae 0.085  lr 8.07e-04  1,034 pos/s
+step    6200  policy 1.9641  value 2.4994  acc 0.404  v_mae 0.083  lr 7.98e-04  1,058 pos/s
+step    6300  policy 1.9723  value 2.5269  acc 0.404  v_mae 0.086  lr 7.89e-04  1,223 pos/s
+step    6400  policy 1.9655  value 2.5134  acc 0.402  v_mae 0.086  lr 7.80e-04  1,167 pos/s
+step    6500  policy 1.9618  value 2.4972  acc 0.403  v_mae 0.084  lr 7.71e-04  1,120 pos/s
+step    6600  policy 1.9489  value 2.5049  acc 0.408  v_mae 0.085  lr 7.61e-04  1,065 pos/s
+step    6700  policy 1.9450  value 2.4972  acc 0.409  v_mae 0.083  lr 7.52e-04  1,145 pos/s
+step    6800  policy 1.9453  value 2.5165  acc 0.407  v_mae 0.085  lr 7.42e-04  1,081 pos/s
+step    6900  policy 1.9415  value 2.4749  acc 0.410  v_mae 0.081  lr 7.33e-04  1,109 pos/s
+step    7000  policy 1.9385  value 2.4996  acc 0.411  v_mae 0.083  lr 7.23e-04  1,103 pos/s
+step    7100  policy 1.9263  value 2.4667  acc 0.415  v_mae 0.082  lr 7.13e-04  1,050 pos/s
+step    7200  policy 1.9390  value 2.4660  acc 0.411  v_mae 0.080  lr 7.03e-04  1,145 pos/s
+step    7300  policy 1.9247  value 2.4880  acc 0.412  v_mae 0.083  lr 6.93e-04  1,139 pos/s
+step    7400  policy 1.9109  value 2.4528  acc 0.414  v_mae 0.079  lr 6.82e-04  1,086 pos/s
+step    7500  policy 1.9163  value 2.5078  acc 0.416  v_mae 0.085  lr 6.72e-04  1,120 pos/s
+step    7600  policy 1.9181  value 2.4455  acc 0.411  v_mae 0.079  lr 6.62e-04  1,087 pos/s
+step    7700  policy 1.9148  value 2.4464  acc 0.413  v_mae 0.079  lr 6.51e-04  1,084 pos/s
+step    7800  policy 1.8938  value 2.4287  acc 0.420  v_mae 0.078  lr 6.40e-04  1,067 pos/s
+step    7900  policy 1.9067  value 2.4447  acc 0.416  v_mae 0.078  lr 6.30e-04  1,161 pos/s
+step    8000  policy 1.8923  value 2.4331  acc 0.419  v_mae 0.077  lr 6.19e-04  1,095 pos/s
+  val @ 8000: policy 1.8197  value 2.2247  acc 0.455  v_mae 0.069
+step    8100  policy 1.8904  value 2.4241  acc 0.420  v_mae 0.077  lr 6.08e-04  1,058 pos/s
+step    8200  policy 1.8807  value 2.4258  acc 0.425  v_mae 0.076  lr 5.98e-04  1,042 pos/s
+step    8300  policy 1.9202  value 2.5444  acc 0.411  v_mae 0.081  lr 5.87e-04  1,118 pos/s
+step    8400  policy 1.9103  value 2.5246  acc 0.412  v_mae 0.080  lr 5.76e-04  1,122 pos/s
+step    8500  policy 1.9037  value 2.5244  acc 0.418  v_mae 0.081  lr 5.65e-04  1,124 pos/s
+step    8600  policy 1.9069  value 2.5301  acc 0.418  v_mae 0.080  lr 5.54e-04  1,168 pos/s
+step    8700  policy 1.9010  value 2.4898  acc 0.420  v_mae 0.077  lr 5.43e-04  1,107 pos/s
+step    8800  policy 1.8977  value 2.4977  acc 0.416  v_mae 0.078  lr 5.32e-04  1,076 pos/s
+step    8900  policy 1.8898  value 2.5121  acc 0.422  v_mae 0.079  lr 5.21e-04  1,116 pos/s
+step    9000  policy 1.8874  value 2.4892  acc 0.424  v_mae 0.078  lr 5.10e-04  1,086 pos/s
+step    9100  policy 1.8777  value 2.4753  acc 0.423  v_mae 0.076  lr 4.99e-04  1,043 pos/s
+step    9200  policy 1.8683  value 2.4773  acc 0.424  v_mae 0.077  lr 4.88e-04  1,062 pos/s
+step    9300  policy 1.8793  value 2.4709  acc 0.426  v_mae 0.075  lr 4.77e-04  1,124 pos/s
+step    9400  policy 1.8631  value 2.4597  acc 0.427  v_mae 0.075  lr 4.66e-04  1,071 pos/s
+step    9500  policy 1.8746  value 2.4601  acc 0.421  v_mae 0.076  lr 4.55e-04  1,118 pos/s
+step    9600  policy 1.8608  value 2.4442  acc 0.427  v_mae 0.073  lr 4.44e-04  1,060 pos/s
+step    9700  policy 1.8548  value 2.4539  acc 0.428  v_mae 0.074  lr 4.33e-04  1,083 pos/s
+step    9800  policy 1.8531  value 2.4433  acc 0.429  v_mae 0.074  lr 4.23e-04  1,102 pos/s
+step    9900  policy 1.8468  value 2.4357  acc 0.430  v_mae 0.073  lr 4.12e-04  1,090 pos/s
+step   10000  policy 1.8489  value 2.4435  acc 0.428  v_mae 0.074  lr 4.01e-04  1,155 pos/s
+  val @ 10000: policy 1.7788  value 2.1750  acc 0.463  v_mae 0.065
+step   10100  policy 1.8428  value 2.4421  acc 0.434  v_mae 0.073  lr 3.90e-04  967 pos/s
+step   10200  policy 1.8447  value 2.4122  acc 0.431  v_mae 0.072  lr 3.80e-04  1,048 pos/s
+step   10300  policy 1.8399  value 2.4349  acc 0.430  v_mae 0.073  lr 3.69e-04  1,102 pos/s
+step   10400  policy 1.8290  value 2.4480  acc 0.438  v_mae 0.073  lr 3.59e-04  1,079 pos/s
+step   10500  policy 1.8286  value 2.4100  acc 0.437  v_mae 0.071  lr 3.48e-04  1,147 pos/s
+step   10600  policy 1.8306  value 2.4035  acc 0.434  v_mae 0.071  lr 3.38e-04  1,090 pos/s
+step   10700  policy 1.8134  value 2.3989  acc 0.438  v_mae 0.070  lr 3.28e-04  1,103 pos/s
+step   10800  policy 1.8253  value 2.3997  acc 0.437  v_mae 0.070  lr 3.18e-04  1,084 pos/s
+step   10900  policy 1.8142  value 2.3985  acc 0.437  v_mae 0.071  lr 3.07e-04  1,068 pos/s
+step   11000  policy 1.8163  value 2.4110  acc 0.439  v_mae 0.071  lr 2.97e-04  1,031 pos/s
+step   11100  policy 1.8142  value 2.3976  acc 0.439  v_mae 0.070  lr 2.88e-04  1,092 pos/s
+step   11200  policy 1.8102  value 2.3950  acc 0.440  v_mae 0.070  lr 2.78e-04  1,099 pos/s
+step   11300  policy 1.8149  value 2.3867  acc 0.436  v_mae 0.068  lr 2.68e-04  1,173 pos/s
+step   11400  policy 1.8099  value 2.3766  acc 0.443  v_mae 0.068  lr 2.59e-04  1,136 pos/s
+step   11500  policy 1.7959  value 2.3732  acc 0.444  v_mae 0.068  lr 2.49e-04  1,146 pos/s
+step   11600  policy 1.8075  value 2.3693  acc 0.440  v_mae 0.067  lr 2.40e-04  1,123 pos/s
+step   11700  policy 1.7871  value 2.3651  acc 0.453  v_mae 0.067  lr 2.31e-04  1,111 pos/s
+step   11800  policy 1.7916  value 2.3552  acc 0.443  v_mae 0.066  lr 2.22e-04  1,035 pos/s
+step   11900  policy 1.7870  value 2.3481  acc 0.444  v_mae 0.066  lr 2.13e-04  1,044 pos/s
+step   12000  policy 1.7853  value 2.3578  acc 0.444  v_mae 0.066  lr 2.05e-04  1,111 pos/s
+  val @ 12000: policy 1.7476  value 2.1420  acc 0.472  v_mae 0.062
+step   12100  policy 1.7786  value 2.3582  acc 0.446  v_mae 0.067  lr 1.96e-04  938 pos/s
+step   12200  policy 1.7706  value 2.3529  acc 0.452  v_mae 0.067  lr 1.88e-04  1,102 pos/s
+step   12300  policy 1.7873  value 2.3597  acc 0.446  v_mae 0.067  lr 1.79e-04  1,150 pos/s
+step   12400  policy 1.8018  value 2.3799  acc 0.443  v_mae 0.068  lr 1.71e-04  1,108 pos/s
+step   12500  policy 1.8007  value 2.3775  acc 0.446  v_mae 0.068  lr 1.64e-04  1,136 pos/s
+step   12600  policy 1.7926  value 2.3751  acc 0.446  v_mae 0.068  lr 1.56e-04  1,126 pos/s
+step   12700  policy 1.7921  value 2.3659  acc 0.443  v_mae 0.067  lr 1.48e-04  1,122 pos/s
+step   12800  policy 1.7825  value 2.3647  acc 0.448  v_mae 0.067  lr 1.41e-04  1,124 pos/s
+step   12900  policy 1.7768  value 2.3631  acc 0.450  v_mae 0.067  lr 1.34e-04  1,070 pos/s
+step   13000  policy 1.7868  value 2.3743  acc 0.447  v_mae 0.068  lr 1.27e-04  1,145 pos/s
+step   13100  policy 1.7651  value 2.3485  acc 0.450  v_mae 0.067  lr 1.20e-04  1,068 pos/s
+step   13200  policy 1.7726  value 2.3487  acc 0.448  v_mae 0.067  lr 1.14e-04  1,139 pos/s
+step   13300  policy 1.7716  value 2.3616  acc 0.450  v_mae 0.068  lr 1.07e-04  1,143 pos/s
+step   13400  policy 1.7655  value 2.3412  acc 0.450  v_mae 0.065  lr 1.01e-04  1,020 pos/s
+step   13500  policy 1.7664  value 2.3522  acc 0.453  v_mae 0.066  lr 9.52e-05  1,110 pos/s
+step   13600  policy 1.7658  value 2.3480  acc 0.449  v_mae 0.066  lr 8.94e-05  1,095 pos/s
+step   13700  policy 1.7542  value 2.3485  acc 0.456  v_mae 0.066  lr 8.39e-05  1,143 pos/s
+step   13800  policy 1.7665  value 2.3314  acc 0.449  v_mae 0.065  lr 7.86e-05  1,105 pos/s
+step   13900  policy 1.7567  value 2.3395  acc 0.453  v_mae 0.065  lr 7.35e-05  1,095 pos/s
+step   14000  policy 1.7591  value 2.3344  acc 0.453  v_mae 0.065  lr 6.86e-05  1,135 pos/s
+  val @ 14000: policy 1.7245  value 2.1144  acc 0.478  v_mae 0.061
+step   14100  policy 1.7583  value 2.3252  acc 0.452  v_mae 0.065  lr 6.39e-05  957 pos/s
+step   14200  policy 1.7478  value 2.3282  acc 0.458  v_mae 0.065  lr 5.95e-05  1,052 pos/s
+step   14300  policy 1.7549  value 2.3348  acc 0.455  v_mae 0.065  lr 5.53e-05  1,057 pos/s
+step   14400  policy 1.7465  value 2.3174  acc 0.454  v_mae 0.064  lr 5.13e-05  1,038 pos/s
+step   14500  policy 1.7542  value 2.3269  acc 0.456  v_mae 0.065  lr 4.75e-05  1,087 pos/s
+step   14600  policy 1.7553  value 2.3204  acc 0.456  v_mae 0.064  lr 4.40e-05  1,114 pos/s
+step   14700  policy 1.7538  value 2.3240  acc 0.454  v_mae 0.065  lr 4.07e-05  1,034 pos/s
+step   14800  policy 1.7510  value 2.3157  acc 0.457  v_mae 0.064  lr 3.77e-05  1,046 pos/s
+step   14900  policy 1.7527  value 2.3174  acc 0.455  v_mae 0.064  lr 3.49e-05  1,076 pos/s
+step   15000  policy 1.7531  value 2.3330  acc 0.453  v_mae 0.065  lr 3.23e-05  1,070 pos/s
+step   15100  policy 1.7483  value 2.3180  acc 0.456  v_mae 0.063  lr 3.00e-05  1,025 pos/s
+step   15200  policy 1.7382  value 2.3129  acc 0.460  v_mae 0.064  lr 2.79e-05  1,073 pos/s
+step   15300  policy 1.7438  value 2.3072  acc 0.461  v_mae 0.064  lr 2.60e-05  1,030 pos/s
+step   15400  policy 1.7544  value 2.3142  acc 0.455  v_mae 0.064  lr 2.44e-05  1,112 pos/s
+step   15500  policy 1.7448  value 2.3261  acc 0.458  v_mae 0.064  lr 2.31e-05  1,072 pos/s
+step   15600  policy 1.7402  value 2.3098  acc 0.457  v_mae 0.064  lr 2.20e-05  1,079 pos/s
+step   15700  policy 1.7449  value 2.3229  acc 0.457  v_mae 0.064  lr 2.11e-05  1,098 pos/s
+step   15800  policy 1.7464  value 2.3196  acc 0.457  v_mae 0.064  lr 2.05e-05  1,073 pos/s
+step   15900  policy 1.7437  value 2.3147  acc 0.457  v_mae 0.064  lr 2.01e-05  1,066 pos/s
+step   16000  policy 1.7356  value 2.3165  acc 0.462  v_mae 0.065  lr 2.00e-05  997 pos/s
+  val @ 16000: policy 1.7133  value 2.1001  acc 0.481  v_mae 0.059
+finished at step 16000; checkpoints in runs/pilot/rec4
+=== rec8  Thu Dec  3 04:16:25 EST 2026
+model: rec8  14.6M params  device=mps  amp=None
+step     100  policy 8.1033  value 3.8940  acc 0.003  v_mae 0.184  lr 5.00e-05  727 pos/s
+step     200  policy 5.6562  value 3.4533  acc 0.023  v_mae 0.184  lr 1.00e-04  733 pos/s
+step     300  policy 5.1749  value 3.3099  acc 0.045  v_mae 0.178  lr 1.50e-04  773 pos/s
+step     400  policy 4.9539  value 3.2337  acc 0.060  v_mae 0.168  lr 2.00e-04  710 pos/s
+step     500  policy 4.7020  value 3.1965  acc 0.090  v_mae 0.160  lr 2.50e-04  762 pos/s
+step     600  policy 4.4694  value 3.1225  acc 0.109  v_mae 0.145  lr 3.00e-04  776 pos/s
+step     700  policy 4.2948  value 3.0874  acc 0.130  v_mae 0.138  lr 3.50e-04  745 pos/s
+step     800  policy 3.8722  value 3.0551  acc 0.168  v_mae 0.134  lr 4.00e-04  779 pos/s
+step     900  policy 3.5410  value 3.0130  acc 0.196  v_mae 0.130  lr 4.50e-04  760 pos/s
+step    1000  policy 3.2797  value 3.0066  acc 0.215  v_mae 0.129  lr 5.00e-04  806 pos/s
+step    1100  policy 3.1065  value 2.9769  acc 0.233  v_mae 0.127  lr 5.50e-04  787 pos/s
+step    1200  policy 3.0306  value 2.9547  acc 0.240  v_mae 0.124  lr 6.00e-04  793 pos/s
+step    1300  policy 2.9222  value 2.9400  acc 0.258  v_mae 0.123  lr 6.50e-04  754 pos/s
+step    1400  policy 2.8184  value 2.9312  acc 0.265  v_mae 0.121  lr 7.00e-04  766 pos/s
+step    1500  policy 2.7888  value 2.9113  acc 0.267  v_mae 0.120  lr 7.50e-04  765 pos/s
+step    1600  policy 2.6725  value 2.8967  acc 0.286  v_mae 0.117  lr 8.00e-04  727 pos/s
+step    1700  policy 2.6615  value 2.8972  acc 0.286  v_mae 0.118  lr 8.50e-04  753 pos/s
+step    1800  policy 2.5861  value 2.8772  acc 0.293  v_mae 0.117  lr 9.00e-04  780 pos/s
+step    1900  policy 2.5484  value 2.8698  acc 0.299  v_mae 0.114  lr 9.50e-04  729 pos/s
+step    2000  policy 2.5196  value 2.8531  acc 0.306  v_mae 0.113  lr 1.00e-03  748 pos/s
+  val @ 2000: policy 2.2894  value 2.4970  acc 0.358  v_mae 0.097
+step    2100  policy 2.4836  value 2.8495  acc 0.312  v_mae 0.113  lr 1.00e-03  667 pos/s
+step    2200  policy 2.4416  value 2.8254  acc 0.317  v_mae 0.110  lr 1.00e-03  754 pos/s
+step    2300  policy 2.4055  value 2.8114  acc 0.322  v_mae 0.109  lr 9.99e-04  801 pos/s
+step    2400  policy 2.3682  value 2.8233  acc 0.331  v_mae 0.111  lr 9.98e-04  730 pos/s
+step    2500  policy 2.3495  value 2.7801  acc 0.333  v_mae 0.106  lr 9.97e-04  737 pos/s
+step    2600  policy 2.3256  value 2.7778  acc 0.337  v_mae 0.106  lr 9.96e-04  730 pos/s
+step    2700  policy 2.3032  value 2.7578  acc 0.339  v_mae 0.104  lr 9.94e-04  751 pos/s
+step    2800  policy 2.2749  value 2.7355  acc 0.347  v_mae 0.101  lr 9.92e-04  752 pos/s
+step    2900  policy 2.2684  value 2.7585  acc 0.347  v_mae 0.103  lr 9.90e-04  751 pos/s
+step    3000  policy 2.2311  value 2.7372  acc 0.355  v_mae 0.101  lr 9.88e-04  732 pos/s
+step    3100  policy 2.2186  value 2.7139  acc 0.351  v_mae 0.100  lr 9.85e-04  714 pos/s
+step    3200  policy 2.2037  value 2.7178  acc 0.357  v_mae 0.099  lr 9.82e-04  716 pos/s
+step    3300  policy 2.2019  value 2.7009  acc 0.353  v_mae 0.097  lr 9.79e-04  756 pos/s
+step    3400  policy 2.1854  value 2.6955  acc 0.358  v_mae 0.097  lr 9.76e-04  757 pos/s
+step    3500  policy 2.1703  value 2.6802  acc 0.362  v_mae 0.095  lr 9.73e-04  737 pos/s
+step    3600  policy 2.1504  value 2.6661  acc 0.365  v_mae 0.094  lr 9.69e-04  813 pos/s
+step    3700  policy 2.1398  value 2.6586  acc 0.369  v_mae 0.094  lr 9.65e-04  754 pos/s
+step    3800  policy 2.1303  value 2.6445  acc 0.373  v_mae 0.092  lr 9.61e-04  780 pos/s
+step    3900  policy 2.1122  value 2.6602  acc 0.374  v_mae 0.093  lr 9.56e-04  786 pos/s
+step    4000  policy 2.1021  value 2.6279  acc 0.376  v_mae 0.091  lr 9.52e-04  749 pos/s
+  val @ 4000: policy 1.9673  value 2.3237  acc 0.417  v_mae 0.081
+step    4100  policy 2.1017  value 2.6544  acc 0.377  v_mae 0.093  lr 9.47e-04  696 pos/s
+step    4200  policy 2.0636  value 2.6397  acc 0.383  v_mae 0.099  lr 9.42e-04  782 pos/s
+step    4300  policy 2.0745  value 2.5718  acc 0.380  v_mae 0.091  lr 9.36e-04  802 pos/s
+step    4400  policy 2.0516  value 2.6073  acc 0.383  v_mae 0.094  lr 9.31e-04  776 pos/s
+step    4500  policy 2.0460  value 2.5758  acc 0.389  v_mae 0.091  lr 9.25e-04  796 pos/s
+step    4600  policy 2.0331  value 2.5497  acc 0.388  v_mae 0.090  lr 9.19e-04  769 pos/s
+step    4700  policy 2.0215  value 2.5370  acc 0.392  v_mae 0.087  lr 9.13e-04  756 pos/s
+step    4800  policy 2.0130  value 2.5422  acc 0.397  v_mae 0.088  lr 9.06e-04  766 pos/s
+step    4900  policy 2.0002  value 2.5098  acc 0.397  v_mae 0.086  lr 9.00e-04  772 pos/s
+step    5000  policy 2.0092  value 2.5269  acc 0.394  v_mae 0.088  lr 8.93e-04  774 pos/s
+step    5100  policy 2.0076  value 2.5325  acc 0.396  v_mae 0.087  lr 8.86e-04  755 pos/s
+step    5200  policy 1.9982  value 2.5171  acc 0.396  v_mae 0.087  lr 8.79e-04  778 pos/s
+step    5300  policy 1.9802  value 2.4991  acc 0.400  v_mae 0.085  lr 8.72e-04  747 pos/s
+step    5400  policy 1.9736  value 2.5001  acc 0.404  v_mae 0.084  lr 8.64e-04  789 pos/s
+step    5500  policy 1.9734  value 2.4922  acc 0.405  v_mae 0.084  lr 8.57e-04  849 pos/s
+step    5600  policy 1.9618  value 2.4761  acc 0.405  v_mae 0.081  lr 8.49e-04  737 pos/s
+step    5700  policy 1.9589  value 2.4754  acc 0.407  v_mae 0.082  lr 8.41e-04  802 pos/s
+step    5800  policy 1.9424  value 2.5046  acc 0.408  v_mae 0.085  lr 8.32e-04  766 pos/s
+step    5900  policy 1.9475  value 2.4659  acc 0.410  v_mae 0.081  lr 8.24e-04  784 pos/s
+step    6000  policy 1.9504  value 2.4643  acc 0.408  v_mae 0.081  lr 8.16e-04  737 pos/s
+  val @ 6000: policy 1.8662  value 2.2463  acc 0.443  v_mae 0.073
+step    6100  policy 1.9393  value 2.4439  acc 0.411  v_mae 0.079  lr 8.07e-04  691 pos/s
+step    6200  policy 1.9279  value 2.4565  acc 0.413  v_mae 0.080  lr 7.98e-04  725 pos/s
+step    6300  policy 1.9266  value 2.4411  acc 0.413  v_mae 0.078  lr 7.89e-04  766 pos/s
+step    6400  policy 1.9215  value 2.4576  acc 0.413  v_mae 0.081  lr 7.80e-04  761 pos/s
+step    6500  policy 1.9182  value 2.4360  acc 0.415  v_mae 0.079  lr 7.71e-04  787 pos/s
+step    6600  policy 1.9084  value 2.4520  acc 0.420  v_mae 0.080  lr 7.61e-04  759 pos/s
+step    6700  policy 1.9032  value 2.4398  acc 0.418  v_mae 0.078  lr 7.52e-04  787 pos/s
+step    6800  policy 1.9048  value 2.4203  acc 0.418  v_mae 0.077  lr 7.42e-04  769 pos/s
+step    6900  policy 1.8977  value 2.4166  acc 0.421  v_mae 0.077  lr 7.33e-04  760 pos/s
+step    7000  policy 1.8886  value 2.4356  acc 0.420  v_mae 0.078  lr 7.23e-04  728 pos/s
+step    7100  policy 1.8862  value 2.4046  acc 0.422  v_mae 0.077  lr 7.13e-04  807 pos/s
+step    7200  policy 1.8942  value 2.3953  acc 0.421  v_mae 0.075  lr 7.03e-04  727 pos/s
+step    7300  policy 1.8809  value 2.3924  acc 0.422  v_mae 0.075  lr 6.93e-04  762 pos/s
+step    7400  policy 1.8708  value 2.3809  acc 0.425  v_mae 0.073  lr 6.82e-04  796 pos/s
+step    7500  policy 1.8660  value 2.3784  acc 0.428  v_mae 0.074  lr 6.72e-04  746 pos/s
+step    7600  policy 1.8684  value 2.4077  acc 0.427  v_mae 0.075  lr 6.62e-04  751 pos/s
+step    7700  policy 1.8632  value 2.3692  acc 0.427  v_mae 0.072  lr 6.51e-04  732 pos/s
+step    7800  policy 1.8538  value 2.3682  acc 0.429  v_mae 0.073  lr 6.40e-04  790 pos/s
+step    7900  policy 1.8653  value 2.3694  acc 0.426  v_mae 0.072  lr 6.30e-04  762 pos/s
+step    8000  policy 1.8491  value 2.3612  acc 0.427  v_mae 0.071  lr 6.19e-04  757 pos/s
+  val @ 8000: policy 1.8058  value 2.1912  acc 0.461  v_mae 0.068
+step    8100  policy 1.8434  value 2.3615  acc 0.433  v_mae 0.073  lr 6.08e-04  727 pos/s
+step    8200  policy 1.8453  value 2.3770  acc 0.434  v_mae 0.072  lr 5.98e-04  765 pos/s
+step    8300  policy 1.8787  value 2.4905  acc 0.420  v_mae 0.077  lr 5.87e-04  792 pos/s
+step    8400  policy 1.8719  value 2.4565  acc 0.424  v_mae 0.074  lr 5.76e-04  767 pos/s
+step    8500  policy 1.8601  value 2.4727  acc 0.432  v_mae 0.076  lr 5.65e-04  794 pos/s
+step    8600  policy 1.8641  value 2.4431  acc 0.425  v_mae 0.073  lr 5.54e-04  761 pos/s
+step    8700  policy 1.8563  value 2.4604  acc 0.432  v_mae 0.075  lr 5.43e-04  741 pos/s
+step    8800  policy 1.8583  value 2.4259  acc 0.427  v_mae 0.073  lr 5.32e-04  732 pos/s
+step    8900  policy 1.8420  value 2.4366  acc 0.432  v_mae 0.074  lr 5.21e-04  781 pos/s
+step    9000  policy 1.8380  value 2.4248  acc 0.435  v_mae 0.073  lr 5.10e-04  765 pos/s
+step    9100  policy 1.8356  value 2.4275  acc 0.433  v_mae 0.073  lr 4.99e-04  755 pos/s
+step    9200  policy 1.8291  value 2.4207  acc 0.436  v_mae 0.072  lr 4.88e-04  724 pos/s
+step    9300  policy 1.8277  value 2.4134  acc 0.439  v_mae 0.072  lr 4.77e-04  718 pos/s
+step    9400  policy 1.8233  value 2.4051  acc 0.440  v_mae 0.071  lr 4.66e-04  785 pos/s
+step    9500  policy 1.8342  value 2.3921  acc 0.430  v_mae 0.070  lr 4.55e-04  765 pos/s
+step    9600  policy 1.8225  value 2.3907  acc 0.434  v_mae 0.070  lr 4.44e-04  748 pos/s
+step    9700  policy 1.8145  value 2.3837  acc 0.437  v_mae 0.069  lr 4.33e-04  752 pos/s
+step    9800  policy 1.8122  value 2.3947  acc 0.437  v_mae 0.070  lr 4.23e-04  772 pos/s
+step    9900  policy 1.8057  value 2.3725  acc 0.442  v_mae 0.068  lr 4.12e-04  768 pos/s
+step   10000  policy 1.8097  value 2.4027  acc 0.437  v_mae 0.071  lr 4.01e-04  762 pos/s
+  val @ 10000: policy 1.7678  value 2.1454  acc 0.471  v_mae 0.064
+step   10100  policy 1.8003  value 2.3816  acc 0.447  v_mae 0.069  lr 3.90e-04  747 pos/s
+step   10200  policy 1.8044  value 2.3697  acc 0.440  v_mae 0.069  lr 3.80e-04  801 pos/s
+step   10300  policy 1.7991  value 2.3675  acc 0.439  v_mae 0.068  lr 3.69e-04  777 pos/s
+step   10400  policy 1.7917  value 2.3635  acc 0.448  v_mae 0.068  lr 3.59e-04  752 pos/s
+step   10500  policy 1.7867  value 2.3464  acc 0.447  v_mae 0.066  lr 3.48e-04  764 pos/s
+step   10600  policy 1.7844  value 2.3675  acc 0.446  v_mae 0.068  lr 3.38e-04  743 pos/s
+step   10700  policy 1.7770  value 2.3486  acc 0.446  v_mae 0.066  lr 3.28e-04  777 pos/s
+step   10800  policy 1.7877  value 2.3437  acc 0.447  v_mae 0.066  lr 3.18e-04  782 pos/s
+step   10900  policy 1.7748  value 2.3670  acc 0.447  v_mae 0.068  lr 3.07e-04  786 pos/s
+step   11000  policy 1.7793  value 2.3714  acc 0.450  v_mae 0.068  lr 2.97e-04  760 pos/s
+step   11100  policy 1.7726  value 2.3390  acc 0.451  v_mae 0.066  lr 2.88e-04  747 pos/s
+step   11200  policy 1.7703  value 2.3392  acc 0.451  v_mae 0.066  lr 2.78e-04  755 pos/s
+step   11300  policy 1.7667  value 2.3319  acc 0.450  v_mae 0.065  lr 2.68e-04  750 pos/s
+step   11400  policy 1.7705  value 2.3262  acc 0.452  v_mae 0.064  lr 2.59e-04  797 pos/s
+step   11500  policy 1.7544  value 2.3327  acc 0.456  v_mae 0.065  lr 2.49e-04  783 pos/s
+step   11600  policy 1.7663  value 2.3205  acc 0.451  v_mae 0.064  lr 2.40e-04  790 pos/s
+step   11700  policy 1.7518  value 2.3151  acc 0.458  v_mae 0.064  lr 2.31e-04  778 pos/s
+step   11800  policy 1.7535  value 2.3096  acc 0.453  v_mae 0.063  lr 2.22e-04  761 pos/s
+step   11900  policy 1.7521  value 2.2987  acc 0.455  v_mae 0.062  lr 2.13e-04  781 pos/s
+step   12000  policy 1.7452  value 2.3093  acc 0.459  v_mae 0.063  lr 2.05e-04  745 pos/s
+  val @ 12000: policy 1.7379  value 2.1129  acc 0.479  v_mae 0.061
+step   12100  policy 1.7414  value 2.3084  acc 0.458  v_mae 0.063  lr 1.96e-04  708 pos/s
+step   12200  policy 1.7370  value 2.2992  acc 0.459  v_mae 0.063  lr 1.88e-04  823 pos/s
+step   12300  policy 1.7445  value 2.2988  acc 0.457  v_mae 0.062  lr 1.79e-04  725 pos/s
+step   12400  policy 1.7553  value 2.3344  acc 0.456  v_mae 0.065  lr 1.71e-04  734 pos/s
+step   12500  policy 1.7597  value 2.3231  acc 0.455  v_mae 0.064  lr 1.64e-04  754 pos/s
+step   12600  policy 1.7504  value 2.3287  acc 0.455  v_mae 0.065  lr 1.56e-04  741 pos/s
+step   12700  policy 1.7540  value 2.3181  acc 0.456  v_mae 0.064  lr 1.48e-04  752 pos/s
+step   12800  policy 1.7476  value 2.3134  acc 0.457  v_mae 0.064  lr 1.41e-04  754 pos/s
+step   12900  policy 1.7394  value 2.3150  acc 0.459  v_mae 0.064  lr 1.34e-04  732 pos/s
+step   13000  policy 1.7472  value 2.3281  acc 0.456  v_mae 0.065  lr 1.27e-04  784 pos/s
+step   13100  policy 1.7302  value 2.3084  acc 0.460  v_mae 0.064  lr 1.20e-04  753 pos/s
+step   13200  policy 1.7351  value 2.3036  acc 0.459  v_mae 0.064  lr 1.14e-04  799 pos/s
+step   13300  policy 1.7339  value 2.3135  acc 0.459  v_mae 0.064  lr 1.07e-04  785 pos/s
+step   13400  policy 1.7327  value 2.2978  acc 0.459  v_mae 0.062  lr 1.01e-04  810 pos/s
+step   13500  policy 1.7223  value 2.3029  acc 0.464  v_mae 0.062  lr 9.52e-05  747 pos/s
+step   13600  policy 1.7314  value 2.3040  acc 0.457  v_mae 0.063  lr 8.94e-05  745 pos/s
+step   13700  policy 1.7179  value 2.2983  acc 0.467  v_mae 0.063  lr 8.39e-05  751 pos/s
+step   13800  policy 1.7296  value 2.2874  acc 0.459  v_mae 0.062  lr 7.86e-05  777 pos/s
+step   13900  policy 1.7196  value 2.2944  acc 0.463  v_mae 0.062  lr 7.35e-05  761 pos/s
+step   14000  policy 1.7176  value 2.2868  acc 0.465  v_mae 0.062  lr 6.86e-05  755 pos/s
+  val @ 14000: policy 1.7123  value 2.0818  acc 0.484  v_mae 0.059
+step   14100  policy 1.7187  value 2.2829  acc 0.462  v_mae 0.062  lr 6.39e-05  669 pos/s
+step   14200  policy 1.7162  value 2.2842  acc 0.464  v_mae 0.062  lr 5.95e-05  760 pos/s
+step   14300  policy 1.7150  value 2.2893  acc 0.464  v_mae 0.061  lr 5.53e-05  738 pos/s
+step   14400  policy 1.7110  value 2.2747  acc 0.463  v_mae 0.061  lr 5.13e-05  737 pos/s
+step   14500  policy 1.7160  value 2.2821  acc 0.470  v_mae 0.062  lr 4.75e-05  766 pos/s
+step   14600  policy 1.7200  value 2.2731  acc 0.464  v_mae 0.061  lr 4.40e-05  745 pos/s
+step   14700  policy 1.7177  value 2.2801  acc 0.462  v_mae 0.062  lr 4.07e-05  772 pos/s
+step   14800  policy 1.7107  value 2.2719  acc 0.469  v_mae 0.061  lr 3.77e-05  751 pos/s
+step   14900  policy 1.7168  value 2.2722  acc 0.466  v_mae 0.061  lr 3.49e-05  796 pos/s
+step   15000  policy 1.7122  value 2.2875  acc 0.465  v_mae 0.062  lr 3.23e-05  774 pos/s
+step   15100  policy 1.7136  value 2.2768  acc 0.466  v_mae 0.061  lr 3.00e-05  769 pos/s
+step   15200  policy 1.7021  value 2.2719  acc 0.469  v_mae 0.061  lr 2.79e-05  763 pos/s
+step   15300  policy 1.7058  value 2.2688  acc 0.468  v_mae 0.061  lr 2.60e-05  765 pos/s
+step   15400  policy 1.7105  value 2.2671  acc 0.465  v_mae 0.060  lr 2.44e-05  728 pos/s
+step   15500  policy 1.7076  value 2.2767  acc 0.468  v_mae 0.061  lr 2.31e-05  734 pos/s
+step   15600  policy 1.7051  value 2.2647  acc 0.468  v_mae 0.061  lr 2.20e-05  773 pos/s
+step   15700  policy 1.7068  value 2.2783  acc 0.465  v_mae 0.061  lr 2.11e-05  747 pos/s
+step   15800  policy 1.7088  value 2.2705  acc 0.468  v_mae 0.061  lr 2.05e-05  801 pos/s
+step   15900  policy 1.7077  value 2.2705  acc 0.468  v_mae 0.061  lr 2.01e-05  789 pos/s
+step   16000  policy 1.7032  value 2.2673  acc 0.470  v_mae 0.061  lr 2.00e-05  755 pos/s
+  val @ 16000: policy 1.7002  value 2.0682  acc 0.488  v_mae 0.058
+finished at step 16000; checkpoints in runs/pilot/rec8
+=== sweep  Thu Dec  3 07:16:26 EST 2026
+20,000 puzzles, 46,155 positions to solve; median rating 1405
+
+small: core 8 blocks, 14.5M params, trained on 1-1 loops
+  fixed 1           8.0 passes  top1 49.2%  pol_ce 1.694  v_mae 5.7  puzzles 59.6%  (87 64 42 23 7)
+
+rec1: core 1 blocks, 3.5M params, trained on 4-12 loops
+  fixed 1           1.0 passes  top1 18.3%  pol_ce 3.544  v_mae 29.9  puzzles 7.5%  (12 7 5 2 2)
+  fixed 2           2.0 passes  top1 37.4%  pol_ce 2.169  v_mae 9.6  puzzles 36.2%  (60 34 20 11 3)
+  fixed 3           3.0 passes  top1 43.8%  pol_ce 1.898  v_mae 7.1  puzzles 46.1%  (72 47 29 15 5)
+  fixed 4           4.0 passes  top1 45.8%  pol_ce 1.821  v_mae 6.6  puzzles 50.1%  (76 52 33 18 7)
+  fixed 5           5.0 passes  top1 46.4%  pol_ce 1.795  v_mae 6.4  puzzles 51.6%  (78 54 34 19 7)
+  fixed 6           6.0 passes  top1 46.7%  pol_ce 1.785  v_mae 6.3  puzzles 52.4%  (79 55 35 19 7)
+  fixed 8           8.0 passes  top1 46.8%  pol_ce 1.779  v_mae 6.3  puzzles 52.6%  (79 55 35 19 7)
+  fixed 10         10.0 passes  top1 46.6%  pol_ce 1.779  v_mae 6.3  puzzles 52.6%  (79 55 35 19 7)
+  fixed 12         12.0 passes  top1 46.6%  pol_ce 1.779  v_mae 6.3  puzzles 52.7%  (79 56 35 19 7)
+  fixed 16         16.0 passes  top1 46.6%  pol_ce 1.780  v_mae 6.3  puzzles 52.7%  (79 56 34 19 7)
+  fixed 20         20.0 passes  top1 46.6%  pol_ce 1.780  v_mae 6.3  puzzles 52.7%  (79 56 35 19 7)
+  fixed 24         24.0 passes  top1 46.6%  pol_ce 1.780  v_mae 6.3  puzzles 52.7%  (79 56 35 19 7)
+  adaptive 0.03     5.2 passes  top1 46.6%  pol_ce 1.791  v_mae 6.4  puzzles 52.2%  (79 55 34 19 8)
+  adaptive 0.01     6.2 passes  top1 46.7%  pol_ce 1.783  v_mae 6.3  puzzles 52.4%  (79 55 34 19 7)
+  adaptive 0.003    7.5 passes  top1 46.7%  pol_ce 1.780  v_mae 6.3  puzzles 52.6%  (79 55 35 20 7)
+  adaptive 0.001    8.9 passes  top1 46.7%  pol_ce 1.779  v_mae 6.3  puzzles 52.6%  (79 55 35 20 7)
+
+rec4: core 4 blocks, 8.2M params, trained on 1-3 loops
+  fixed 1           4.0 passes  top1 47.4%  pol_ce 1.761  v_mae 6.2  puzzles 55.2%  (83 58 37 20 7)
+  fixed 2           8.0 passes  top1 48.0%  pol_ce 1.719  v_mae 5.9  puzzles 58.2%  (86 62 41 21 8)
+  fixed 3          12.0 passes  top1 48.1%  pol_ce 1.716  v_mae 5.8  puzzles 58.1%  (86 62 41 21 8)
+  fixed 4          16.0 passes  top1 48.2%  pol_ce 1.717  v_mae 5.8  puzzles 58.0%  (85 62 41 21 8)
+  fixed 5          20.0 passes  top1 48.2%  pol_ce 1.718  v_mae 5.9  puzzles 58.1%  (85 62 41 21 8)
+  fixed 6          24.0 passes  top1 48.2%  pol_ce 1.718  v_mae 5.9  puzzles 58.0%  (85 62 41 21 7)
+  adaptive 0.03    10.9 passes  top1 48.1%  pol_ce 1.716  v_mae 5.8  puzzles 58.0%  (86 62 41 21 8)
+  adaptive 0.01    13.1 passes  top1 48.1%  pol_ce 1.717  v_mae 5.8  puzzles 58.0%  (85 62 41 21 8)
+  adaptive 0.003   16.2 passes  top1 48.2%  pol_ce 1.717  v_mae 5.9  puzzles 58.1%  (85 62 41 21 8)
+  adaptive 0.001   19.1 passes  top1 48.2%  pol_ce 1.718  v_mae 5.9  puzzles 58.1%  (85 62 41 21 8)
+
+rec8: core 8 blocks, 14.6M params, trained on 1-2 loops
+  fixed 1           8.0 passes  top1 48.9%  pol_ce 1.705  v_mae 5.7  puzzles 59.1%  (86 64 42 22 8)
+  fixed 2          16.0 passes  top1 49.0%  pol_ce 1.690  v_mae 5.6  puzzles 60.1%  (87 65 43 23 8)
+  fixed 3          24.0 passes  top1 49.1%  pol_ce 1.690  v_mae 5.6  puzzles 60.1%  (87 64 44 23 9)
+  fixed 4          32.0 passes  top1 49.0%  pol_ce 1.691  v_mae 5.6  puzzles 60.0%  (87 64 43 23 8)
+  adaptive 0.03    18.4 passes  top1 49.0%  pol_ce 1.690  v_mae 5.6  puzzles 60.0%  (87 64 44 23 9)
+  adaptive 0.01    22.6 passes  top1 49.0%  pol_ce 1.690  v_mae 5.6  puzzles 60.0%  (87 64 44 23 9)
+  adaptive 0.003   26.8 passes  top1 49.1%  pol_ce 1.691  v_mae 5.6  puzzles 60.0%  (87 64 44 23 8)
+  adaptive 0.001   30.1 passes  top1 49.1%  pol_ce 1.691  v_mae 5.6  puzzles 60.0%  (87 64 43 23 8)
+
+wrote 35 rows to runs/pilot/sweep.csv
+=== finished  Thu Dec  3 07:35:02 EST 2026

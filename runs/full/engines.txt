@@ -1,0 +1,2 @@
+rec2x4|runs/full/rec2/last.pt|--loops 4
+plain2|runs/full/plain2/last.pt|

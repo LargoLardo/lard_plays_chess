@@ -1,0 +1,8 @@
+plain1|runs/params/plain1/last.pt|
+plain2|runs/params/plain2/last.pt|
+plain4|runs/params/plain4/last.pt|
+rec1x4|runs/pilot/rec1/last.pt|--loops 4
+rec1x8|runs/pilot/rec1/last.pt|--loops 8
+rec1-auto|runs/pilot/rec1/last.pt|--halt-tol 0.01
+rec2x4|runs/params/rec2/last.pt|--loops 4
+rec4x2|runs/pilot/rec4/last.pt|--loops 2

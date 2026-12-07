@@ -1,0 +1,5 @@
+=== data ft_gen, try 1  Sat Dec  5 01:31:29 EST 2026
+1,000,000 positions from 4,270,423 lines (170s)
+2,000,000 positions from 8,576,747 lines (325s)
+3,000,000 positions from 12,908,339 lines (423s)
+done: 3,000,000 positions -> data/full/ft_gen.tmp
