@@ -38,7 +38,8 @@ missing weights.** `rec2` scores 45.5% against `small` (+87 =190 −123), 31 Elo
 much as 8 blocks. So at 0.2 s per move `rec2` searches no more positions than `small`, and
 falls 53 Elo behind. `plain2` is cheaper and searches 1.7 times as many positions in the
 same time, which makes up for its weaker network. Played against each other at 0.2 s,
-`rec2` and `plain2` tie: −9 Elo [−32, +15].
+`rec2` and `plain2` tie: −9 Elo [−32, +15]. Given 1 s per move instead, `rec2` edged
+ahead, +17 Elo [−28, +63], but 100 games are too few to tell that apart from a tie.
 
 `rec2` also plays rapid on Lichess as
 [RecurrentLardo](https://lichess.org/@/RecurrentLardo).
@@ -55,8 +56,9 @@ Each run has its own folder in `runs/`, in this order:
 | `runs/params` | How much strength does each weight buy? (short training) | `rec2` tied `small` with 35% of the weights. |
 | `runs/full` | Does that hold with full training? | Not quite: `rec2` falls 31 Elo behind (the result above). |
 | `runs/followup` | Do the 16-bit release weights play like the originals? Are `rec2` and `plain2` really tied at 0.2 s? | Yes to both. |
+| `runs/time1s` | With 1 s per move, does `plain2`'s speed still make up for its weaker network? | Can't tell yet: `rec2` led by 17 Elo [−28, +63] over 100 games. |
 
-`runs/pl`, `runs/params`, `runs/full` and `runs/followup` each have a plan, written before
+`runs/pl`, `runs/params`, `runs/full`, `runs/followup` and `runs/time1s` each have a plan, written before
 any of their games were played, and the games themselves.
 
 ## Running it
