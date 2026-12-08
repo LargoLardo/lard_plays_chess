@@ -6,7 +6,7 @@ A normal network sends the board through a stack of different blocks, each with 
 weights. A **looped** network has only a couple of blocks and sends the board through
 them several times. It does the same amount of work per position with a fraction of the
 weights. This repo tests that idea on [neurochess](https://github.com/evanzyang91/neurochess),
-Evan Yang's transformer chess engine, used with his permission.
+Evan Yang's transformer chess engine.
 
 ## Result
 
