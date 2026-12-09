@@ -81,7 +81,8 @@ python scripts/arena.py --weights full-rec2-218k.pt --loops 4 \
     --opponent-weights full-small-218k.pt --nodes 400
 ```
 
-To connect the engine to a Lichess bot account, see [docs/lichess.md](docs/lichess.md).
+To connect the engine to a Lichess bot account, see [docs/lichess.md](docs/lichess.md). To play
+the three networks in a browser, see [web/README.md](web/README.md).
 
 To rerun the main experiment, run `bash scripts/full.sh`. It downloads the data itself,
 takes about 2.75 days on an M4 Pro, and picks up where it left off if stopped.
@@ -99,6 +100,7 @@ reruns the follow-up matches and `bash scripts/ckpt.sh` the matches between chec
 - `scripts/`: a pipeline per experiment (`pilot.sh`, `pl.sh`, `params.sh`, `full.sh`,
   `followup.sh`, `ckpt.sh`), the analysis tools they use, and `fp16_export.py`, which made
   the release files.
+- `web/`: a website for playing the three networks, with its engine server.
 
 ## Credit
 
