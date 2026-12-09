@@ -57,9 +57,10 @@ Each run has its own folder in `runs/`, in this order:
 | `runs/full` | Does that hold with full training? | Not quite: `rec2` falls 31 Elo behind (the result above). |
 | `runs/followup` | Do the 16-bit release weights play like the originals? Are `rec2` and `plain2` really tied at 0.2 s? | Yes to both. |
 | `runs/time1s` | With 1 s per move, does `plain2`'s speed still make up for its weaker network? | Can't tell yet: `rec2` led by 17 Elo [−28, +63] over 100 games. |
+| `runs/ckpt` | How strong was each network at the checkpoints saved during training? | `small` was at full strength by 100,000 of its 218,100 steps. `rec2` kept gaining to the end, and led `plain2` at every checkpoint. |
 
-`runs/pl`, `runs/params`, `runs/full`, `runs/followup` and `runs/time1s` each have a plan, written before
-any of their games were played, and the games themselves.
+`runs/pl`, `runs/params`, `runs/full`, `runs/followup`, `runs/time1s` and `runs/ckpt` each have a plan,
+written before any of their games were played, and the games themselves.
 
 ## Running it
 
@@ -84,8 +85,8 @@ To connect the engine to a Lichess bot account, see [docs/lichess.md](docs/liche
 
 To rerun the main experiment, run `bash scripts/full.sh`. It downloads the data itself,
 takes about 2.75 days on an M4 Pro, and picks up where it left off if stopped.
-After it, `bash scripts/fp16_all.sh` makes the 16-bit copies and `bash scripts/followup.sh`
-reruns the follow-up matches.
+After it, `bash scripts/fp16_all.sh` makes the 16-bit copies, `bash scripts/followup.sh`
+reruns the follow-up matches and `bash scripts/ckpt.sh` the matches between checkpoints.
 
 ## What's added to neurochess
 
@@ -96,8 +97,8 @@ reruns the follow-up matches.
 - Search and play: choose the loop count with `--loops` in `scripts/arena.py`, or with the
   `Loops` option in the UCI engine. `arena.py` also reports Elo paired by opening.
 - `scripts/`: a pipeline per experiment (`pilot.sh`, `pl.sh`, `params.sh`, `full.sh`,
-  `followup.sh`), the analysis tools they use, and `fp16_export.py`, which made the
-  release files.
+  `followup.sh`, `ckpt.sh`), the analysis tools they use, and `fp16_export.py`, which made
+  the release files.
 
 ## Credit
 

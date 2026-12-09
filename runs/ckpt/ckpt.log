@@ -1,0 +1,39 @@
+=== started  Tue Dec  8 14:30:49 EST 2026  (JOBS=6)
+=== match-nodes-small-025k  Tue Dec  8 14:30:49 EST 2026
+=== match-nodes-small-050k  Tue Dec  8 14:30:49 EST 2026
+=== match-nodes-small-100k  Tue Dec  8 14:30:49 EST 2026
+=== match-nodes-small-150k  Tue Dec  8 14:30:49 EST 2026
+=== match-nodes-small-166k  Tue Dec  8 14:30:49 EST 2026
+=== match-nodes-rec2-025k  Tue Dec  8 14:30:49 EST 2026
+--- small-166k: paired by opening (50 pairs): elo diff -35, 95% interval [-75, +4]
+=== match-nodes-rec2-050k  Tue Dec  8 15:25:59 EST 2026
+--- rec2-025k: paired by opening (50 pairs): elo diff -191, 95% interval [-249, -141]
+=== match-nodes-rec2-100k  Tue Dec  8 15:29:39 EST 2026
+--- small-150k: paired by opening (50 pairs): elo diff -14, 95% interval [-49, +21]
+=== match-nodes-rec2-150k  Tue Dec  8 15:29:49 EST 2026
+--- small-025k: paired by opening (50 pairs): elo diff -215, 95% interval [-277, -163]
+=== match-nodes-rec2-166k  Tue Dec  8 15:30:59 EST 2026
+--- small-050k: paired by opening (50 pairs): elo diff -70, 95% interval [-112, -31]
+=== match-nodes-plain2-025k  Tue Dec  8 15:34:59 EST 2026
+--- small-100k: paired by opening (50 pairs): elo diff -7, 95% interval [-46, +32]
+=== match-nodes-plain2-050k  Tue Dec  8 15:35:09 EST 2026
+--- plain2-025k: paired by opening (50 pairs): elo diff -363, 95% interval [-456, -298]
+=== match-nodes-plain2-100k  Tue Dec  8 16:13:53 EST 2026
+--- plain2-050k: paired by opening (50 pairs): elo diff -308, 95% interval [-393, -246]
+=== match-nodes-plain2-150k  Tue Dec  8 16:14:53 EST 2026
+--- rec2-050k: paired by opening (50 pairs): elo diff -168, 95% interval [-223, -121]
+=== match-nodes-plain2-166k  Tue Dec  8 16:19:13 EST 2026
+--- rec2-100k: paired by opening (50 pairs): elo diff -100, 95% interval [-150, -54]
+--- rec2-150k: paired by opening (50 pairs): elo diff -67, 95% interval [-107, -29]
+--- rec2-166k: paired by opening (50 pairs): elo diff -74, 95% interval [-125, -26]
+--- plain2-100k: paired by opening (50 pairs): elo diff -230, 95% interval [-299, -174]
+--- plain2-150k: paired by opening (50 pairs): elo diff -186, 95% interval [-252, -131]
+--- plain2-166k: paired by opening (50 pairs): elo diff -205, 95% interval [-275, -147]
+=== finished  Tue Dec  8 16:44:36 EST 2026
+Elo against the final small (218k steps), 400 simulations per move each
+earlier checkpoints: 100 games each; 218k: runs/full, 400 games
+
+net                       025k                  050k                  100k                  150k                  166k                  218k
+small        -215 [-277, -163]       -70 [-112, -31]         -7 [-46, +32]        -14 [-49, +21]         -35 [-75, +4]         0 (reference)
+rec2         -191 [-249, -141]     -168 [-223, -121]      -100 [-150, -54]       -67 [-107, -29]       -74 [-125, -26]         -31 [-55, -8]
+plain2       -363 [-456, -298]     -308 [-393, -246]     -230 [-299, -174]     -186 [-252, -131]     -205 [-275, -147]     -167 [-195, -142]

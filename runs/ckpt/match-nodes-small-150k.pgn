@@ -1,0 +1,1200 @@
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "1"]
+[White "neurochess"]
+[Black "small"]
+[Result "0-1"]
+[FEN "rnbqkb1r/pp3ppp/4pn2/2p5/2PP4/4PN2/PP4PP/RNBQKB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Nc3 Be7 11. Be2 O-O 12. O-O Nbd7 13. d5 exd5 14. cxd5 Bd6 15. e4 Re8 16. Bg5 a6 17. a4 h6 18. Bh4 Qc7 19. Kh1 Nxe4 20. Nxe4 Rxe4 21. Bd3 Re8 22. Nd2 Ne5 23. Bc2 Bg4 24. Qb1 c4 25. Ne4 Be2 26. Re1 Bd3 27. Bg3 Bxe4 28. Rxe4 Nd7 29. Bxd6 Qxd6 30. Rxc4 Nf6 31. Qf1 Re5 32. Rd1 Rae8 33. Rcd4 Re2 34. Bd3 Rxb2 35. Qf4 Qxf4 36. Rxf4 Nxd5 37. Rd4 Ne3 38. Re1 Kf8 39. Re4 Rxe4 40. Bxe4 Nc4 41. Bd5 Nd6 42. Kg1 Rb4 43. Ra1 a5 44. Bf3 Ke7 45. Re1+ Kd7 46. Ra1 b6 47. h3 Ne4 48. Rd1+ Ke6 49. Rc1 Nc5 50. Re1+ Kd6 51. Rd1+ Kc7 52. Re1 Rxa4 53. Re7+ Kd6 54. Rxf7 Ne6 55. Rb7 Rb4 56. Bg4 a4 57. Ra7 Nc5 58. Rxg7 a3 59. Ra7 Ra4 60. Rf7 a2 61. Rf6+ Ke7 62. Rf1 a1=Q 63. Rxa1 Rxa1+ 64. Kf2 b5 65. Ke3 b4 66. Kd4 Rc1 67. Bf5 b3 68. Ke3 b2 69. Kd2 Kf6 70. Bh7 Ke5 71. Ke3 Rc3+ 72. Kd2 Ne4+ 73. Bxe4 Rc1 74. Bh7 b1=Q 75. Bxb1 Rxb1 76. Ke3 Rb3+ 77. Kf2 Kf4 78. Ke2 Kg3 79. h4 Kxg2 80. h5 Rh3 81. Kd2 Kf2 82. Kc2 Ke2 83. Kb2 Kd2 84. Kb1 Rb3+ 85. Ka2 Kc2 86. Ka1 Ra3# 0-1
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "2"]
+[White "small"]
+[Black "neurochess"]
+[Result "0-1"]
+[FEN "rnbqkb1r/pp3ppp/4pn2/2p5/2PP4/4PN2/PP4PP/RNBQKB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Nc3 Be7 11. Be2 O-O 12. O-O Nbd7 13. d5 exd5 14. cxd5 Bd6 15. e4 Re8 16. Bg5 a6 17. a4 h6 18. Bh4 Qc7 19. Kh1 Nxe4 20. Nxe4 Rxe4 21. Bd3 Re8 22. Nd2 Ne5 23. Bc2 Bg4 24. Qb1 c4 25. Ne4 Be2 26. Re1 Bd3 27. Bg3 Bxe4 28. Rxe4 Nd7 29. Bxd6 Qxd6 30. Rxc4 Nf6 31. Qf1 Re5 32. Rd1 Rae8 33. Rcd4 Re2 34. Bd3 Rxb2 35. Qf4 Qxf4 36. Rxf4 Nxd5 37. Rd4 Ne3 38. Re1 Kf8 39. Re4 Rxe4 40. Bxe4 Nc4 41. Bd5 Nd6 42. Kg1 Rb4 43. Ra1 a5 44. Bf3 Ke7 45. Re1+ Kd7 46. Ra1 b6 47. h3 Ne4 48. Rd1+ Ke6 49. Rd8 f5 50. Re8+ Kf6 51. Rf8+ Ke5 52. Rg8 Rxa4 53. Rxg7 Ra1+ 54. Kh2 b5 55. Rb7 b4 56. Rb5+ Kf4 57. Bxe4 fxe4 58. g3+ Ke3 59. g4 Kd3 60. Rd5+ Kc4 61. Re5 b3 62. Rxe4+ Kd3 63. Re6 b2 64. Rd6+ Kc4 65. Rc6+ Kb5 66. Rc8 b1=Q 67. Rb8+ Kc6 68. Rxb1 Rxb1 69. Kg3 a4 70. Kf4 a3 71. g5 a2 72. g6 a1=Q 73. g7 Qxg7 74. h4 Kd5 75. Kf3 Rb3+ 76. Ke2 Qg2+ 77. Kd1 Rb1# 0-1
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "3"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "rnbq1rk1/ppp1b1pp/4pn2/3p1p2/2PP4/5NP1/PP2PPBP/RNBQ1RK1 w - - 0 10"]
+[SetUp "1"]
+
+10. Nc3 c6 11. Bf4 Nbd7 12. Qc2 Ne4 13. h4 h6 14. Rad1 g5 15. Bc1 Rf7 16. hxg5 hxg5 17. Nxe4 dxe4 18. Ne5 Nxe5 19. dxe5 Qc7 20. Qc3 b6 21. f3 exf3 22. Bxf3 Bb7 23. Kf2 Rd8 24. Rxd8+ Qxd8 25. Rh1 Rh7 26. Rxh7 Kxh7 27. Be3 Kg6 28. c5 g4 29. Bg2 bxc5 30. Bxc5 Bxc5+ 31. Qxc5 Qd2 32. Qd6 Qxd6 33. exd6 Kf6 34. e4 Bc8 35. exf5 Bd7 36. Ke3 c5 37. fxe6 Kxe6 38. Kf4 Kxd6 39. Be4 Be6 40. a3 c4 41. Bf5 Bxf5 42. Kxf5 Kd5 43. Kxg4 Ke4 44. Kh5 Kd3 45. g4 Kc2 46. g5 Kxb2 47. g6 c3 48. g7 c2 49. g8=Q c1=Q 50. Qb8+ Ka2 51. Qxa7 Qh1+ 52. Kg5 Qd5+ 53. Kf4 Qd6+ 54. Kf5 Qd5+ 55. Kf6 Qd6+ 56. Kf5 Qd5+ 57. Kf6 Qd6+ 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "4"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "rnbq1rk1/ppp1b1pp/4pn2/3p1p2/2PP4/5NP1/PP2PPBP/RNBQ1RK1 w - - 0 10"]
+[SetUp "1"]
+
+10. Nc3 c6 11. Bf4 Nbd7 12. Qc2 Ne4 13. h4 h6 14. Rad1 g5 15. Bc1 Rf7 16. hxg5 hxg5 17. Nxe4 dxe4 18. Ne5 Nxe5 19. dxe5 Qc7 20. Qc3 b6 21. f3 exf3 22. Bxf3 Bb7 23. Kf2 Rd8 24. Rxd8+ Qxd8 25. Rh1 Rh7 26. Rxh7 Kxh7 27. Be3 Kg6 28. c5 g4 29. Bg2 bxc5 30. Bxc5 Bxc5+ 31. Qxc5 a5 32. Qd6 Qxd6 33. exd6 Kf6 34. e4 Bc8 35. exf5 Bd7 36. Ke3 c5 37. Kf4 exf5 38. Bd5 Bb5 39. a3 Bd7 40. Bc4 Ba4 41. b3 Bc6 42. a4 Bd7 43. Bd5 Be8 44. Bg8 Bc6 45. Bh7 Bd7 46. Bg8 Bc6 47. Bc4 Bd7 48. Bb5 Be6 49. Bc4 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "5"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r5k1/ppB3pp/2p1b2r/2b1n3/P1p1P3/2qnN1PP/2N1QPBK/1R3R2 w - - 0 10"]
+[SetUp "1"]
+
+10. f4 Nf7 11. f5 Bc8 12. Ng4 Rd6 13. e5 Rd7 14. Bd6 Bxd6 15. exd6 Rd8 16. Qe7 Qxc2 17. d7 Bxd7 18. Rxb7 h5 19. Ne3 Qe2 20. f6 Nde5 21. fxg7 Re8 22. Qf6 Rad8 23. Qf4 Be6 24. Rf2 Qe1 25. Nf5 Bxf5 26. Qxf5 Rd2 27. Rxf7 Rxf2 28. Rf8+ Kxg7 29. Qxf2 Qxf2 30. Rxf2 Rd8 31. Rf5 Nd3 32. Rg5+ Kf6 33. Rxh5 c3 34. Rh6+ Ke5 35. Rxc6 Kd4 36. Be4 Ne5 37. Rc7 Kxe4 38. Rxc3 Rd2+ 39. Kg1 Nd3 40. Rc7 Kf3 41. Rxa7 Rd1+ 42. Kh2 Ne5 43. Rb7 Rd2+ 44. Kg1 Nd3 45. Rf7+ Kxg3 46. Kf1 Ra2 47. Rf8 Nf4 48. Ke1 Rxa4 49. Kd2 Kf3 50. Kc3 Re4 51. h4 Kg4 52. Rg8+ Kxh4 53. Rh8+ Kg3 54. Rg8+ Kf3 55. Rf8 Ke3 56. Ra8 Nd5+ 57. Kb3 Kd3 58. Rb8 Rb4+ 59. Rxb4 Nxb4 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "6"]
+[White "small"]
+[Black "neurochess"]
+[Result "1-0"]
+[FEN "r5k1/ppB3pp/2p1b2r/2b1n3/P1p1P3/2qnN1PP/2N1QPBK/1R3R2 w - - 0 10"]
+[SetUp "1"]
+
+10. f4 Ng4+ 11. Nxg4 Bxg4 12. Qxg4 Qxc2 13. f5 Re8 14. Rxb7 Nf2 15. Rxf2 Qxf2 16. h4 Bf8 17. e5 c3 18. Bd6 Rxd6 19. exd6 Re2 20. Qc4+ Kh8 21. Qxe2 Qxe2 22. Rb8 Kg8 23. d7 Qd1 24. d8=Q Qxd8 25. Rxd8 c2 26. Bxc6 g5 27. Bd5+ Kg7 28. Rc8 gxh4 29. Rxc2 hxg3+ 30. Kxg3 Kf6 31. Kg4 Ke5 32. Rc8 Bb4 33. Bb3 h5+ 34. Kg5 Be7+ 35. Kg6 h4 36. Re8 Kd6 37. f6 Bxf6 38. Kxf6 h3 39. Rh8 Kc5 40. Rxh3 Kd4 41. Ke6 a6 42. a5 Kc5 43. Bd5 Kd4 44. Rb3 Kc5 45. Rb6 Kd4 46. Rxa6 Kc5 47. Rb6 Kd4 48. a6 Kc5 49. Rb3 Kd4 50. a7 Kc5 51. a8=Q Kd4 52. Qa7# 1-0
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "7"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "rnbqkb1r/ppp2ppp/5P2/8/2p5/8/PB3PPP/RN1QK1NR w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Qxd8+ Kxd8 11. fxg7 Bb4+ 12. Nc3 Rg8 13. O-O-O+ Bd7 14. Nd5 c3 15. Nxc3 Rxg7 16. Nd5 Rg4 17. Nf3 Nc6 18. Nf6 Rc4+ 19. Kb1 Bd6 20. Rhe1 Kc8 21. Nd2 Rb4 22. Nxd7 Kxd7 23. Ne4 Rd8 24. a3 Rb5 25. Ka2 Kc8 26. Bf6 Be7 27. Rxd8+ Bxd8 28. g4 Rd5 29. h4 Rd3 30. Bxd8 Kxd8 31. Nf6 Ne7 32. Nxh7 Rd2+ 33. Kb3 Rxf2 34. h5 Rf3+ 35. Kb2 Rf2+ 36. Kb3 Rf3+ 37. Kb2 Rf2+ 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "8"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "rnbqkb1r/ppp2ppp/5P2/8/2p5/8/PB3PPP/RN1QK1NR w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Qxd8+ Kxd8 11. fxg7 Bb4+ 12. Nc3 Rg8 13. O-O-O+ Bd7 14. Nd5 c3 15. Nxc3 Rxg7 16. Nd5 Rg4 17. Nf3 Nc6 18. Nf6 Rc4+ 19. Kb1 Bd6 20. Rhe1 Kc8 21. Nd2 Rb4 22. Nxd7 Kxd7 23. Ne4 Rd8 24. a3 Rb5 25. Ka2 Kc8 26. Bf6 Be7 27. Rxd8+ Bxd8 28. g4 Rd5 29. h4 Rd3 30. Bxd8 Kxd8 31. Nf6 Ne7 32. Nxh7 Rd2+ 33. Kb3 Rxf2 34. h5 Rf3+ 35. Kb2 Rf2+ 36. Kc1 Ng8 37. Rd1+ Ke7 38. Re1+ Kd8 39. g5 Rh2 40. h6 Nxh6 41. Nf6 c5 42. gxh6 Rxh6 43. Rd1+ Kc7 44. Rf1 Kc6 45. Ng4 Rh3 46. Kb2 b5 47. Rxf7 a5 48. Rf6+ Kd5 49. Rf5+ Kd4 50. Rf4+ Kd5 51. Rf5+ Kd4 52. Rf4+ Kd5 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "9"]
+[White "neurochess"]
+[Black "small"]
+[Result "0-1"]
+[FEN "8/1pr2pk1/2n1bqp1/pB1p3r/P2Pp2p/1P2P2P/NKRQ1PP1/7R w - - 0 10"]
+[SetUp "1"]
+
+10. Bxc6 Rxc6 11. Rxc6 bxc6 12. Nc3 Rg5 13. Rh2 Bc8 14. Nd1 Qd6 15. g3 hxg3 16. fxg3 Rxg3 17. Qxa5 Rxe3 18. Nxe3 Qxh2+ 19. Nc2 e3 20. Qc3 Bf5 21. a5 Bxc2 22. Qxe3 Bd3+ 23. Ka3 Qd6+ 24. Kb2 Bb5 25. Qc3 Qh2+ 26. Ka3 Qf4 27. Kb4 Qd6+ 28. Qc5 Qxc5+ 29. Kxc5 f5 30. Kb6 f4 31. a6 Bxa6 32. Kxa6 f3 33. Kb6 f2 34. Kxc6 f1=Q 35. Kxd5 Qxh3 36. b4 g5 37. b5 g4 38. b6 g3 39. b7 Qd7+ 40. Kc4 Qxb7 41. d5 g2 42. Kd3 g1=Q 43. Ke2 Qb3 44. d6 Qbe3# 0-1
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "10"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "8/1pr2pk1/2n1bqp1/pB1p3r/P2Pp2p/1P2P2P/NKRQ1PP1/7R w - - 0 10"]
+[SetUp "1"]
+
+10. Bxc6 Rxc6 11. Rxc6 bxc6 12. Nc3 Rg5 13. Rh2 Bc8 14. Nd1 Qd6 15. Rh1 Rxg2 16. Qxa5 Rh2 17. Qe1 Rxh3 18. Rxh3 Bxh3 19. f4 exf3 20. Qxh4 Qh2+ 21. Nf2 Qg2 22. Ka3 Bf5 23. a5 g5 24. Qh5 Bg6 25. Qg4 Qxf2 26. Qxg5 Qe1 27. Qe5+ f6 28. Qc7+ Bf7 29. Ka4 f2 30. Qg3+ Bg6 31. Qc7+ Kf8 32. Qd6+ Kf7 33. Qc7+ Kg8 34. Qb8+ Be8 35. Qxe8+ Kg7 36. Qd7+ Kh6 37. Qh3+ Kg5 38. Qg3+ Kf5 39. Qf3+ Ke6 40. Qg4+ Kd6 41. Qg3+ Kd7 42. Qg7+ Ke8 43. Qg8+ Ke7 44. Qg7+ Ke6 45. Qg4+ Kf7 46. Qd7+ Kg6 47. Qg4+ Kh7 48. Qd7+ Kh8 49. Qe8+ Kh7 50. Qd7+ Kg8 51. Qe8+ Kg7 52. Qd7+ Kf8 53. Qd8+ Kf7 54. Qd7+ Kg6 55. Qg4+ Kh6 56. Qh3+ Kg7 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "11"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "rn2k2r/pp2nppp/2p1b3/b7/3P4/P1N4P/1P3PP1/R1B1KBNR w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Bd3 Nd7 11. Nf3 O-O-O 12. O-O Nc5 13. dxc5 Rxd3 14. Ne4 Bc7 15. Re1 Nf5 16. Bd2 Bd5 17. Bc3 f6 18. Re2 Rd8 19. Rae1 h5 20. Rd2 Rxd2 21. Nfxd2 h4 22. Nf3 b6 23. cxb6 axb6 24. Ned2 c5 25. b4 c4 26. a4 Bf7 27. b5 Rd3 28. Rc1 Bf4 29. Rc2 Kb7 30. Kf1 Bd5 31. Ke1 Bxd2+ 32. Rxd2 Rxd2 33. Kxd2 Bxf3 34. gxf3 Ne7 35. Bb4 Nd5 36. Bd6 g5 37. Bh2 Kc8 38. f4 g4 39. hxg4 f5 40. gxf5 Kd7 41. f6 Ke6 42. f7 Kxf7 43. f5 Kf6 44. f3 Kxf5 45. Bg1 h3 46. Bh2 Ke6 47. Kc1 Kd7 48. Kc2 Ke7 49. Kb2 Kd8 50. Kc2 Kd7 51. Kd2 Ke7 52. Kc2 Kf6 53. Kb2 Kf5 54. Kc2 Kg5 55. Kc1 c3 56. Kc2 Kf6 57. Kd3 Kf5 58. Kc2 Ke6 59. Kd3 Kd7 60. Be5 Ke7 61. Bg3 Kf7 62. Be5 Kg6 63. Kc2 Kf5 64. Bh2 Kg5 65. Kd3 Kf6 66. Bd6 Kf5 67. Bh2 Ke6 68. Bg3 Kd7 69. Be5 Ke6 70. Bh2 Ke7 71. Bg3 Kd8 72. Bh2 Kc8 73. Bg3 Kb7 74. Bh2 Ka7 75. Bg3 Ka8 76. Bh2 Kb7 77. Be5 Kc8 78. Bg3 Kd7 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "12"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "rn2k2r/pp2nppp/2p1b3/b7/3P4/P1N4P/1P3PP1/R1B1KBNR w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Bd3 Nd7 11. Nf3 O-O-O 12. O-O Nc5 13. dxc5 Rxd3 14. Ne4 Bc7 15. Re1 Nf5 16. Bd2 Bd5 17. Bc3 f6 18. Re2 Rd8 19. Rae1 h5 20. Rd2 Rxd2 21. Nfxd2 h4 22. Nf3 b6 23. cxb6 axb6 24. Ned2 c5 25. b4 c4 26. a4 Bf7 27. b5 Rd3 28. Rc1 Bf4 29. Rc2 Kb7 30. Kf1 Bd5 31. Ke1 Bd6 32. Kf1 Bf4 33. Ke1 Nd6 34. Nxh4 Ne4 35. Nxe4 Bxe4 36. Re2 f5 37. Ng6 Bd6 38. Re3 Rd5 39. h4 Bc2 40. Ne7 Rd1+ 41. Ke2 f4 42. Re6 Rd3 43. Nc6 Bd1+ 44. Ke1 Bxa4 45. Ne5 Rxc3 46. Rxd6 Rc1+ 47. Ke2 c3 48. Nc4 c2 49. Rxb6+ Kc8 50. Rc6+ Kd8 51. Nb2 Bxb5+ 52. Kd2 Rf1 53. Rxc2 Rxf2+ 54. Kc3 Rxc2+ 55. Kxc2 Ke7 56. Nd3 Kf6 57. Nxf4 Kf5 58. g3 Kg4 59. Ne6 g6 60. Nf4 Be8 61. Nxg6 Bxg6+ 62. Kc3 Kxg3 63. h5 Bxh5 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "13"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r3k2r/ppp1bppp/1n1qb3/4p3/3nP3/P2PBN2/1P1NBPPP/R2QK2R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Bxd4 exd4 11. O-O O-O 12. a4 a5 13. Ne1 f5 14. exf5 Bxf5 15. Bg4 Bxg4 16. Qxg4 Qd7 17. Qxd7 Nxd7 18. Nef3 Nc5 19. Rfe1 Rfe8 20. Red1 Nxd3 21. Nc4 Nc5 22. Nxd4 Bf6 23. Nb5 Re4 24. Rac1 Nb3 25. Rc2 Rd8 26. Rxd8+ Bxd8 27. g3 Bf6 28. Kg2 Re7 29. Ne3 c6 30. Nd6 g6 31. Nec4 Bd4 32. f4 Kf8 33. Kf3 Bc5 34. Rc3 Nd4+ 35. Kg4 b5 36. Nxa5 Bxd6 37. Nxc6 b4 38. Rd3 Nxc6 39. Rxd6 Rc7 40. Rd5 Ke7 41. Kg5 Ra7 42. Kh6 Ke6 43. Rb5 Rxa4 44. Kxh7 Ra2 45. Kxg6 Rxb2 46. f5+ Kd6 47. f6 Rxh2 48. f7 Rf2 49. Kg7 Nd4 50. Rb6+ Kd5 51. Rxb4 Ne6+ 52. Kg8 Rf3 53. g4 Rf6 54. Rb6 Rg6+ 55. Kh8 Rh6+ 56. Kg8 Rg6+ 57. Kh8 Rh6+ 58. Kg8 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "14"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "r3k2r/ppp1bppp/1n1qb3/4p3/3nP3/P2PBN2/1P1NBPPP/R2QK2R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Bxd4 exd4 11. O-O O-O 12. a4 a5 13. Ne1 f5 14. exf5 Bxf5 15. Bg4 Bxg4 16. Qxg4 Qd7 17. Qxd7 Nxd7 18. Nef3 Nc5 19. Rfe1 Rfe8 20. Red1 Nxd3 21. Nc4 Nc5 22. Nxd4 Bf6 23. Nb5 Re4 24. Rac1 Nb3 25. Rc2 Rd8 26. Rxd8+ Bxd8 27. g3 Bf6 28. Kg2 Re7 29. Ne3 c6 30. Nd6 g6 31. Nec4 Bd4 32. f4 Kf8 33. Kf3 Bc5 34. Rc3 Nd4+ 35. Kg4 b5 36. Nxa5 Bxd6 37. Nxc6 b4 38. Rd3 Nxc6 39. Rxd6 Rc7 40. Rd5 Ke7 41. Kg5 Ra7 42. Kh6 Rxa4 43. Kxh7 Kf7 44. f5 gxf5 45. Rxf5+ Ke6 46. g4 Ra2 47. Rf2 Ne5 48. g5 Ra7+ 49. Kg8 Ra8+ 50. Kh7 Ra7+ 51. Kg8 Rf7 52. Rxf7 Nxf7 53. g6 Ng5 54. h4 Ne4 55. g7 Nf6+ 56. Kf8 Nd7+ 57. Kg8 Nf6+ 58. Kh8 Kf7 59. h5 Ng8 60. b3 Nh6 61. Kh7 Ng8 62. h6 Ne7 63. Kh8 Ng6+ 64. Kh7 Ne7 65. Kh8 Ng6+ 66. Kh7 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "15"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "rnbq1rk1/ppp1bpp1/5n1p/3p4/3P3B/2N2N2/PP2PPPP/R2QKB1R w KQ - 0 10"]
+[SetUp "1"]
+
+10. e3 Bf5 11. Bxf6 Bxf6 12. Qb3 Be6 13. Qxb7 Nd7 14. Nxd5 Rb8 15. Nxf6+ Qxf6 16. Qc6 Rxb2 17. Bd3 Qe7 18. O-O Qa3 19. Rfd1 Nf6 20. Ne5 Ng4 21. Nxg4 Bxg4 22. Qe4 f5 23. Qe6+ Kh8 24. f3 Bh5 25. Qe5 Bg6 26. Qxc7 Rxa2 27. Rxa2 Qxa2 28. Qc5 Rd8 29. h3 Qb3 30. Rd2 Qe6 31. Kf2 Qf6 32. Qe5 Qh4+ 33. Qg3 Qf6 34. Ra2 Bh7 35. Qf4 Qb6 36. Ra6 Qb2+ 37. Kg3 Qb7 38. Kh2 Re8 39. Ra5 Qb3 40. Bxf5 Qxe3 41. Qxe3 Rxe3 42. Bxh7 Kxh7 43. Rxa7 Rd3 44. Rd7 Kg6 45. h4 h5 46. Kg3 Rd2 47. Rd5 Kh6 48. Rd6+ Kh7 49. Kh2 Rd3 50. Rd5 Kh6 51. Kh3 Rd1 52. Rd6+ Kh7 53. Rd8 Kg6 54. Kg3 Rd2 55. Rd7 Kf6 56. Rd6+ Ke7 57. Rd5 g6 58. Re5+ Kf6 59. Re4 Kf5 60. Kh3 Rd3 61. Kh2 Rd1 62. g3 Rd2+ 63. Kh3 Rf2 64. Rf4+ Ke6 65. g4 hxg4+ 66. Kxg4 Rg2+ 67. Kh3 Rd2 68. Kg3 Rd1 69. Re4+ Kf5 70. Kf2 Rd3 71. Rg4 Kf6 72. Ke2 Ra3 73. Re4 Kf5 74. d5 Ra5 75. Rd4 Ke5 76. Ke3 Ra3+ 77. Rd3 Rxd3+ 78. Kxd3 Kxd5 79. Ke3 Ke5 80. Kf2 Kf4 81. Kg2 Ke5 82. Kg3 Kf5 83. f4 Ke6 84. Kg4 Kf6 85. Kg3 Ke6 86. Kg4 Kf6 87. h5 gxh5+ 88. Kxh5 Kf5 89. Kh6 Kxf4 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "16"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "rnbq1rk1/ppp1bpp1/5n1p/3p4/3P3B/2N2N2/PP2PPPP/R2QKB1R w KQ - 0 10"]
+[SetUp "1"]
+
+10. e3 Bf5 11. Bxf6 Bxf6 12. Qb3 Be6 13. Qxb7 Nd7 14. Nxd5 Rb8 15. Nxf6+ Qxf6 16. Qc6 Rxb2 17. Bd3 Qe7 18. O-O Qa3 19. Rfd1 Nf6 20. Ne5 Ng4 21. Nxg4 Bxg4 22. Qe4 f5 23. Qe6+ Kh8 24. f3 Bh5 25. Qe5 Be8 26. Rac1 Qxa2 27. Bf1 Bb5 28. Ra1 Qb3 29. Bxb5 Qxb5 30. Qxb5 Rxb5 31. Rxa7 Re8 32. Rxc7 Rxe3 33. d5 Rb2 34. d6 Ree2 35. d7 Rxg2+ 36. Kh1 Rxh2+ 37. Kg1 Rbg2+ 38. Kf1 Rf2+ 39. Kg1 Rfg2+ 40. Kf1 Rf2+ 41. Kg1 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "17"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r1bq1rk1/p3ppbp/1pn2np1/2p5/5B2/2P1PN1P/PPQN1PP1/R3KB1R w KQ - 0 10"]
+[SetUp "1"]
+
+10. Rd1 Bb7 11. Be2 Qc8 12. O-O Rd8 13. Rfe1 Ba6 14. Nc4 Rxd1 15. Rxd1 h6 16. a4 Qe6 17. Nce5 Bxe2 18. Qxe2 g5 19. Nxc6 Qxc6 20. Be5 Qxa4 21. Bxf6 Bxf6 22. e4 e6 23. e5 Be7 24. Nh2 Rd8 25. Rxd8+ Bxd8 26. Ng4 Kg7 27. g3 Qd7 28. Qf3 Qd5 29. Qe2 a5 30. c4 Qd4 31. b3 Bc7 32. Kg2 h5 33. Nf6 Qxe5 34. Nxh5+ Kg6 35. Qf3 f5 36. g4 Qe4 37. Qxe4 fxe4 38. Ng3 b5 39. cxb5 c4 40. bxc4 a4 41. Nxe4 Be5 42. Nd2 a3 43. Nb3 a2 44. b6 Kf6 45. Kf3 Ke7 46. Ke4 Bd6 47. Kd4 Kd7 48. c5 Bh2 49. Kc4 Kc6 50. Nd4+ Kb7 51. Nc2 Bg1 52. f3 Bf2 53. Kb5 Bd4 54. c6+ Kc8 55. Ka6 a1=Q+ 56. Nxa1 Bxa1 57. Kb5 Bd4 58. Ka5 Bf2 59. Ka6 Be3 60. Ka7 Bd4 61. Ka6 Be3 62. Kb5 Bd4 63. Ka6 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "18"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "r1bq1rk1/p3ppbp/1pn2np1/2p5/5B2/2P1PN1P/PPQN1PP1/R3KB1R w KQ - 0 10"]
+[SetUp "1"]
+
+10. Rd1 Bb7 11. Be2 Qc8 12. O-O Rd8 13. Rfe1 Ba6 14. Nc4 Rxd1 15. Rxd1 h6 16. a4 Qe6 17. Nce5 Bxe2 18. Qxe2 g5 19. Nxc6 Qxc6 20. Be5 Qxa4 21. Bxf6 Bxf6 22. e4 e6 23. e5 Be7 24. Nh2 Rd8 25. Rxd8+ Bxd8 26. Ng4 Kg7 27. g3 Qd7 28. Qf3 Qd5 29. Qe2 a5 30. c4 Qd4 31. b3 Bc7 32. Kg2 h5 33. Nf6 Qxe5 34. Nxh5+ Kg6 35. Qd3+ Qf5 36. Qe2 Qe5 37. Qd3+ Qf5 38. Qe2 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "19"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r1bq1rk1/1pp2ppp/p1np1n2/2b1p3/2B1P3/2PP1N2/PP1N1PPP/R1BQ1RK1 w - - 0 10"]
+[SetUp "1"]
+
+10. a4 Ba7 11. Re1 Ng4 12. Re2 Kh8 13. h3 f5 14. exf5 Nh6 15. g4 Nxf5 16. gxf5 Bxf5 17. Bd5 Bxh3 18. Nf1 Ne7 19. Bxb7 Rb8 20. Ng5 Bg4 21. Bg2 Bxf2+ 22. Rxf2 Bxd1 23. Ne6 Rxf2 24. Nxd8 Rxg2+ 25. Kxg2 Bb3 26. Bg5 Ng6 27. Kg1 h6 28. Nc6 Rb6 29. Ne7 Bf7 30. Nxg6+ Bxg6 31. Bd8 Rxb2 32. Bxc7 Rc2 33. Bxd6 Rxc3 34. Bxe5 Rxd3 35. Rc1 Rd5 36. Bc3 Kh7 37. a5 Rc5 38. Bd2 Rxc1 39. Bxc1 Bd3 40. Ne3 g5 41. Nd5 Kg6 42. Kf2 Kf5 43. Ne3+ Kg6 44. Nd5 Kf5 45. Nb4 Bb5 46. Nd5 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "20"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "r1bq1rk1/1pp2ppp/p1np1n2/2b1p3/2B1P3/2PP1N2/PP1N1PPP/R1BQ1RK1 w - - 0 10"]
+[SetUp "1"]
+
+10. a4 Ba7 11. Re1 Ng4 12. Re2 Kh8 13. h3 f5 14. exf5 Nh6 15. g4 Nxf5 16. gxf5 Bxf5 17. Bd5 Bxh3 18. Nf1 Ne7 19. Bxb7 Rb8 20. Ng5 Bg4 21. Bg2 h6 22. Be3 Bxe3 23. Nxe3 Bxe2 24. Qxe2 hxg5 25. Qh5+ Kg8 26. Nd5 Rf7 27. Be4 g6 28. Bxg6 Nxg6 29. Qxg6+ Kf8 30. Qh6+ Kg8 31. Qg6+ Kf8 32. Qh6+ Kg8 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "21"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r3k2r/1bq1bppp/p2ppn2/2n5/Pp1NP3/3B4/1PPBNPPP/2RQR1K1 w kq - 0 10"]
+[SetUp "1"]
+
+10. Bxb4 Nfxe4 11. Bxe4 Nxe4 12. Ng3 Nxg3 13. hxg3 O-O 14. c4 Bf6 15. Bc3 Rac8 16. b3 Rfe8 17. Qd2 h6 18. Nf3 e5 19. Rcd1 Re6 20. Ba5 Qc6 21. Bb4 Rce8 22. Qd5 Qb6 23. Qa5 Qc6 24. Qd5 Qc8 25. Qd2 e4 26. Nd4 e3 27. fxe3 Re4 28. Qf2 Qg4 29. Nf5 R8e5 30. Nxd6 Rxe3 31. Nxb7 Rxb3 32. Rxe5 Qxd1+ 33. Re1 Qd4 34. Bc5 Qxf2+ 35. Bxf2 Rxb7 36. c5 Kf8 37. c6 Rc7 38. Rc1 Ke7 39. Bb6 Rc8 40. c7 Be5 41. g4 Kd7 42. Rd1+ Kc6 43. Rd8 Kb7 44. a5 Bxc7 45. Rd7 Kc6 46. Rxf7 Bxb6+ 47. axb6 Kxb6 48. Rxg7 a5 49. g5 hxg5 50. Rxg5 a4 51. Rg3 Kb5 52. Kf2 Kb4 53. Rg7 Ra8 54. Rb7+ Kc3 55. Rc7+ Kd4 56. Rd7+ Kc4 57. Rc7+ Kb3 58. Rb7+ Kc2 59. Rc7+ Kd3 60. Rd7+ Ke4 61. Re7+ Kd5 62. Rd7+ Kc5 63. Rc7+ Kb5 64. Rb7+ Kc4 65. Rc7+ Kb3 66. Rb7+ Kc2 67. Rc7+ 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "22"]
+[White "small"]
+[Black "neurochess"]
+[Result "0-1"]
+[FEN "r3k2r/1bq1bppp/p2ppn2/2n5/Pp1NP3/3B4/1PPBNPPP/2RQR1K1 w kq - 0 10"]
+[SetUp "1"]
+
+10. Bxb4 Nfxe4 11. Bxe4 Nxe4 12. Ng3 Nxg3 13. hxg3 O-O 14. c4 Bf6 15. Bc3 Rac8 16. b3 Rfe8 17. Qd2 h6 18. Nf3 e5 19. Rcd1 Re6 20. Ba5 Qc6 21. Bb4 Rce8 22. Qd5 Qc8 23. Qd2 e4 24. Nd4 e3 25. fxe3 Re4 26. Qf2 Qg4 27. Nf5 R8e5 28. Nxd6 Rxe3 29. Nxb7 Rxb3 30. Rxe5 Qxd1+ 31. Re1 Qd4 32. Bc5 Qxf2+ 33. Bxf2 Rxb7 34. c5 Kf8 35. c6 Rc7 36. Rc1 Ke7 37. Bb6 Rc8 38. c7 Be5 39. g4 Kd7 40. Rd1+ Kc6 41. Rd8 Kb7 42. a5 Bxc7 43. Rd7 Kc6 44. Rxf7 Bxb6+ 45. axb6 Kxb6 46. Rxg7 a5 47. g5 hxg5 48. Rg6+ Kb5 49. Rxg5+ Rc5 50. Rg8 a4 51. Kf2 a3 52. Ke3 Kb4 53. Ra8 Ra5 54. Rb8+ Kc3 55. Rc8+ Kb3 56. Rb8+ Ka4 57. Rb1 a2 58. Ra1 Kb3 59. Kf4 Kb2 60. Re1 a1=Q 61. Rxa1 Rxa1 62. g4 Kc3 63. g5 Kd4 64. Kf5 Kd5 65. Kf6 Kd6 66. g6 Rf1+ 67. Kg5 Ke6 68. g7 Kf7 69. g8=Q+ Kxg8 70. Kg6 Kf8 71. Kg5 Kg7 72. Kg4 Kg6 73. Kg3 Kg5 74. Kg2 Rf4 75. Kg3 Rf5 76. Kh3 Kf4 77. Kg2 Kg4 78. Kh2 Kf3 79. Kg1 Rh5 80. Kf1 Rh1# 0-1
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "23"]
+[White "neurochess"]
+[Black "small"]
+[Result "0-1"]
+[FEN "r1bqkbnr/ppp2ppp/2n5/4p3/4P3/5N2/PPPP2PP/RNBQKB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Bb5 Ne7 11. Nxe5 Qd4 12. Nf3 Qxe4+ 13. Qe2 Qxe2+ 14. Bxe2 Bf5 15. c3 O-O-O 16. d4 f6 17. O-O Nd5 18. Ne1 Bg6 19. Nd2 Ne3 20. Rf2 Re8 21. Nf1 Nxf1 22. Kxf1 Bd6 23. Bf4 Bxf4 24. Rxf4 Ne7 25. Bf3 c6 26. Kf2 Kc7 27. g3 Nc8 28. Ng2 Nd6 29. Ne3 Re7 30. Re1 Rhe8 31. h4 Nc4 32. h5 Nxb2 33. hxg6 Nd3+ 34. Kf1 Nxe1 35. Nf5 Nxf3 36. Nxe7 Nd2+ 37. Ke2 hxg6 38. Kxd2 Rxe7 39. Rh4 g5 40. Rh8 b5 41. Ra8 Kb6 42. Rb8+ Rb7 43. Re8 Rd7 44. Rb8+ Kc7 45. Ra8 Kd6 46. Kd3 c5 47. Rb8 Kc6 48. Rc8+ Rc7 49. Rd8 cxd4 50. cxd4 Rd7 51. Rc8+ Kb6 52. Rb8+ Rb7 53. Re8 Kc6 54. Rc8+ Kd6 55. Rd8+ Ke6 56. g4 Ke7 57. Rg8 Kd6 58. Rd8+ Rd7 59. Rb8 Kc6 60. Rc8+ Rc7 61. Rb8 a6 62. Ra8 Kb6 63. Rb8+ Ka5 64. d5 Kb4 65. Rb6 Kc5 66. Rxa6 Kxd5 67. Ra5 Rc5 68. a4 b4 69. Ra7 Rc3+ 70. Kd2 Ra3 71. a5 Ke4 72. Rxg7 Ra2+ 73. Kc1 Rxa5 74. Rb7 Kf3 75. Rxb4 Rd5 76. Rb6 Kxg4 77. Rxf6 Kg3 78. Kc2 g4 79. Kc3 Kg2 80. Kc4 Rd8 81. Rg6 g3 82. Kc5 Kf2 83. Rf6+ Kg1 84. Rg6 g2 85. Kc6 Rd2 86. Kc5 Kf2 87. Rf6+ Ke2 88. Rg6 Kf1 89. Rf6+ Rf2 90. Rg6 g1=Q 91. Rxg1+ Kxg1 92. Kd5 Re2 93. Kd4 Kf2 94. Kd5 Kf3 95. Kd4 Kf4 96. Kd5 Rd2+ 97. Ke6 Rd4 98. Kf6 Re4 99. Kg6 Re6+ 100. Kf7 Kf5 101. Kg7 Re7+ 102. Kf8 Kf6 103. Kg8 Re8+ 104. Kh7 Ra8 105. Kh6 Rh8# 0-1
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "24"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "r1bqkbnr/ppp2ppp/2n5/4p3/4P3/5N2/PPPP2PP/RNBQKB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Bb5 Ne7 11. c3 a6 12. Bc4 Ng6 13. O-O Be7 14. d4 O-O 15. Be3 Bg4 16. d5 Na5 17. Be2 b5 18. Nbd2 c6 19. b4 Nb7 20. dxc6 Nd6 21. c4 Qc7 22. c5 Nc8 23. a4 Na7 24. axb5 axb5 25. Qb3 Nf4 26. Bxf4 exf4 27. Kh1 Nxc6 28. Rxa8 Rxa8 29. Bxb5 Be6 30. Bc4 Bxc4 31. Nxc4 Rb8 32. Nb6 Nxb4 33. Qxb4 Bxc5 34. Nd5 Rxb4 35. Nxc7 Rxe4 36. Nd5 f6 37. Rc1 Bf2 38. Rc2 Be3 39. Rc7 Bf2 40. Ne7+ Kf8 41. Nf5 g6 42. Rc8+ Re8 43. Rxe8+ Kxe8 44. Nd6+ Ke7 45. Ne4 Be3 46. Nc3 Ke6 47. h3 g5 48. Kh2 h5 49. Kh1 g4 50. Nh4 f5 51. Ne2 Kf6 52. Nc3 Kg5 53. Nf3+ gxf3 54. gxf3 Kf6 55. Kg2 Ke5 56. Kf1 Kd4 57. Nb5+ Kc5 58. Nc7 Kc6 59. Ne6 Kd5 60. Nc7+ Kd6 61. Ne8+ Ke5 62. Ng7 h4 63. Ke2 Bb6 64. Kd3 Bc5 65. Ne8 Bb6 66. Ng7 Bd8 67. Ne8 Ke6 68. Ng7+ Ke5 69. Ne8 Ba5 70. Kc4 Bb6 71. Ng7 Bd8 72. Ne8 Ke6 73. Ng7+ Ke5 74. Ne8 Ba5 75. Ng7 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "25"]
+[White "neurochess"]
+[Black "small"]
+[Result "0-1"]
+[FEN "r3k2r/ppqnbpp1/2p1pn1p/5b2/2P5/1PN2NP1/P3PPBP/R1BQ1RK1 w kq - 0 10"]
+[SetUp "1"]
+
+10. Bb2 O-O 11. Qc1 Rfe8 12. Rd1 Rad8 13. Ba3 Nc5 14. Rxd8 Rxd8 15. Qe3 Ng4 16. Qc1 Qb6 17. Qe1 Nd3 18. exd3 Bxa3 19. d4 Qa5 20. Na4 Qxe1+ 21. Rxe1 Nf6 22. Nc5 Bb4 23. Rc1 Bxc5 24. dxc5 a5 25. Ne5 Rd2 26. a3 Re2 27. f4 Rb2 28. b4 axb4 29. axb4 Rxb4 30. Rd1 g5 31. fxg5 hxg5 32. h3 g4 33. hxg4 Nxg4 34. Nxg4 Bxg4 35. Rd4 Be2 36. Re4 Rb2 37. Rd4 Kg7 38. Rf4 Rc2 39. Rf2 Rc1+ 40. Kh2 Bxc4 41. Rb2 Bd5 42. Bxd5 exd5 43. Rxb7 Rxc5 44. Kg2 Kf6 45. Kf3 Rc3+ 46. Kf4 Rc4+ 47. Kf3 Ke6 48. g4 c5 49. Rc7 f6 50. Rc8 Ke5 51. Re8+ Kd4 52. Re6 Rc1 53. Kf2 c4 54. Rxf6 c3 55. g5 c2 56. Rc6 Rh1 57. g6 c1=Q 58. Rxc1 Rxc1 59. g7 Rc8 60. Ke2 Rg8 61. Kf3 Rxg7 62. Kf4 Rf7+ 63. Kg5 Ke4 64. Kg6 Rf5 65. Kg7 d4 66. Kg6 d3 67. Kg7 d2 68. Kg6 d1=Q 69. Kg7 Qg4+ 70. Kh6 Rh5# 0-1
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "26"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "r3k2r/ppqnbpp1/2p1pn1p/5b2/2P5/1PN2NP1/P3PPBP/R1BQ1RK1 w kq - 0 10"]
+[SetUp "1"]
+
+10. Bb2 O-O 11. Qc1 Rfe8 12. Rd1 Rad8 13. Ba3 Nc5 14. Rxd8 Rxd8 15. h3 a5 16. Qe3 Nce4 17. Bxe7 Qxe7 18. g4 Nxc3 19. Qxc3 Be4 20. Qxa5 Bxf3 21. Bxf3 e5 22. e3 e4 23. Be2 Nh7 24. Rd1 Rxd1+ 25. Bxd1 Ng5 26. Kg2 g6 27. Qd2 Qf6 28. Qd4 Qe7 29. a4 c5 30. Qd5 b6 31. Bc2 Kg7 32. h4 Nf3 33. Qxe4 Nxh4+ 34. Kg3 Qf6 35. f4 g5 36. Qe5 Qxe5 37. fxe5 Ng6 38. b4 cxb4 39. c5 bxc5 40. a5 Nxe5 41. Be4 Nd7 42. a6 Nb6 43. a7 b3 44. Kf3 Kf6 45. Ke2 Ke5 46. Bd3 Kd5 47. Kd2 c4 48. Bh7 Kc5 49. Kc3 Nd5+ 50. Kb2 Nc7 51. Bg8 f6 52. Bf7 Kb4 53. Bd5 c3+ 54. Kc1 Ka3 55. a8=Q+ Nxa8 56. Bxa8 Kb4 57. Bd5 Ka4 58. Bf7 Ka3 59. Be6 Ka2 60. Bd5 Ka3 61. Be6 Kb4 62. Bd5 Ka3 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "27"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "5r2/2n1qpbk/2QNn1pp/p1P1p3/2B1N3/2P1B2R/Prb3PP/R5K1 w - - 0 10"]
+[SetUp "1"]
+
+10. Rf1 f5 11. Bc1 Rb1 12. Nd2 Ra1 13. Nb3 Bxb3 14. axb3 e4 15. Be3 Rxf1+ 16. Kxf1 f4 17. Bf2 Ng5 18. Bh4 f3 19. gxf3 exf3 20. Bxg5 Qxg5 21. Rxf3 Qc1+ 22. Kg2 Qg5+ 23. Kh3 Qh5+ 24. Kg2 Qg5+ 25. Kh1 Qc1+ 26. Kg2 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "28"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "5r2/2n1qpbk/2QNn1pp/p1P1p3/2B1N3/2P1B2R/Prb3PP/R5K1 w - - 0 10"]
+[SetUp "1"]
+
+10. Rf1 f5 11. Bc1 Rb1 12. Nd2 Ra1 13. Nb3 Bxb3 14. axb3 e4 15. Be3 Rxf1+ 16. Kxf1 f4 17. Bf2 Ng5 18. Bh4 f3 19. gxf3 exf3 20. Bxg5 Qxg5 21. Rxf3 Qc1+ 22. Kg2 Qg5+ 23. Kh3 Qh5+ 24. Kg2 Qg5+ 25. Kh1 Qc1+ 26. Kg2 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "29"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "rnbqk2r/ppp2ppp/8/3p4/1bPP4/5N2/PP1n1PPP/RN1QKB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Nbxd2 O-O 11. a3 Bxd2+ 12. Qxd2 Bg4 13. Ne5 Re8 14. f3 Be6 15. O-O-O Nd7 16. c5 Nxe5 17. dxe5 Qe7 18. Qd4 c6 19. Bd3 b6 20. cxb6 c5 21. Qf2 axb6 22. f4 c4 23. f5 cxd3 24. fxe6 Qxe6 25. Rxd3 Qxe5 26. Kb1 b5 27. Rf1 f6 28. Qc5 b4 29. Qxb4 Qxh2 30. Qd2 Qe5 31. Rxd5 Qe4+ 32. Ka1 h6 33. Rd4 Qe2 34. Rd1 Qxd2 35. R1xd2 g5 36. Ka2 Kf7 37. b4 Re3 38. R4d3 Re4 39. Kb3 h5 40. a4 h4 41. a5 g4 42. Ka4 f5 43. Rd6 h3 44. gxh3 g3 45. Rh6 Rb8 46. Rd7+ Ke8 47. Rg7 Rexb4+ 48. Ka3 Rb3+ 49. Ka2 Rb2+ 50. Ka3 R8b3+ 51. Ka4 Rb4+ 52. Ka3 R2b3+ 53. Ka2 Kf8 54. Rc7 Rb2+ 55. Ka3 R4b3+ 56. Ka4 Rb4+ 57. Ka3 R4b3+ 58. Ka4 Rb4+ 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "30"]
+[White "small"]
+[Black "neurochess"]
+[Result "0-1"]
+[FEN "rnbqk2r/ppp2ppp/8/3p4/1bPP4/5N2/PP1n1PPP/RN1QKB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Nbxd2 O-O 11. a3 Bxd2+ 12. Qxd2 Bg4 13. Ne5 Re8 14. f3 Be6 15. O-O-O Nd7 16. c5 Nxe5 17. dxe5 Qe7 18. Qc3 c6 19. Bd3 b6 20. f4 bxc5 21. Rhf1 c4 22. Bc2 Bd7 23. Rde1 Rab8 24. f5 Qg5+ 25. Kb1 c5 26. h4 Qg4 27. e6 fxe6 28. f6 gxf6 29. Rxf6 Qd4 30. Qg3+ Kh8 31. Qe5 Qxe5 32. Rxe5 Re7 33. h5 c3 34. h6 c4 35. Rf4 Bc6 36. Kc1 cxb2+ 37. Kb1 c3 38. g4 Bb5 39. Rf3 Rc7 40. Rxe6 d4 41. Ref6 Kg8 42. R6f4 Be2 43. Rf2 Bc4 44. Rxd4 Bf7 45. g5 Bg6 46. Bxg6 hxg6 47. Rd1 Re8 48. Kc2 a5 49. Rdf1 a4 50. Rd1 Rb7 51. Rb1 Rb3 52. Rbf1 Rxa3 53. Rf6 Ra1 54. Rxg6+ Kh8 55. Rgf6 Rxf1 56. Rxf1 a3 57. g6 a2 58. Kxc3 b1=Q 59. g7+ Kh7 60. g8=Q+ Rxg8 61. Rf7+ Kxh6 62. Rf6+ Kg5 63. Ra6 a1=Q+ 64. Rxa1 Qxa1+ 65. Kc4 Rc8+ 66. Kd5 Qd1+ 67. Ke6 Re8+ 68. Kf7 Qd7# 0-1
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "31"]
+[White "neurochess"]
+[Black "small"]
+[Result "1-0"]
+[FEN "r2qk2r/pp1b1ppp/2n2n2/2b5/8/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. e3 Qe7 11. Be2 O-O 12. O-O Rfd8 13. Qc2 Rac8 14. Rd1 Nb4 15. Qb1 g6 16. e4 Ng4 17. Rf1 Bxf2+ 18. Kh1 Be3 19. a3 Bxc1 20. Qxc1 Nc6 21. h3 Nf6 22. Qh6 Ne5 23. Ng5 Bc6 24. Rf2 Rd6 25. Raf1 Qf8 26. Qxf8+ Rxf8 27. Rxf6 Rd2 28. Nf3 Nxf3 29. R6xf3 Rxb2 30. Bc4 Be8 31. e5 Bc6 32. Nd5 Kg7 33. e6 f5 34. R3f2 Rxf2 35. Rxf2 Rc8 36. Rd2 Re8 37. Nb4 Ba4 38. Kh2 a5 39. Nd3 Rd8 40. Rb2 b5 41. e7 Re8 42. Bxb5 Bxb5 43. Rxb5 Rxe7 44. Rxa5 Kf6 45. a4 Re4 46. Ra6+ Kg5 47. a5 Ra4 48. Ne5 Kf4 49. Nf3 g5 50. Ng1 Ke5 51. Rh6 Rxa5 52. Nf3+ Kf4 53. Rxh7 g4 54. hxg4 fxg4 55. Rf7+ Ke4 56. Nh4 Ra3 57. Ng6 Ra6 58. Rf4+ Ke3 59. Rxg4 Ra8 60. Kg3 Kd2 61. Nh4 Ke3 62. Nf3 Kd3 63. Rg5 Ke4 64. Re5+ Kd3 65. Kf4 Ra4+ 66. Kg5 Ra8 67. g4 Rg8+ 68. Kf4 Rf8+ 69. Kg3 Ra8 70. g5 Rg8 71. Kg4 Kc4 72. Nh4 Kd4 73. Rf5 Kc4 74. g6 Kd3 75. Kg5 Kc4 76. Rf7 Ra8 77. g7 Rg8 78. Nf5 Kb3 79. Rf8 Rxg7+ 80. Nxg7 Kc4 81. Kf4 Kd5 82. Rc8 Kd4 83. Ne6+ Kd3 84. Kf3 Kd2 85. Nf4 Ke1 86. Rd8 Kf1 87. Rd1# 1-0
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "32"]
+[White "small"]
+[Black "neurochess"]
+[Result "1-0"]
+[FEN "r2qk2r/pp1b1ppp/2n2n2/2b5/8/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. e3 Qe7 11. Be2 O-O 12. O-O Rfd8 13. Qc2 Rac8 14. Rd1 Nb4 15. Qb1 g6 16. e4 Ng4 17. Rf1 Bxf2+ 18. Kh1 Be3 19. a3 Bxc1 20. Qxc1 Nc6 21. h3 Nf6 22. Qh6 Ne5 23. Ng5 Bc6 24. Rf2 Rd6 25. Raf1 Qf8 26. Qxf8+ Rxf8 27. Rxf6 Rd2 28. Nf3 Nxf3 29. R6xf3 Rxb2 30. Bc4 Be8 31. e5 Bc6 32. Nd5 Kg7 33. e6 f5 34. R3f2 Rxf2 35. Rxf2 Rc8 36. Rd2 Re8 37. Nb4 Ba4 38. Kh2 a5 39. Nd3 Rd8 40. Rb2 b5 41. e7 Re8 42. Bxb5 Bxb5 43. Rxb5 Rxe7 44. Rxa5 Kf6 45. a4 Re4 46. Ra6+ Kg5 47. a5 Ra4 48. Ne5 Kf4 49. Nf3 g5 50. Ng1 g4 51. Ne2+ Kg5 52. hxg4 fxg4 53. Ra8 Ra2 54. Nc3 Ra3 55. Ne4+ Kf4 56. Ng3 Kg5 57. a6 Kh4 58. a7 Rxg3 59. Rh8 Re3 60. g3+ Kg5 61. a8=Q Re2+ 62. Kg1 Re1+ 63. Kf2 Re5 64. Qg8+ Kf6 65. Rxh7 Rf5+ 66. Kg2 Ke5 67. Rd7 Rf2+ 68. Kxf2 Kf6 69. Qf7+ Kg5 70. Rd5+ Kh6 71. Rh5# 1-0
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "33"]
+[White "neurochess"]
+[Black "small"]
+[Result "0-1"]
+[FEN "r1b1kb1r/1p3pp1/p1n2n1p/3p4/B7/2P1B3/PP2NPPP/RN2K2R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Nd2 Bd6 11. O-O-O O-O 12. Nc4 Bc7 13. Nb6 Bxb6 14. Bxb6 Re8 15. Rhe1 Bd7 16. Nf4 Rxe1 17. Rxe1 Rc8 18. Rd1 Be6 19. Bb3 Ne7 20. Bd4 Nd7 21. Re1 Nf8 22. Bc2 Nc6 23. Bc5 d4 24. cxd4 Bxa2 25. b3 b6 26. Bxb6 Bxb3 27. Bxb3 Nxd4+ 28. Kb2 Nxb3 29. Nd5 Rb8 30. Kc3 Nd7 31. Ba7 Rb5 32. Re8+ Kh7 33. Re7 Rxd5 34. Kxb3 Ne5 35. Rc7 f6 36. h3 h5 37. Be3 Kg6 38. Ra7 a5 39. Rc7 Rb5+ 40. Kc3 a4 41. Ra7 Rb3+ 42. Kc2 Rb4 43. Ra6 Rc4+ 44. Kd2 Kf5 45. Ra5 h4 46. Ke2 Rc2+ 47. Kf1 Ra2 48. f4 Ke4 49. fxe5 Kxe3 50. Kg1 fxe5 51. Rxe5+ Kd3 52. Rf5 Rc2 53. Ra5 Rc4 54. Kf2 Kc3 55. Ra7 Kb3 56. Rxg7 a3 57. Rb7+ Rb4 58. Re7 a2 59. Re3+ Ka4 60. Re1 Rb1 61. Re4+ Kb5 62. Re5+ Kb4 63. Re4+ Kb3 64. Re3+ Kc4 65. Re4+ Kc5 66. Re5+ Kd4 67. Ra5 a1=Q 68. Rxa1 Rxa1 69. Kf3 Ra2 70. g3 Ra3+ 71. Kf4 hxg3 72. h4 g2 73. h5 g1=Q 74. Kf5 Ra6 75. h6 Rxh6 76. Kf4 Rf6# 0-1
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "34"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "r1b1kb1r/1p3pp1/p1n2n1p/3p4/B7/2P1B3/PP2NPPP/RN2K2R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Nd2 Bd6 11. O-O-O O-O 12. Nc4 Bc7 13. Nb6 Bxb6 14. Bxb6 Re8 15. Rhe1 Bd7 16. Nf4 Rxe1 17. Rxe1 Rc8 18. Rd1 Be6 19. Bb3 Ne7 20. Bd4 Nd7 21. Re1 Nf8 22. Bc2 Nc6 23. Bc5 d4 24. cxd4 Bxa2 25. b3 b6 26. Bf5 Rb8 27. d5 Na5 28. Bd6 Ra8 29. Kb2 Bxb3 30. Bc7 Ba4 31. Kc3 g6 32. Bh3 Bd7 33. d6 Bxh3 34. gxh3 Nc6 35. Nd5 b5 36. Ne7+ Nxe7 37. Rxe7 Ne6 38. Ba5 Kf8 39. Kb2 Nd4 40. Rc7 Ne6 41. Rb7 Nd8 42. Rc7 Ne6 43. Re7 Nd4 44. Rc7 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "35"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r1bqk2r/ppp1bppp/2p2n2/4p3/4P3/5N2/PPPP1PPP/RNBQ1RK1 w kq - 0 10"]
+[SetUp "1"]
+
+10. d3 Nd7 11. Be3 O-O 12. a4 a5 13. Nbd2 b6 14. Nc4 f6 15. Nh4 Nc5 16. Nf5 Bxf5 17. exf5 Qd5 18. Qg4 Nb7 19. h4 Kh8 20. h5 h6 21. Nd2 Bc5 22. Nf3 Bxe3 23. fxe3 Qc5 24. Nh4 Qxe3+ 25. Kh2 Rfe8 26. Rae1 Qc5 27. Rf3 Nd6 28. Rg3 Rg8 29. Ng6+ Kh7 30. Ne7 Qb4 31. Qg6+ Kh8 32. Ree3 Qh4+ 33. Kg1 Qxa4 34. Rg4 Qxc2 35. Reg3 Qb3 36. d4 Qf7 37. Nxg8 Qxg6 38. fxg6 Kxg8 39. Rc3 exd4 40. Rxc6 Nb5 41. Re4 Kf8 42. Kf2 Rd8 43. Rce6 d3 44. Ke1 Nd6 45. Rd4 Re8 46. Rxe8+ Kxe8 47. Rxd3 Kd7 48. Ke2 a4 49. g4 c5 50. Rd1 b5 51. Kd3 Ke7 52. Re1+ Kd7 53. Kc2 Nc4 54. Kb1 Nd6 55. Rd1 Kc6 56. Rf1 Ne4 57. Re1 Kd5 58. Rd1+ Ke6 59. Rd8 f5 60. gxf5+ Kxf5 61. Rd7 Kf6 62. Rf7+ Kg5 63. Rxg7 Kxh5 64. Re7 Nf6 65. g7 Kg6 66. Rc7 c4 67. Rb7 h5 68. Rxb5 Kxg7 69. Rb4 Kg6 70. Rxc4 Kg5 71. Rxa4 h4 72. Kc2 h3 73. Ra1 Kh4 74. b4 h2 75. b5 Nd7 76. Kc3 Kg3 77. Kd4 Kg2 78. Kd5 h1=R 79. Rxh1 Kxh1 80. Kc6 Ne5+ 81. Kd5 Nd7 82. Kd6 Nb6 83. Kc6 Nc4 84. b6 Nxb6 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "36"]
+[White "small"]
+[Black "neurochess"]
+[Result "0-1"]
+[FEN "r1bqk2r/ppp1bppp/2p2n2/4p3/4P3/5N2/PPPP1PPP/RNBQ1RK1 w kq - 0 10"]
+[SetUp "1"]
+
+10. d3 Nd7 11. Be3 O-O 12. a4 a5 13. Nbd2 b6 14. Nc4 f6 15. Nh4 Nc5 16. Nf5 Bxf5 17. exf5 Qd5 18. Qg4 Nb7 19. h4 Kh8 20. h5 h6 21. Nd2 Bc5 22. Nf3 Bxe3 23. fxe3 Qc5 24. Nh4 Qxe3+ 25. Kh2 Rfe8 26. Rae1 Qc5 27. Rf3 Rad8 28. Rg3 Rd7 29. c3 Kg8 30. d4 Qd6 31. Ng6 Rf7 32. Rge3 exd4+ 33. Qg3 dxe3 34. Nf4 Rfe7 35. Ne6 Qxg3+ 36. Kxg3 Nd6 37. Nd4 c5 38. Ne2 Nxf5+ 39. Kf3 Nd6 40. b3 Ne4 41. Kf4 Ng5 42. Kg3 Rd7 43. Kh2 Rd2 44. Kg3 f5 45. Kf4 Re4+ 46. Kg3 Rg4+ 47. Kh2 f4 48. Kh1 f3 49. gxf3 Nxf3 50. b4 Rxe2 51. Rxe2 Rg1# 0-1
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "37"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "rnb1kbnr/pp2pppp/8/q1Pp4/5B2/8/PPP1PPPP/RN1QKBNR w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Nc3 Nf6 11. a3 Qxc5 12. Nf3 Nc6 13. e3 Bg4 14. h3 Bxf3 15. Qxf3 e6 16. O-O-O Be7 17. g4 Nd7 18. Nxd5 exd5 19. Rxd5 Qb6 20. Rb5 Qa6 21. Rf5 Qb6 22. Bc4 O-O 23. Rd1 Rad8 24. Rb5 Qa6 25. Bc7 Nb6 26. Rxd8 Bxd8 27. Bd3 Qa4 28. Bd6 Be7 29. Bxe7 Nxe7 30. Qxb7 Ng6 31. Qc7 Rc8 32. Qb7 Rf8 33. Kb1 Rd8 34. Rb4 Qa5 35. Ka2 Rd7 36. Qe4 Qe5 37. Qxe5 Nxe5 38. Bb5 Rc7 39. Re4 f6 40. c3 Kf7 41. a4 Nc8 42. f4 Nd6 43. Rd4 Nxb5 44. axb5 Nc4 45. e4 Ke7 46. Kb3 Nd6 47. Kb4 Nb7 48. c4 Nc5 49. f5 Nd7 50. b3 Nc5 51. Rd1 Nd7 52. Rd5 Nb6 53. Rd2 Nd7 54. Rd1 Nc5 55. h4 h6 56. h5 Ke8 57. Rd5 Nxe4 58. Rd4 Nc5 59. Rd5 Ne4 60. Rd4 Nc5 61. Rd5 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "38"]
+[White "small"]
+[Black "neurochess"]
+[Result "1-0"]
+[FEN "rnb1kbnr/pp2pppp/8/q1Pp4/5B2/8/PPP1PPPP/RN1QKBNR w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Nc3 Nf6 11. a3 Qxc5 12. Nf3 Nc6 13. e3 Bg4 14. h3 Bxf3 15. Qxf3 e6 16. O-O-O Be7 17. g4 Nd7 18. Nxd5 exd5 19. Rxd5 Qb6 20. Rb5 Qa6 21. Rf5 Qb6 22. Bc4 O-O 23. Rd1 Rad8 24. Rb5 Qa6 25. Bc7 Nb6 26. Rxd8 Bxd8 27. Bd3 Qa4 28. Bd6 a6 29. b3 Qxb5 30. Bxb5 axb5 31. Bxf8 Kxf8 32. Qf5 b4 33. axb4 g6 34. Qb5 Ke8 35. c4 Kd7 36. c5 Nd5 37. Qxb7+ Nc7 38. b5 Na5 39. Qf3 Nxb3+ 40. Kc2 Nxc5 41. Qc6+ Kc8 42. Qxc5 Kd7 43. Qc6+ Ke7 44. b6 Ne6 45. b7 Bc7 46. f4 Bb8 47. Qc8 Ba7 48. b8=Q Bxb8 49. Qxb8 Kd7 50. Qh8 Ke7 51. Qxh7 Nf8 52. Qh4+ Ke8 53. Qh8 Ke7 54. Qe5+ Kd7 55. Qf6 Ke8 56. h4 Nd7 57. Qd6 Nf8 58. h5 gxh5 59. gxh5 Nd7 60. h6 Nf8 61. Qe5+ Kd8 62. Qb8+ Ke7 63. Qb4+ Ke8 64. Qe4+ Kd7 65. h7 Nxh7 66. Qxh7 Ke6 67. Qe4+ Kd6 68. Qe5+ Kd7 69. Qf6 Ke8 70. Qd6 f6 71. Qxf6 Kd7 72. f5 Kc7 73. Qe6 Kb7 74. f6 Kc7 75. f7 Kb7 76. f8=Q Ka7 77. Qfe7+ Kb8 78. Qg8# 1-0
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "39"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r2q1rk1/pb2ppbp/1pn2np1/2p5/5B2/2P1PN1P/PPQNBPP1/R3K2R w KQ - 0 10"]
+[SetUp "1"]
+
+10. Rd1 Qc8 11. O-O Rd8 12. Rfe1 Ba6 13. Nc4 Rxd1 14. Rxd1 h6 15. a4 Qe6 16. Nce5 Bxe2 17. Qxe2 g5 18. Nxc6 Qxc6 19. Be5 Qxa4 20. Bxf6 Bxf6 21. e4 e6 22. e5 Be7 23. Nh2 Rd8 24. Rxd8+ Bxd8 25. Ng4 Kg7 26. g3 Qd7 27. Qf3 Qd5 28. Qe2 a5 29. c4 Qd4 30. b3 Bc7 31. Kg2 h5 32. Nf6 Qxe5 33. Nxh5+ Kg6 34. Qd3+ Qf5 35. Qe2 Qe5 36. Qd3+ Kh6 37. Qf3 Kg6 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "40"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "r2q1rk1/pb2ppbp/1pn2np1/2p5/5B2/2P1PN1P/PPQNBPP1/R3K2R w KQ - 0 10"]
+[SetUp "1"]
+
+10. Rd1 Qc8 11. O-O Rd8 12. Rfe1 Ba6 13. Nc4 Rxd1 14. Rxd1 h6 15. a4 Qe6 16. Nce5 Bxe2 17. Qxe2 g5 18. Nxc6 Qxc6 19. Be5 Qxa4 20. Bxf6 Bxf6 21. e4 e6 22. e5 Be7 23. Nh2 Rd8 24. Rxd8+ Bxd8 25. Ng4 Kg7 26. g3 Qd7 27. Qf3 Qd5 28. Qe2 a5 29. c4 Qd4 30. b3 Bc7 31. Kg2 h5 32. Nf6 Qxe5 33. Nxh5+ Kg6 34. Qd3+ Qf5 35. Qe2 Kh6 36. g4 Qe5 37. Qf3 Kg6 38. Qd3+ Kh6 39. Qf3 Kg6 40. Qd3+ Kh6 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "41"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r1bq1rk1/pp3ppp/2nppn2/3p4/3P1B2/4PN2/PPP2PPP/R2QKB1R w KQ - 0 10"]
+[SetUp "1"]
+
+10. Be2 Re8 11. O-O e5 12. Bg5 h6 13. Bxf6 Qxf6 14. dxe5 dxe5 15. Qxd5 e4 16. Nd4 Re5 17. Qc4 Rg5 18. f4 exf3 19. Nxf3 Ra5 20. Nd4 Qe7 21. Nxc6 bxc6 22. Qxc6 Bb7 23. Qc3 Rc5 24. Qb3 Rac8 25. Rf2 Rxc2 26. Raf1 Rxe2 27. Rxe2 Ba6 28. Ree1 Bxf1 29. Rxf1 a5 30. h3 g6 31. Rf4 Rc1+ 32. Rf1 Rc8 33. Rf4 Rc1+ 34. Rf1 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "42"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "r1bq1rk1/pp3ppp/2nppn2/3p4/3P1B2/4PN2/PPP2PPP/R2QKB1R w KQ - 0 10"]
+[SetUp "1"]
+
+10. Be2 Re8 11. O-O e5 12. Bg5 h6 13. Bxf6 Qxf6 14. dxe5 dxe5 15. Qxd5 e4 16. Nd4 Re5 17. Qc4 Rg5 18. f4 exf3 19. Nxf3 Ra5 20. Nd4 Qe7 21. Nxc6 bxc6 22. Qxc6 Bb7 23. Qc3 Rc5 24. Qb3 Rac8 25. Rf2 Rxc2 26. Raf1 Rxe2 27. Rxe2 Ba6 28. Ree1 Bxf1 29. Rxf1 a5 30. h3 g6 31. Rf4 Rc1+ 32. Rf1 Rc8 33. Rf4 Rc1+ 34. Rf1 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "43"]
+[White "neurochess"]
+[Black "small"]
+[Result "1-0"]
+[FEN "r1bq1rk1/1p2bpp1/p1n2n1p/3p4/3N3B/2NQP3/PP2BPPP/R3K2R w KQ - 0 10"]
+[SetUp "1"]
+
+10. O-O Be6 11. Rfd1 Nxd4 12. Qxd4 Rc8 13. Bf3 Rc4 14. Bxf6 Bxf6 15. Qd3 d4 16. Ne4 dxe3 17. Qxe3 Bd4 18. Qe2 Qb6 19. b3 Rc7 20. Rac1 Rxc1 21. Rxc1 Rd8 22. g3 g6 23. h4 Kg7 24. Kg2 Rd7 25. Rd1 Qc7 26. h5 g5 27. Bg4 Qe5 28. Bxe6 Qxe6 29. g4 Qc6 30. f3 Be5 31. Rxd7 Qxd7 32. Nxg5 Qd4 33. Ne4 Bf4 34. Qc2 b5 35. Qc3 Qxc3 36. Nxc3 Kf6 37. Nd5+ Kg5 38. Nxf4 Kxf4 39. b4 f6 40. Kf2 f5 41. gxf5 Kxf5 42. Ke3 Kg5 43. Ke4 Kxh5 44. Kf5 Kh4 45. f4 Kg3 46. Ke5 h5 47. f5 h4 48. f6 h3 49. f7 h2 50. f8=Q h1=Q 51. Qf4+ Kh3 52. Qh6+ Kg2 53. Qxh1+ Kxh1 54. Kd6 Kg2 55. Kc6 Kf3 56. Kb6 Ke4 57. Kxa6 Kd5 58. Kxb5 Kd6 59. Kb6 Kd5 60. b5 Kd6 61. a4 Kd5 62. a5 Kc4 63. a6 Kd5 64. a7 Kc4 65. a8=Q Kd4 66. Kc6 Ke3 67. b6 Kd2 68. b7 Ke3 69. b8=Q Kf3 70. Qa3+ Kg4 71. Qag3+ Kf5 72. Qbe5# 1-0
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "44"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "r1bq1rk1/1p2bpp1/p1n2n1p/3p4/3N3B/2NQP3/PP2BPPP/R3K2R w KQ - 0 10"]
+[SetUp "1"]
+
+10. O-O Be6 11. Rfd1 Nxd4 12. Qxd4 Rc8 13. Bf3 Rc4 14. Bxf6 Bxf6 15. Qd3 d4 16. Ne4 dxe3 17. Qxe3 Bd4 18. Qe2 Qb6 19. b3 Rc7 20. Rac1 Rxc1 21. Rxc1 Rd8 22. g3 g6 23. h4 Kg7 24. Kg2 Rd7 25. Rd1 Qc7 26. h5 g5 27. Bg4 Qe5 28. Bxe6 Qxe6 29. g4 Qc6 30. f3 Be5 31. Rxd7 Qxd7 32. Nxg5 Qd4 33. Ne4 Bf4 34. Qc2 Be5 35. Qd2 Qxd2+ 36. Nxd2 f5 37. Nc4 Bf4 38. Nb6 Kf6 39. Nd5+ Ke5 40. Nxf4 Kxf4 41. Kh3 a5 42. a4 fxg4+ 43. fxg4 Kf3 44. g5 hxg5 45. Kh2 Kf2 46. h6 g4 47. h7 g3+ 48. Kh3 g2 49. h8=Q g1=Q 50. Qd4+ Kf1 51. Qd3+ Kf2 52. Qc2+ Kf3 53. Qf5+ Ke2 54. Qc2+ Kf3 55. Qf5+ Ke2 56. Qb5+ Kd2 57. Qxa5+ Kc2 58. Qc7+ Kxb3 59. Qxb7+ Kxa4 60. Qa8+ Kb3 61. Qd5+ Kc3 62. Qc6+ Kb4 63. Qb7+ Kc3 64. Qc6+ Kb4 65. Qe4+ Kc3 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "45"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "rnbqk1nr/ppp2ppp/8/4P3/1bp5/8/PP2PPPP/RNBQKBNR w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Bd2 Nc6 11. Nf3 Qe7 12. e3 Bg4 13. Bxc4 O-O-O 14. Qb3 Bxf3 15. gxf3 Nxe5 16. Be2 Bxd2+ 17. Nxd2 Nf6 18. O-O-O Rd6 19. f4 Neg4 20. Nc4 Rxd1+ 21. Rxd1 Nxf2 22. Rd4 Rd8 23. Bf3 c6 24. Rxd8+ Qxd8 25. Ne5 N2e4 26. Qxf7 Qd2+ 27. Kb1 Qe1+ 28. Kc2 Qf2+ 29. Kb1 Nd2+ 30. Kc1 Nxf3 31. Qf8+ Kc7 32. Qe7+ Kc8 33. Qf8+ Kc7 34. Qe7+ Kc8 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "46"]
+[White "small"]
+[Black "neurochess"]
+[Result "1-0"]
+[FEN "rnbqk1nr/ppp2ppp/8/4P3/1bp5/8/PP2PPPP/RNBQKBNR w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Bd2 Nc6 11. Nf3 Qe7 12. e3 Bg4 13. Bxc4 O-O-O 14. Qb3 Bxf3 15. gxf3 Nxe5 16. Be2 Bxd2+ 17. Nxd2 Nf6 18. O-O-O Rd6 19. f4 Neg4 20. Nc4 Rxd1+ 21. Rxd1 Nxf2 22. Rd4 Rd8 23. Bf3 c6 24. Rxd8+ Qxd8 25. Qa3 Qd3 26. Qf8+ Kc7 27. Qxf7+ Nd7 28. Ne5 Qxe3+ 29. Kc2 Qc5+ 30. Kd2 Qd6+ 31. Ke2 Nh3 32. Nxd7 Nxf4+ 33. Ke3 Ng6 34. Nc5+ Ne7 35. Qf4 Qxf4+ 36. Kxf4 Ng6+ 37. Ke4 Nf8 38. Ke5 Ng6+ 39. Ke6 Nf4+ 40. Kf7 g5 41. Ne6+ Nxe6 42. Kxe6 h6 43. Kf6 Kd6 44. Kg6 Ke5 45. Kxh6 Kf4 46. Bh5 c5 47. Kg6 b5 48. Kf6 c4 49. a3 a5 50. Bf7 g4 51. Be6 Ke3 52. Ke5 Kd2 53. a4 bxa4 54. Bxc4 Kc2 55. Bb5 Kxb2 56. Bxa4 Ka3 57. Bd7 Kb4 58. Bxg4 a4 59. Be6 Kc3 60. h4 a3 61. h5 a2 62. Bxa2 Kb2 63. h6 Kxa2 64. h7 Kb3 65. h8=Q Kc3 66. Ke4+ Kc4 67. Qe5 Kb4 68. Kd3 Kb3 69. Qb5+ Ka2 70. Kc3 Ka1 71. Qb2# 1-0
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "47"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r3k2r/pp1nnppp/2p1b3/b7/3P4/P1N2N1P/1P3PP1/R1B1KB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Bd3 O-O-O 11. O-O Nc5 12. dxc5 Rxd3 13. Ne4 Bc7 14. Re1 Nf5 15. Bd2 Bd5 16. Bc3 f6 17. Re2 Rd8 18. Rae1 h5 19. Rd2 Rxd2 20. Nfxd2 h4 21. Nf3 b6 22. cxb6 axb6 23. Ned2 c5 24. b4 c4 25. a4 Bf7 26. b5 Rd3 27. Rc1 Bf4 28. Rc2 Kb7 29. Kf1 Bd5 30. Ke1 Nd6 31. Bb4 g5 32. Bxd6 Bxd6 33. Nxc4 Bb4+ 34. Ke2 Rb3 35. Nfd2 Bxd2 36. Nd6+ Ka7 37. Rc7+ Kb8 38. Rc8+ Ka7 39. Kxd2 Bxg2 40. Rc7+ Kb8 41. Rc8+ Ka7 42. Rc7+ Kb8 43. Rc8+ 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "48"]
+[White "small"]
+[Black "neurochess"]
+[Result "1-0"]
+[FEN "r3k2r/pp1nnppp/2p1b3/b7/3P4/P1N2N1P/1P3PP1/R1B1KB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Bd3 O-O-O 11. O-O Nc5 12. dxc5 Rxd3 13. Ne4 Bc7 14. Re1 Nf5 15. Bd2 Bd5 16. Bc3 f6 17. Re2 Rd8 18. Rae1 h5 19. Rd2 Rxd2 20. Nfxd2 h4 21. Nf3 b6 22. cxb6 axb6 23. Ned2 c5 24. Kf1 Bc6 25. Kg1 Rd3 26. Kf1 Bf4 27. Ke2 Bb5 28. Kd1 Ba4+ 29. Ke2 Rd8 30. Kf1 Bc6 31. Kg1 Rd3 32. Kf1 Kb7 33. Ke2 Bb5 34. Kd1 Ba4+ 35. Ke2 Rd5 36. Kf1 Bc6 37. Kg1 Rd3 38. Kf1 Kc7 39. Ke2 Bb5 40. Kd1 Ba4+ 41. Ke2 Rd5 42. Kf1 Bc6 43. Kg1 Rd3 44. Kf1 Kd7 45. Ke2 Bb5 46. Kd1 Ba4+ 47. Ke2 Rd5 48. Kf1 Bc2 49. Kg1 b5 50. Rc1 Bd3 51. Re1 Kc6 52. Re6+ Kd7 53. Re1 Bd6 54. Nf1 Kc6 55. Ne3 Nxe3 56. Rxe3 Bf4 57. Re1 Rh5 58. Re7 Rh7 59. b4 Bd6 60. Ra7 Kd5 61. bxc5 Bxc5 62. Rd7+ Kc4 63. Ba5 Bxa3 64. Rd4+ Kc5 65. Rxd3 b4 66. Nd2 Kb5 67. Rd5+ Kc6 68. Rd4 Kb5 69. Bd8 Rh8 70. Be7 Re8 71. Re4 Kc6 72. Kf1 Kd5 73. Re3 Rc8 74. Rd3+ Ke6 75. Bd8 Bb2 76. Nb3 Be5 77. Ba5 Bc3 78. Ke2 g5 79. Rd8 Rc4 80. Kd3 Rf4 81. Bb6 Rf5 82. Be3 Ke7 83. Ra8 Rd5+ 84. Kc4 Rd1 85. Ra7+ Ke6 86. Nc5+ Kf5 87. Ra5 Rg1 88. Nd3+ Kg6 89. f4 Rxg2 90. f5+ Kh6 91. Nf2 Bd2 92. Bd4 b3 93. Ra6 b2 94. Rxf6+ Kh5 95. Rb6 Rxf2 96. Bxf2 g4 97. Rxb2 gxh3 98. Rxd2 h2 99. Rd1 Kg5 100. Rh1 Kxf5 101. Rxh2 h3 102. Rxh3 Kg4 103. Rg3+ Kf4 104. Kd5 Kf5 105. Rf3+ Kg4 106. Ke4 Kg5 107. Bd4 Kg6 108. Bf6 Kf7 109. Ke5 Kg6 110. Ke6 Kh5 111. Kf5 Kh6 112. Rh3# 1-0
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "49"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r1b1kb1r/p1qp1ppp/2p2n2/2p5/2P1P3/2N2p2/PP3PPP/R1BQKB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Qxf3 Bd6 11. g3 Be5 12. Bg2 d6 13. Qd3 O-O 14. O-O Rb8 15. b3 d5 16. exd5 cxd5 17. cxd5 c4 18. bxc4 Ba6 19. Re1 Bxc4 20. Qf3 Bxd5 21. Nxd5 Nxd5 22. Ba3 Bxa1 23. Bxf8 Bc3 24. Rc1 Rxf8 25. Qxd5 Qa5 26. Qxa5 Bxa5 27. Bd5 Rd8 28. Bb3 Bb6 29. Rc2 Kf8 30. Kg2 g6 31. Re2 Rd7 32. Rc2 Kg7 33. Re2 Bc5 34. Rc2 Bb6 35. Re2 Bc5 36. Rc2 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "50"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "r1b1kb1r/p1qp1ppp/2p2n2/2p5/2P1P3/2N2p2/PP3PPP/R1BQKB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Qxf3 Bd6 11. g3 Be5 12. Bg2 d6 13. Qd3 O-O 14. O-O Rb8 15. b3 d5 16. exd5 cxd5 17. cxd5 c4 18. bxc4 Ba6 19. Re1 Bxc4 20. Qf3 Nxd5 21. Nxd5 Bxd5 22. Qxd5 Bxa1 23. Bf4 Qc3 24. Rc1 Qb2 25. Qd1 Rbd8 26. Qf1 Qxa2 27. Rxa1 Qb3 28. Be3 a5 29. Bf3 a4 30. Qa6 Rfe8 31. Qa5 Rb8 32. Qa7 Rbd8 33. Kg2 h6 34. Qxa4 Rxe3 35. fxe3 Qxe3 36. Ra2 Rd2+ 37. Rxd2 Qxd2+ 38. Kh3 g6 39. Qe8+ Kg7 40. Qe5+ Kg8 41. Bd5 Qf2 42. Qf4 Qa7 43. Kg2 Qe7 44. Qe4 Qf6 45. Qe8+ Kg7 46. Qe3 h5 47. Qf4 Qe7 48. Qd4+ Kg8 49. Qe4 Qf6 50. Qe8+ Kg7 51. Qe3 Kg8 52. Qf4 Qe7 53. h4 Kg7 54. Qd4+ Kg8 55. Qe4 Qf6 56. Qe8+ Kg7 57. Qe3 Kg8 58. Qf4 Qe7 59. Qd4 Qe2+ 60. Qf2 Qe7 61. Qf3 Kg7 62. Qc3+ Kh7 63. Qb2 Kg8 64. Qb8+ Kg7 65. Qb2+ Kg8 66. Kf3 Kh7 67. Qd4 Kg8 68. Qf4 Kg7 69. Qd4+ Kg8 70. Bc4 Kh7 71. Qf4 Kg7 72. Kg2 Kg8 73. Qd4 Kh7 74. Qd5 Kg8 75. Qf3 Kg7 76. Qc3+ Kg8 77. Qd3 Kg7 78. Qd4+ Kh7 79. Kf3 Kg8 80. Bd5 Kh7 81. Qc3 Kg8 82. Qc8+ Kg7 83. Qb7 Qf6+ 84. Kg2 Kf8 85. Qb8+ Kg7 86. Qa7 Kg8 87. Qe3 Kg7 88. Qc5 Qe5 89. Qc4 Qb2+ 90. Kh3 Qf6 91. Qf4 Qe7 92. Qd4+ Kg8 93. Qe4 Qf6 94. Qf4 Qe7 95. Qd4 Qd7+ 96. Kh2 Qe7 97. Bc4 Kh7 98. Kg2 Kg8 99. Qd5 Kg7 100. Qf3 Kf8 101. Qf4 Kg8 102. Bd5 Kg7 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "51"]
+[White "neurochess"]
+[Black "small"]
+[Result "0-1"]
+[FEN "rnbqk2r/ppp2pp1/5n1p/4p3/Nb1pP3/3P1P2/PPP1N1PP/R1BQKB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. c3 Be7 11. cxd4 exd4 12. b3 b5 13. Nb2 a5 14. g3 O-O 15. Bg2 c5 16. a4 bxa4 17. Rxa4 Nc6 18. O-O Nd7 19. f4 Nb6 20. Ra1 Nb4 21. f5 Re8 22. Nf4 Ra6 23. Bd2 Nd7 24. Nc4 Bf6 25. h4 Ne5 26. Nxe5 Bxe5 27. Rc1 Qd6 28. g4 Na2 29. Ra1 Nc3 30. Qf3 Bd7 31. g5 Rb8 32. Qh5 Rxb3 33. f6 Rb2 34. g6 Be8 35. Qf5 fxg6 36. Qc8 Rb8 37. f7+ Kxf7 38. Nxg6+ Kg8 39. Rf8+ Qxf8 40. Qxa6 Ne2+ 41. Kh1 Bxg6 42. Qe6+ Kh7 43. Qxe5 Re8 44. Qh2 Qf2 45. Be1 Qe3 46. Bf1 Bh5 47. Qf2 Qxd3 48. Bg2 c4 49. Rxa5 Bg4 50. Ra7 Rg8 51. Kh2 c3 52. Qf6 c2 53. e5 c1=Q 54. Be4+ Qxe4 55. h5 Qh1+ 56. Kxh1 Qxe1+ 57. Qf1 Qxf1+ 58. Kh2 Qh3# 0-1
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "52"]
+[White "small"]
+[Black "neurochess"]
+[Result "0-1"]
+[FEN "rnbqk2r/ppp2pp1/5n1p/4p3/Nb1pP3/3P1P2/PPP1N1PP/R1BQKB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. c3 Be7 11. cxd4 exd4 12. b3 b5 13. Nb2 a5 14. g3 O-O 15. Bg2 c5 16. a4 bxa4 17. Rxa4 Nc6 18. O-O Nd7 19. f4 Nb6 20. Ra1 Nb4 21. f5 Re8 22. Nf4 Ra6 23. Bd2 Nd7 24. Nc4 Bf6 25. h4 Ne5 26. Nxe5 Bxe5 27. Rc1 Qd6 28. g4 Na2 29. Ra1 Nc3 30. Qf3 Bd7 31. g5 Rb8 32. Qh5 Rxb3 33. f6 Rb2 34. gxh6 Qxf6 35. Nd5 Qe6 36. Rf2 Rxd2 37. Rxd2 Qxh6 38. Qxh6 gxh6 39. Rb2 a4 40. Rb6 Ra7 41. Ra3 Kg7 42. Bf3 Bb5 43. Nxc3 dxc3 44. Rxb5 c2 45. Rxc5 Bd4+ 46. Kg2 Bxc5 47. Rc3 a3 48. Rxc2 a2 49. Rc1 Bd4 50. e5 Bxe5 51. d4 Bxd4 52. Bd5 a1=Q 53. Rxa1 Rxa1 54. Kf3 f5 55. Ke2 Kf6 56. Kd3 Ke5 57. Bb7 Ra3+ 58. Kc4 Rc3+ 59. Kb4 f4 60. h5 f3 61. Ba6 f2 62. Bf1 Rc1 63. Bg2 f1=Q 64. Bxf1 Rxf1 65. Kc4 Ke4 66. Kb5 Kd5 67. Kb4 Rb1+ 68. Ka5 Kc4 69. Ka6 Rb8 70. Ka5 Ra8# 0-1
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "53"]
+[White "neurochess"]
+[Black "small"]
+[Result "1-0"]
+[FEN "rn1qk1nr/pppbppbp/3p2p1/8/2BPP3/5N2/PPP2PPP/RNBQK2R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Nc3 Nc6 11. O-O e6 12. Re1 Nge7 13. Be3 O-O 14. Qd2 a6 15. a3 b5 16. Ba2 e5 17. dxe5 Nxe5 18. Nxe5 Bxe5 19. Bg5 Be6 20. f4 Bh8 21. Bxe6 fxe6 22. e5 Rf7 23. Rad1 Qf8 24. exd6 cxd6 25. Rxe6 Nf5 26. Nd5 Bxb2 27. g4 Nd4 28. Re3 Nc6 29. c3 Bxa3 30. Re6 Qc8 31. f5 gxf5 32. gxf5 Rxf5 33. Rf6 Rxf6 34. Nxf6+ Kh8 35. Qg2 Ne5 36. Kh1 Qc6 37. Nd5 Rf8 38. Bf6+ Rxf6 39. Nxf6 Qxg2+ 40. Kxg2 Nc4 41. Re1 Kg7 42. Nd5 a5 43. Re7+ Kg6 44. Rb7 Bc5 45. Rxb5 a4 46. Kf3 a3 47. Nb4 Kf5 48. Ke2 Ke4 49. Rb8 h5 50. Re8+ Kf5 51. Ra8 Kg4 52. Nd3 Bb6 53. Ra4 d5 54. Ne5+ Kh3 55. Nxc4 dxc4 56. Rxa3 Kxh2 57. Kf3 h4 58. Ra4 h3 59. Rxc4 Ba5 60. Rc5 Bb6 61. Rh5 Bc7 62. c4 Bd6 63. c5 Bxc5 64. Rxc5 Kg1 65. Rc2 Kh1 66. Kg3 Kg1 67. Rc1# 1-0
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "54"]
+[White "small"]
+[Black "neurochess"]
+[Result "1-0"]
+[FEN "rn1qk1nr/pppbppbp/3p2p1/8/2BPP3/5N2/PPP2PPP/RNBQK2R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Nc3 Nc6 11. O-O e6 12. Re1 Nge7 13. Be3 O-O 14. Qd2 a6 15. a3 b5 16. Ba2 e5 17. dxe5 Nxe5 18. Nxe5 Bxe5 19. Bg5 Be6 20. f4 Bh8 21. Bxe6 fxe6 22. e5 Rf7 23. Rad1 Qf8 24. exd6 cxd6 25. Rxe6 Nf5 26. Nd5 Bxb2 27. g4 Nd4 28. Re3 Nc6 29. c3 Bxa3 30. Re6 Qc8 31. f5 gxf5 32. gxf5 Rxf5 33. Rde1 Ne5 34. Ne7+ Kh8 35. R6xe5 Bc5+ 36. Rxc5 Qxc5+ 37. Be3 Rg8+ 38. Kh1 Qc7 39. Bd4+ Re5 40. Bxe5+ dxe5 41. Nxg8 Qc6+ 42. Qg2 Qxg2+ 43. Kxg2 Kxg8 44. Rxe5 Kf7 45. Kf3 Kf6 46. Ke4 Kg6 47. Re6+ Kg5 48. Rxa6 Kg4 49. Rb6 Kg5 50. Rxb5+ Kf6 51. c4 Ke6 52. Rd5 h6 53. c5 h5 54. c6 h4 55. c7 h3 56. c8=Q+ Kf7 57. Kf5 Kg7 58. Rd7+ Kh6 59. Qh8# 1-0
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "55"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "rnbqkbnr/ppp2p2/8/3p3p/3P2pP/2PQ4/PP2PBP1/RN2KBNR w KQkq - 0 10"]
+[SetUp "1"]
+
+10. e4 dxe4 11. Qxe4+ Qe7 12. Qxe7+ Nxe7 13. Nd2 Bh6 14. Bd3 Bf5 15. Ne4 Nd7 16. Ne2 Bg6 17. O-O O-O-O 18. Rae1 Ne5 19. Bb1 Nc4 20. Bg3 Nd5 21. Nf4 Bxf4 22. Bxf4 Nxb2 23. Bg5 Rde8 24. Bc2 b5 25. Bb3 Nc4 26. Nf6 Rxe1 27. Rxe1 Nxc3 28. d5 Nd6 29. Bd2 Nce4 30. Nxe4 Bxe4 31. a4 a6 32. Bf4 Re8 33. Kf2 Kd7 34. g3 Bg6 35. Rxe8 Kxe8 36. Ke3 Kd7 37. Kd4 Ne4 38. axb5 axb5 39. Bd1 Nd6 40. Be2 b4 41. Bd1 Ne4 42. Ba4+ Kd8 43. Kc4 Nc3 44. Bb3 Ne2 45. Be5 Nc1 46. Ba4 Nd3 47. Bf6+ Kc8 48. Bd4 Kd8 49. Bf6+ Kc8 50. Bd4 Nc1 51. Kxb4 Ne2 52. Bf2 Nc1 53. Kc3 Nd3 54. Be3 Ne5 55. Kd4 Nf3+ 56. Kc5 Ne5 57. Kd4 Nf3+ 58. Kc5 Ne5 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "56"]
+[White "small"]
+[Black "neurochess"]
+[Result "0-1"]
+[FEN "rnbqkbnr/ppp2p2/8/3p3p/3P2pP/2PQ4/PP2PBP1/RN2KBNR w KQkq - 0 10"]
+[SetUp "1"]
+
+10. e4 dxe4 11. Qxe4+ Qe7 12. Qxe7+ Nxe7 13. Nd2 Bh6 14. Bd3 Bf5 15. Ne4 Nd7 16. Ne2 Bg6 17. O-O O-O-O 18. Rae1 Ne5 19. Bb1 Nc4 20. Bg3 Nd5 21. Nf4 Bxf4 22. Bxf4 Nxb2 23. Bg5 Rde8 24. Nf6 Rxe1 25. Rxe1 Nxc3 26. Bxg6 fxg6 27. Re7 Nc4 28. Bf4 Nd6 29. Be5 Rf8 30. Rg7 g3 31. Rxg6 Ne8 32. d5 Nxf6 33. Bxc3 Nxd5 34. Rxg3 Nxc3 35. Rxc3 b6 36. Kh2 Rf4 37. g3 Ra4 38. a3 c5 39. Rf3 Rd4 40. Kg2 c4 41. Kf2 Kb7 42. Ke2 Kc6 43. Rf5 Rd5 44. Rf4 Kc5 45. g4 c3 46. g5 c2 47. Rf8 Kc4 48. g6 Kb3 49. g7 c1=Q 50. g8=Q Qc4+ 51. Kf2 Rd2+ 52. Ke1 Re2+ 53. Kd1 Qxg8 54. Rxg8 Re4 55. Rg7 a5 56. Rg6 Kxa3 57. Rxb6 Rxh4 58. Rb5 a4 59. Kc2 Rh2+ 60. Kb1 h4 61. Re5 Rh3 62. Kc2 Rb3 63. Re1 h3 64. Ra1+ Kb4 65. Rf1 Rg3 66. Rf4+ Ka3 67. Rh4 Rg2+ 68. Kc3 h2 69. Rh3 Rb2 70. Rh4 Rf2 71. Rh8 Ka2 72. Kb4 a3 73. Rh3 Kb2 74. Rb3+ Kc2 75. Rc3+ Kd2 76. Rh3 a2 77. Ra3 h1=Q 78. Rxa2+ Ke3 79. Ra3+ Kd4 80. Rb3 Qb7+ 81. Ka3 Qa6+ 82. Kb4 Rf8 83. Rd3+ Qxd3 84. Ka5 Rb8 85. Ka4 Qa6# 0-1
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "57"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r2qr1k1/1b3ppp/p1p2n2/1p6/3bPP2/2NBB2P/PPQ3P1/R4RK1 w - - 0 10"]
+[SetUp "1"]
+
+10. Bxd4 Qxd4+ 11. Kh2 c5 12. e5 c4 13. Bf5 g6 14. Rad1 Qc5 15. exf6 Qxf5 16. Qxf5 gxf5 17. a3 Re6 18. Rfe1 Rxf6 19. Re5 Kf8 20. Rd7 Bc6 21. Rd2 Re8 22. Rc5 Re3 23. a4 Rd3 24. Rf2 bxa4 25. Rxc4 a3 26. bxa3 h5 27. a4 h4 28. a5 Kg7 29. Rc5 Rfd6 30. Rc2 Bd7 31. Ne2 Be6 32. Ng1 Bd5 33. Rf2 Be4 34. Nf3 Bxf3 35. gxf3 R3d5 36. Rg2+ Kf6 37. Rgc2 Rxc5 38. Rxc5 Rd2+ 39. Kg1 Rd6 40. Kf2 Rd2+ 41. Ke3 Rd6 42. Rc8 Kg7 43. Rc5 Kf6 44. Rc8 Kg7 45. Rc5 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "58"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "r2qr1k1/1b3ppp/p1p2n2/1p6/3bPP2/2NBB2P/PPQ3P1/R4RK1 w - - 0 10"]
+[SetUp "1"]
+
+10. Bxd4 Qxd4+ 11. Kh2 c5 12. e5 c4 13. Bf5 g6 14. Rad1 Qc5 15. exf6 Qxf5 16. Qxf5 gxf5 17. a3 Re6 18. Rfe1 Rxf6 19. Re5 Kf8 20. Rd7 Bc6 21. Rd2 Re8 22. Rc5 Re3 23. a4 Rd3 24. Rf2 bxa4 25. Rxc4 a3 26. bxa3 h5 27. a4 h4 28. a5 Kg7 29. Rc5 Rfd6 30. Rc2 Bd7 31. Ne2 Be6 32. Ng1 Bd5 33. Rf2 Be4 34. Nf3 Bxf3 35. gxf3 R3d5 36. Rg2+ Kf6 37. Rgc2 Rxc5 38. Rxc5 Rd2+ 39. Kg1 Rd6 40. Kf2 Rd2+ 41. Ke3 Rd6 42. Rc8 Kg7 43. Rc5 Kf6 44. Rc8 Kg7 45. Rc5 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "59"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r5k1/1p2bppp/p1n2n2/1N3bB1/4p3/2N1P3/PP1rBPPP/1R3RK1 w - - 0 10"]
+[SetUp "1"]
+
+10. Nd4 Nxd4 11. exd4 Rxd4 12. Be3 Rdd8 13. Rfd1 Be6 14. h3 h6 15. Rxd8+ Rxd8 16. Rc1 Rc8 17. a3 Bd6 18. Bd4 Nd5 19. Rd1 Nxc3 20. Bxc3 Bxa3 21. Bg4 Bxg4 22. hxg4 Bc5 23. Kf1 b5 24. Ba5 Be7 25. Re1 Rc4 26. b3 Rd4 27. Bb6 Rb4 28. Rb1 e3 29. f3 Bg5 30. g3 Be7 31. Ke2 Bd6 32. Kxe3 f6 33. Ba5 Bc5+ 34. Ke2 Rd4 35. Rc1 Rd5 36. f4 Kf7 37. b4 Be7 38. Rc7 Rd4 39. Ra7 Rd6 40. f5 Ke8 41. Ra8+ Kf7 42. Ra7 Ke8 43. Ra8+ Kf7 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "60"]
+[White "small"]
+[Black "neurochess"]
+[Result "0-1"]
+[FEN "r5k1/1p2bppp/p1n2n2/1N3bB1/4p3/2N1P3/PP1rBPPP/1R3RK1 w - - 0 10"]
+[SetUp "1"]
+
+10. Nd4 Nxd4 11. exd4 Rxd4 12. Be3 Rdd8 13. Rfd1 Be6 14. h3 h6 15. Rxd8+ Rxd8 16. Rc1 Rc8 17. a3 Bd6 18. Bd4 Nd5 19. Rd1 Nxc3 20. Bxc3 Bxa3 21. Rd4 f5 22. g4 Bc5 23. Ra4 g6 24. gxf5 gxf5 25. Kf1 Kf7 26. Ra1 f4 27. Bg4 Bxg4 28. hxg4 f3 29. Ra4 Re8 30. Ra5 Bd6 31. Rf5+ Ke6 32. Rf6+ Kd5 33. Rxh6 Rg8 34. Rh5+ Kc4 35. g5 Kd3 36. Rh7 Bf4 37. Rxb7 Rxg5 38. Rd7+ Kc2 39. Re7 Bh2 40. Rg7 Rxg7 41. Bxg7 Bf4 42. Ke1 Bd2+ 43. Kf1 a5 44. Kg1 a4 45. Kh2 Bc1 46. Kg3 Bxb2 47. Bf8 a3 48. Bxa3 Bxa3 49. Kf4 Kd3 50. Ke5 Bc5 51. Kd5 Bxf2 52. Kc6 e3 53. Kb7 e2 54. Kc6 e1=Q 55. Kd7 Bg3 56. Kc6 f2 57. Kd7 f1=Q 58. Kc6 Qf6+ 59. Kb5 Qb1+ 60. Ka4 Qa6# 0-1
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "61"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r1bqk1nr/pp3ppp/2n5/2bp4/3N4/2N5/PP2PPPP/R1BQKB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Be3 Qb6 11. Nxd5 Qa5+ 12. Bd2 Qd8 13. Nb5 Kf8 14. e4 Nf6 15. Qc2 Bb6 16. Nxb6 Qxb6 17. Be3 Qa5+ 18. Qc3 Qxc3+ 19. Nxc3 Be6 20. f3 h5 21. Be2 Kg8 22. Kf2 Kh7 23. Rhd1 Rhd8 24. Rac1 Rxd1 25. Rxd1 Rc8 26. h3 a6 27. f4 g6 28. Bf3 Ne8 29. g4 hxg4 30. hxg4 f6 31. Nd5 Kg7 32. Kg3 Rd8 33. Bc5 g5 34. a3 gxf4+ 35. Nxf4 Bb3 36. Rxd8 Nxd8 37. Nh5+ Kf7 38. Nf4 Kg7 39. Bd4 Nc6 40. Bc3 Ne5 41. g5 Nxf3 42. Kxf3 Kf7 43. gxf6 Nxf6 44. Bxf6 Kxf6 45. Nd3 b6 46. Ke3 a5 47. Kd4 Ke6 48. Nf4+ Kd6 49. Nd5 Kc6 50. Ne3 Kb5 51. Kc3 Bf7 52. Nd5 Kc5 53. Nf4 Kd6 54. Nd3 Bg8 55. Kd4 Ba2 56. Ne5 Bb3 57. Nc4+ Kc6 58. Nd2 Bd1 59. Nb1 Bb3 60. Nc3 Kd6 61. Ne2 Bf7 62. e5+ Kc6 63. Nf4 Bb3 64. Ke4 Bc2+ 65. Kd4 Bb3 66. Kc3 Bg8 67. Kd4 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "62"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "r1bqk1nr/pp3ppp/2n5/2bp4/3N4/2N5/PP2PPPP/R1BQKB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Be3 Bb6 11. g3 Nf6 12. Bg2 O-O 13. O-O Re8 14. Rc1 h6 15. Na4 Bxd4 16. Bxd4 Nxd4 17. Qxd4 Rxe2 18. Nc3 Rxb2 19. Nxd5 Rxa2 20. Rfd1 Be6 21. Nxf6+ Qxf6 22. Qxf6 gxf6 23. Bxb7 Rb8 24. Bd5 Bxd5 25. Rxd5 Rbb2 26. Rf5 Kg7 27. Rc4 Rb6 28. Rg4+ Kh7 29. Kg2 a5 30. Rgf4 Kg7 31. Rg4+ Kh7 32. Rgf4 Kg7 33. Rg4+ 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "63"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r3kb1r/1p3pp1/p1n2n1p/3p1b2/B7/2P1B3/PP1NNPPP/R3K2R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Nd4 Bd7 11. O-O-O Bd6 12. Nxc6 bxc6 13. Nc4 Bc7 14. Nb6 Bxb6 15. Bxb6 O-O 16. Rhe1 Rfc8 17. Re7 Be6 18. Rb7 Nd7 19. Be3 a5 20. b3 h5 21. Kb2 h4 22. c4 Ne5 23. Bd4 Ng6 24. c5 Bf5 25. Rb6 Bd7 26. g3 f6 27. Re1 Rc7 28. Bc3 Kf7 29. a3 Nf8 30. Bd2 Ne6 31. Rc1 g5 32. gxh4 gxh4 33. b4 axb4 34. Rxb4 Rca7 35. Bb3 Rxa3 36. Rxh4 R3a7 37. Rh7+ Kg8 38. Rh6 Kf7 39. Rh7+ Kg8 40. Rh4 Kf7 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "64"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "r3kb1r/1p3pp1/p1n2n1p/3p1b2/B7/2P1B3/PP1NNPPP/R3K2R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Nd4 Bd7 11. O-O-O Bd6 12. Nxc6 bxc6 13. Nc4 Bc7 14. Nb6 Bxb6 15. Bxb6 O-O 16. Rhe1 Rfc8 17. Re7 Be6 18. Rb7 Nd7 19. Be3 a5 20. b3 h5 21. Kb2 h4 22. c4 Ne5 23. Bd4 Ng6 24. c5 Bf5 25. Rb6 Bd7 26. g3 f6 27. Re1 Rc7 28. Bc3 Kf7 29. a3 Nf8 30. Bd2 Ne6 31. Rc1 g5 32. gxh4 gxh4 33. b4 axb4 34. Rxb4 Rca7 35. Bb3 Rxa3 36. Rxh4 R3a7 37. Rh7+ Kg8 38. Rh6 Kf7 39. Rh7+ Kg8 40. Rh4 Kf7 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "65"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r3q1k1/ppbn2p1/2p2npp/2Pp4/3P2P1/2N2N1P/PP1B1P2/R2Q2K1 w - - 0 10"]
+[SetUp "1"]
+
+10. Qb3 Rb8 11. Re1 Qf7 12. Kg2 g5 13. Qc2 Nf8 14. Qf5 Ng6 15. b4 Rf8 16. Qe6 Qxe6 17. Rxe6 Bf4 18. Re2 Bxd2 19. Rxd2 Ne4 20. Nxe4 dxe4 21. Ne5 Nf4+ 22. Kh2 Nd5 23. a3 a6 24. Re2 Nc3 25. Rc2 Nb5 26. Re2 Nxa3 27. Kg2 Nb5 28. Rxe4 Nc3 29. Re1 Rf4 30. Nf3 Nd5 31. Re8+ Rf8 32. Re1 Nxb4 33. Rb1 a5 34. Ne5 Ra8 35. Nc4 Nc2 36. Rxb7 Nxd4 37. Nb6 Ra6 38. Na4 Ra8 39. Nb6 Re8 40. Nc4 Ra8 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "66"]
+[White "small"]
+[Black "neurochess"]
+[Result "1-0"]
+[FEN "r3q1k1/ppbn2p1/2p2npp/2Pp4/3P2P1/2N2N1P/PP1B1P2/R2Q2K1 w - - 0 10"]
+[SetUp "1"]
+
+10. Qb3 Rb8 11. Re1 Qf7 12. Kg2 g5 13. Qc2 Nf8 14. Qf5 Ng6 15. b4 Rf8 16. Qe6 Qxe6 17. Rxe6 Bf4 18. Re2 Bxd2 19. Rxd2 Ne4 20. Nxe4 dxe4 21. Ne5 Nf4+ 22. Kh2 Nd5 23. a3 a6 24. Re2 Nc3 25. Rc2 Nb5 26. Re2 Nxa3 27. Kg2 Nb5 28. Rxe4 Nc3 29. Re1 Rf4 30. Nf3 Nd5 31. Re8+ Rf8 32. Re1 Nxb4 33. Rb1 a5 34. Ne5 Ra8 35. Nc4 Nc2 36. Rxb7 Nxd4 37. Nb6 Ra6 38. Na4 Ne6 39. Rb6 Ra8 40. Rxc6 Kf7 41. Rb6 Rc8 42. Rb5 Nf4+ 43. Kf3 Nxh3 44. Rxa5 Nf4 45. Nb6 Rc7 46. Ke4 Re7+ 47. Kd4 Re2 48. c6 Ne6+ 49. Kd3 Rxf2 50. Ra7+ Kf6 51. Nd7+ Kg6 52. Ne5+ Kh7 53. Re7 Nf4+ 54. Kd4 Rd2+ 55. Kc5 Rc2+ 56. Nc4 Nd3+ 57. Kb5 Nf4 58. c7 Nd5 59. c8=Q Nxe7 60. Qe6 Ng6 61. Qe4 Rf2 62. Ne5 Rf6 63. Nxg6 Rxg6 64. Kc5 h5 65. gxh5 Kg8 66. hxg6 g4 67. Qe8# 1-0
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "67"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r4rk1/pb1qppbp/1pn2np1/2p5/5B2/2P1PN1P/PPQNBPP1/R4RK1 w - - 0 10"]
+[SetUp "1"]
+
+10. Rad1 Qc8 11. Rfe1 Rd8 12. e4 Ba6 13. Nc4 Rxd1 14. Rxd1 Nh5 15. Bh2 Bh6 16. Nce5 Bxe2 17. Qxe2 Nxe5 18. Nxe5 Qe6 19. Qc4 Qxc4 20. Nxc4 Kf8 21. a4 Ke8 22. g4 Nf4 23. h4 Ne6 24. g5 Bg7 25. f4 Rd8 26. Rxd8+ Nxd8 27. f5 Kd7 28. Kf2 Nc6 29. Kf3 f6 30. Kg4 Ke8 31. Bf4 Kf7 32. Bc7 Ke8 33. Bg3 Kf7 34. Bf4 Ke8 35. h5 gxf5+ 36. Kxf5 fxg5 37. Bxg5 Kd7 38. Bf4 e6+ 39. Kg5 Nd8 40. Bb8 Nc6 41. Bg3 Nd8 42. Bf4 Nf7+ 43. Kg4 Kc6 44. Kf3 a6 45. Ne3 b5 46. axb5+ axb5 47. Ng4 b4 48. cxb4 cxb4 49. b3 Kc5 50. Ke3 Bd4+ 51. Kd3 Bg7 52. Be3+ Kb5 53. Bd4 e5 54. Be3 Nd8 55. Bg5 Ne6 56. Be3 Nd8 57. h6 Bh8 58. Bg5 Ne6 59. Bf6 Bxf6 60. Nxf6 Ng5 61. Ng4 Nf7 62. Ke3 Kc6 63. Kd3 Kc5 64. Ke3 Kd6 65. Kd3 Kc5 66. Ke3 Kd6 67. Kd3 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "68"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "r4rk1/pb1qppbp/1pn2np1/2p5/5B2/2P1PN1P/PPQNBPP1/R4RK1 w - - 0 10"]
+[SetUp "1"]
+
+10. Rad1 Qc8 11. Rfe1 Rd8 12. e4 Ba6 13. Nc4 Rxd1 14. Rxd1 Nh5 15. Bh2 Bh6 16. Nce5 Bxe2 17. Qxe2 Nxe5 18. Nxe5 Qe6 19. Qc4 Qxc4 20. Nxc4 Kf8 21. a4 Ke8 22. g4 Nf4 23. h4 Ne6 24. g5 Bg7 25. f4 Rd8 26. Rxd8+ Nxd8 27. f5 Kd7 28. Kf2 Nc6 29. Kf3 f6 30. Kg4 Ke8 31. Bf4 Kf7 32. Bc7 Ke8 33. Bg3 Kf7 34. Bf4 Ke8 35. h5 gxf5+ 36. Kxf5 fxg5 37. Bxg5 Kd7 38. Bf4 e6+ 39. Kg5 Nd8 40. Bb8 Nc6 41. Bg3 Nd8 42. Bf4 Nf7+ 43. Kg4 Kc6 44. Kf3 a6 45. Ne3 b5 46. axb5+ axb5 47. Ng4 b4 48. cxb4 cxb4 49. b3 Kc5 50. Ke3 Bd4+ 51. Kd3 Bg7 52. Be3+ Kb5 53. Bd4 e5 54. Be3 Nd8 55. h6 Bh8 56. Bg5 Ne6 57. Bf6 Bxf6 58. Nxf6 Ng5 59. Ng4 Nf7 60. Ke3 Kc6 61. Kd3 Kc5 62. Ke3 Kd6 63. Kd3 Kc5 64. Ke3 Kd6 65. Kd3 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "69"]
+[White "neurochess"]
+[Black "small"]
+[Result "1-0"]
+[FEN "1r1q1rk1/4bpp1/4p2p/pRn5/2Pp4/P2b2P1/1P1N1PBP/R1BQ2K1 w - - 0 10"]
+[SetUp "1"]
+
+10. b4 Rxb5 11. cxb5 axb4 12. axb4 Nd7 13. Nb3 Bxb5 14. Nxd4 Nf6 15. Be3 Qd7 16. Nxb5 Qxb5 17. Rb1 Rd8 18. Qf1 Rb8 19. Qxb5 Rxb5 20. Bd2 Nd5 21. Bf1 Rb8 22. b5 Bc5 23. Rc1 Bd4 24. Rc4 Bb6 25. Ra4 Kf8 26. Kg2 Ke7 27. h4 Rc8 28. Bd3 Rd8 29. Ra6 Bc5 30. Rc6 Bb4 31. Bc1 Kd7 32. Bb2 f6 33. Bd4 Ne7 34. Rc4 Bd6 35. Ra4 Bb8 36. b6 Kc6 37. Rc4+ Kb7 38. Be4+ Nd5 39. h5 Be5 40. Bxe5 fxe5 41. Rc7+ Kxb6 42. Rxg7 Nf6 43. Bf3 e4 44. Be2 Kc5 45. Rg6 Rf8 46. Rxh6 Kd6 47. Rg6 Ke5 48. h6 Rh8 49. g4 Nd5 50. Kg3 Ra8 51. Rg5+ Kf6 52. Rg7 Ra3+ 53. f3 Nc3 54. g5+ Kf5 55. Bc4 Nd5 56. Bxd5 exd5 57. h7 Rxf3+ 58. Kg2 Kg4 59. h8=Q Rg3+ 60. Kf2 Rf3+ 61. Ke2 d4 62. Qc8+ Kg3 63. Qc7+ Kg2 64. Rh7 Rf2+ 65. Kd1 Rf1+ 66. Kc2 d3+ 67. Kd2 Rf2+ 68. Ke3 Re2+ 69. Kd4 d2 70. Rh2+ Kf3 71. Rh3+ Kg4 72. Rg3+ Kh4 73. Qf4+ Kh5 74. Rh3+ Kg6 75. Qf6# 1-0
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "70"]
+[White "small"]
+[Black "neurochess"]
+[Result "1-0"]
+[FEN "1r1q1rk1/4bpp1/4p2p/pRn5/2Pp4/P2b2P1/1P1N1PBP/R1BQ2K1 w - - 0 10"]
+[SetUp "1"]
+
+10. b4 Rxb5 11. cxb5 axb4 12. axb4 Nd7 13. Nb3 Bxb5 14. Nxd4 Nf6 15. Be3 Qd7 16. Nxb5 Qxb5 17. Rb1 Rd8 18. Qf1 Rb8 19. Qxb5 Rxb5 20. Bd2 Nd5 21. Bf1 Rb8 22. b5 Bc5 23. Rc1 Bd4 24. Rc4 Bb6 25. Ra4 Kf8 26. Kg2 Ke7 27. h4 Rc8 28. Bd3 Rd8 29. Ra6 Bc5 30. Rc6 Bb4 31. Bc1 Kd7 32. Bb2 f6 33. Bd4 Ne7 34. Rc4 Bd6 35. Ra4 Bb8 36. b6 Kc6 37. Rc4+ Kb7 38. Be4+ Nd5 39. h5 Be5 40. Bxe5 fxe5 41. Rc7+ Kxb6 42. Rxg7 Nf6 43. Bf3 e4 44. Be2 Kc5 45. Rg6 Rf8 46. Rxh6 Kd6 47. Rg6 Ke5 48. h6 Rh8 49. g4 Nd5 50. Kg3 Ra8 51. Rg5+ Kf6 52. Rg7 Ra3+ 53. f3 Nc3 54. g5+ Kf5 55. Bc4 exf3 56. Bd3+ Ne4+ 57. Bxe4+ Kxe4 58. h7 Ra2 59. h8=Q Rg2+ 60. Kh3 Rg1 61. Qa8+ Ke3 62. Qa7+ Ke4 63. Qxg1 f2 64. Qxf2 e5 65. Qc5 Kd3 66. Rd7+ Ke4 67. Kg3 Kf5 68. Qf8+ Ke4 69. Qf3# 1-0
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "71"]
+[White "neurochess"]
+[Black "small"]
+[Result "1-0"]
+[FEN "r1b1kb1r/ppp1pppp/2n5/3q4/3P4/8/PP2PPPP/R1BQKBNR w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Nf3 e5 11. dxe5 Qxd1+ 12. Kxd1 Bf5 13. Bd2 O-O-O 14. Ke1 Nb4 15. Kd1 Be7 16. e3 Nd3 17. Bxd3 Bxd3 18. Rc1 Rd5 19. Ke1 Rhd8 20. Bc3 a5 21. h4 a4 22. a3 h5 23. Ng5 Bg6 24. Nh3 Rc5 25. Nf4 Bf5 26. Nxh5 Rxc3 27. Rxc3 Bg4 28. f3 Bxh5 29. g4 Bg6 30. h5 Bd3 31. Kf2 Bb5 32. f4 Bc6 33. Rh2 f6 34. exf6 Bxf6 35. Rc2 Be4 36. Rc4 Bc6 37. Kg3 Rd3 38. g5 Be7 39. Rc3 Rd1 40. Rxc6 bxc6 41. Kg4 Bc5 42. e4 Rf1 43. h6 gxh6 44. gxh6 Bd4 45. e5 Be3 46. h7 Rxf4+ 47. Kg3 Rf8 48. h8=Q Rxh8 49. Rxh8+ Kd7 50. Kf3 Bd4 51. Ke4 Bxb2 52. Kf5 Bxa3 53. Ra8 c5 54. e6+ Ke7 55. Ra7 Bb2 56. Rxc7+ Ke8 57. Rxc5 a3 58. Rc8+ Ke7 59. Ra8 Bc1 60. Ra7+ Kf8 61. Kf6 Bb2+ 62. Kg6 Ke8 63. Kf5 Kf8 64. Ke4 Ke8 65. Kd5 Bc1 66. Ra8+ Ke7 67. Ra4 Kf8 68. Kd6 Bg5 69. Kd7 Be7 70. Ra8+ Kg7 71. Kxe7 a2 72. Kd6 a1=Q 73. Rxa1 Kf6 74. e7 Kf5 75. e8=Q Kf4 76. Rf1+ Kg3 77. Qg8+ Kh2 78. Rg1 Kh3 79. Qh8# 1-0
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "72"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "r1b1kb1r/ppp1pppp/2n5/3q4/3P4/8/PP2PPPP/R1BQKBNR w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Nf3 e5 11. dxe5 Qxd1+ 12. Kxd1 Bf5 13. Bd2 O-O-O 14. Ke1 Nb4 15. Kd1 Be7 16. e3 Nd3 17. Bxd3 Bxd3 18. Rc1 Rd5 19. Ke1 Rhd8 20. Bc3 a5 21. h4 a4 22. a3 h5 23. Ng5 Bg6 24. Nh3 Rc5 25. Nf4 Bf5 26. f3 g6 27. Kf2 Rc4 28. g3 b5 29. e4 Be6 30. Ke2 Kb7 31. Nxe6 fxe6 32. Bd2 Rcd4 33. Ba5 R8d7 34. Bc3 Rc4 35. Bd2 Rcd4 36. Be3 Rd3 37. Rc2 Rb3 38. Rhc1 Bf8 39. f4 Kb8 40. Bf2 Kb7 41. Be3 Kb8 42. f5 gxf5 43. exf5 exf5 44. Bf4 Re7 45. Rd1 Kb7 46. Kf2 Bg7 47. Re2 Kc8 48. Rd5 Re6 49. Kg2 Bf8 50. Bg5 Bg7 51. Bf4 Bf8 52. Rc2 c6 53. Bg5 Bg7 54. Bf4 Bf8 55. Bg5 Kc7 56. Bd8+ Kc8 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "73"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r2q1rk1/1bp1bppp/p4n2/3pp3/1p2P1P1/1P1P1N1P/1PPBQP2/R2NK1R1 w Q - 0 10"]
+[SetUp "1"]
+
+10. g5 Nd7 11. exd5 Bxd5 12. Ne3 Bb7 13. Nf5 Re8 14. O-O-O Bf8 15. Nh6+ gxh6 16. gxh6+ Kh8 17. Ng5 Bd5 18. Qh5 Qf6 19. Qg4 Rad8 20. Nxh7 Qg6 21. Nxf8 Qxg4 22. hxg4 Nxf8 23. Bxb4 Ne6 24. Rde1 Nd4 25. Rg3 Kh7 26. Bc3 c5 27. g5 Re6 28. Bxd4 cxd4 29. Kd2 Rc8 30. b4 Rb8 31. c3 Bc6 32. Ra1 Bb7 33. Ra5 Rd8 34. c4 Rg8 35. Rc5 Bc6 36. Ra5 Rb8 37. Rxa6 Rxb4 38. Kc1 Rb7 39. f3 Rg6 40. Kc2 Bd7 41. Rxg6 Kxg6 42. Rg1 Ba4+ 43. Kc1 Rb3 44. Rh1 Kh7 45. Rd1 Bc6 46. Kc2 Rb8 47. Re1 Re8 48. b4 Bxf3 49. b5 Kg6 50. c5 Kxg5 51. h7 Rh8 52. Rxe5+ Kf6 53. Re1 Rxh7 54. c6 Rh5 55. Rf1 Rc5+ 56. Kd2 Rxb5 57. Rxf3+ Ke6 58. Rf4 Rc5 59. Rxd4 Rxc6 60. Re4+ Kd5 61. Rf4 Ke6 62. Re4+ Kd5 63. Rf4 f6 64. Rf5+ Ke6 65. Ra5 Rb6 66. Ke3 Rb1 67. Ra6+ Kf5 68. Ra5+ Ke6 69. Ra6+ Kf5 70. Ra5+ 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "74"]
+[White "small"]
+[Black "neurochess"]
+[Result "0-1"]
+[FEN "r2q1rk1/1bp1bppp/p4n2/3pp3/1p2P1P1/1P1P1N1P/1PPBQP2/R2NK1R1 w Q - 0 10"]
+[SetUp "1"]
+
+10. g5 Nd7 11. exd5 Bxd5 12. Ne3 Bb7 13. Nf5 Re8 14. O-O-O Bf8 15. Nh6+ gxh6 16. gxh6+ Kh8 17. Ng5 Bd5 18. Qg4 Nf6 19. Qg3 Bxh6 20. d4 exd4 21. Qh4 Ng8 22. Qxd4+ f6 23. Bxb4 c6 24. h4 Qc7 25. Bc3 Bg7 26. Qd3 fxg5 27. Rxg5 Qf4+ 28. Bd2 Qf3 29. Qxf3 Bxf3 30. Rdg1 Bd4 31. Rf5 Rf8 32. Rxf8 Rxf8 33. Bb4 c5 34. Bc3 Nf6 35. Bxd4 cxd4 36. b4 Ne4 37. Re1 Nxf2 38. Re6 Ne4 39. Kb1 Rf6 40. Re8+ Kg7 41. Rd8 Rd6 42. Rc8 Kh6 43. Ka2 Kh5 44. Rf8 Kg4 45. h5 Ng5 46. Ka3 Kxh5 47. Kb3 Kg4 48. b5 axb5 49. Kb4 h5 50. Rg8 h4 51. Rh8 h3 52. Kxb5 Kg3 53. Rg8 h2 54. Rxg5+ Kf4 55. Rg8 h1=Q 56. Rf8+ Ke3 57. Re8+ Kd2 58. Kc5 Rc6+ 59. Kb4 Qc1 60. b3 Rb6+ 61. Kc5 Qxc2+ 62. Kxb6 Qc6+ 63. Ka5 Qxe8 64. Kb6 Qc6+ 65. Ka5 Kc3 66. b4 Qb7 67. b5 Qa7# 0-1
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "75"]
+[White "neurochess"]
+[Black "small"]
+[Result "1-0"]
+[FEN "rnbqkb1r/pp2pppp/5n2/2p3N1/2pP4/2N1PP2/PP4PP/R1BQKB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Bxc4 e6 11. d5 Nxd5 12. Nxd5 exd5 13. Qxd5 Qxd5 14. Bxd5 f6 15. Nf7 Rg8 16. Nd6+ Bxd6 17. Bxg8 Nc6 18. Bxh7 Be6 19. Bd2 Kf7 20. Be4 a5 21. Kf2 a4 22. Rhd1 f5 23. Bxc6 bxc6 24. Bc3 Be7 25. Rd2 g5 26. a3 Bb3 27. Rd7 Ke6 28. Rb7 Rd8 29. Re1 Bf6 30. Bxf6 Kxf6 31. Rc7 Rd6 32. e4 fxe4 33. Rxe4 Bd5 34. Rxa4 Rd8 35. Kg3 Rb8 36. b4 c4 37. Ra5 Ke6 38. Kf2 Kd6 39. Rg7 Ke5 40. Ke3 Kf6 41. Rc7 Ke6 42. Rh7 Rd8 43. Rh6+ Kf7 44. Ra7+ Kg8 45. Rg6+ Kf8 46. Rxg5 c3 47. Kd3 Bxf3+ 48. Kxc3 Be4 49. Rh5 Kg8 50. Re5 Bd5 51. Rg5+ Kf8 52. Rh5 Kg8 53. a4 Re8 54. Rg5+ Kf8 55. b5 Re3+ 56. Kd4 Re4+ 57. Kc5 Rc4+ 58. Kd6 Rd4 59. b6 Bf7+ 60. Kc7 Ke7 61. b7 Rd7+ 62. Kb6 Kf6 63. b8=Q Kxg5 64. Rxd7 Be6 65. Qe5+ Bf5 66. Rg7+ Kh6 67. Qf6+ Bg6 68. Qxg6# 1-0
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "76"]
+[White "small"]
+[Black "neurochess"]
+[Result "1-0"]
+[FEN "rnbqkb1r/pp2pppp/5n2/2p3N1/2pP4/2N1PP2/PP4PP/R1BQKB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Bxc4 e6 11. d5 Nxd5 12. Nxd5 exd5 13. Qxd5 Qxd5 14. Bxd5 f6 15. Nf7 Rg8 16. Nd6+ Bxd6 17. Bxg8 Nc6 18. Bxh7 Be6 19. Bd2 Kf7 20. Be4 a5 21. Kf2 a4 22. Rhd1 f5 23. Bxc6 bxc6 24. Bc3 Be7 25. Rd2 g5 26. a3 Bb3 27. Rd7 Ke6 28. Rb7 Rd8 29. Re1 Bf6 30. Bxf6 Kxf6 31. Rc7 Rd6 32. e4 fxe4 33. Rxe4 Bd5 34. Rxa4 Rd8 35. Kg3 Rb8 36. b4 c4 37. Ra5 Ke6 38. Kf2 g4 39. fxg4 Kd6 40. Raa7 Rf8+ 41. Ke3 Rf1 42. Rd7+ Ke6 43. Re7+ Kf6 44. Kd4 Rd1+ 45. Kc3 Rc1+ 46. Kd2 Rg1 47. Re2 Kg5 48. Rg7+ Kf6 49. Rge7 Ra1 50. Ra7 Kg5 51. Kc3 Kxg4 52. a4 Kf5 53. Kd4 Rd1+ 54. Kc5 c3 55. Rc2 Rd3 56. Rd7 Ke6 57. Rd6+ Ke5 58. Rd8 Ke6 59. a5 Ke7 60. Rxd5 Rxd5+ 61. Kxc6 Rd6+ 62. Kb5 Rd5+ 63. Ka4 Rd3 64. Kb3 Rd1 65. Rxc3 Ra1 66. Kc4 Kd6 67. Kb5 Ra2 68. a6 Ke5 69. Kb6 Kd4 70. Rc5 Rxg2 71. a7 Rg6+ 72. Ka5 Rg8 73. h4 Ra8 74. Kb6 Rh8 75. h5 Rh6+ 76. Ka5 Rh8 77. h6 Ke3 78. b5 Kd4 79. Rh5 Ke3 80. b6 Kf4 81. b7 Kg4 82. b8=Q Rxb8 83. axb8=Q Kxh5 84. h7 Kg4 85. h8=Q Kf3 86. Qhe5 Kg2 87. Qg3+ Kf1 88. Qb5# 1-0
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "77"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r1bqk2r/ppp2ppp/2n5/2bnp3/8/2NP1N2/PPP2PPP/R1BQKB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Be2 Nxc3 11. bxc3 O-O 12. O-O Bf5 13. Nd2 Qd7 14. a4 Rad8 15. a5 b6 16. Nb3 Bd6 17. Re1 h6 18. Bf3 Rfe8 19. h3 Bg6 20. Ba3 Bxa3 21. Rxa3 e4 22. dxe4 Qe7 23. Qc1 Ne5 24. Be2 Bxe4 25. Nd4 Qf6 26. Bf1 Bd5 27. axb6 axb6 28. Re3 c5 29. Ne2 Nc4 30. Rxe8+ Rxe8 31. Ra1 Bc6 32. Qf4 Qxf4 33. Nxf4 Nd2 34. Bd3 c4 35. Bf5 g6 36. Bg4 h5 37. Be2 g5 38. Rd1 gxf4 39. Rxd2 f3 40. Bxf3 Bxf3 41. gxf3 Re1+ 42. Kg2 Rc1 43. Kg3 Kg7 44. Kf4 Rh1 45. Kg3 Rc1 46. Kf4 Rh1 47. Kg3 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "78"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "r1bqk2r/ppp2ppp/2n5/2bnp3/8/2NP1N2/PPP2PPP/R1BQKB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Be2 Nxc3 11. bxc3 O-O 12. O-O Bf5 13. Nd2 Qd7 14. a4 Rad8 15. a5 b6 16. Nb3 Bd6 17. Re1 h6 18. Bf3 Rfe8 19. h3 Bg6 20. Ba3 Bxa3 21. Rxa3 e4 22. dxe4 Qe7 23. Qc1 Ne5 24. Be2 Bxe4 25. Nd4 Qf6 26. Bf1 Bd5 27. axb6 axb6 28. Re3 c5 29. Ne2 Nc4 30. Rxe8+ Rxe8 31. Ra1 Bc6 32. Qf4 Qxf4 33. Nxf4 Nd2 34. Bd3 c4 35. Bf5 g6 36. Bg4 h5 37. Be2 g5 38. Rd1 gxf4 39. Rxd2 f3 40. Bxf3 Bxf3 41. gxf3 Re1+ 42. Kg2 Rc1 43. Kg3 Kg7 44. Kf4 Rh1 45. Kg3 Rc1 46. Kf4 Rh1 47. Kg3 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "79"]
+[White "neurochess"]
+[Black "small"]
+[Result "0-1"]
+[FEN "r3kbnr/pp1npbp1/2pq4/3p2Pp/3P3P/8/PPP2P2/RNBQKBNR w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Nf3 e5 11. dxe5 Qe7 12. Qe2 O-O-O 13. Bh3 Be6 14. Bxe6 Qxe6 15. Nc3 Bc5 16. Be3 Ne7 17. O-O-O Nf5 18. Bxc5 Nxc5 19. Nd4 Nxd4 20. Rxd4 Qf5 21. f4 Ne6 22. Ra4 Rhf8 23. Rf1 d4 24. Ne4 Nxf4 25. Qe1 Ne2+ 26. Qxe2 Qxf1+ 27. Qxf1 Rxf1+ 28. Kd2 Rf4 29. Nd6+ Kb8 30. Rb4 Rd7 31. Rb3 Re7 32. Kd3 b6 33. Nc4 Rxh4 34. Kd2 Rg4 35. Rf3 Kc7 36. Ra3 a5 37. Rf3 b5 38. Nxa5 Rxe5 39. Rf7+ Kd6 40. Nb7+ Kd5 41. Rd7+ Ke6 42. Rxg7 Rexg5 43. Rh7 Rg2+ 44. Kd3 c5 45. Nd8+ Kf5 46. Rf7+ Kg4 47. Ne6 Re5 48. Rg7+ Kf3 49. Rf7+ Kg3 50. Nxd4 cxd4 51. Rg7+ Kh2 52. Rh7 Rg4 53. Kd2 h4 54. Kd3 h3 55. c3 Re3+ 56. Kc2 Rg2+ 57. Kb3 d3 58. Rd7 d2 59. Kb4 Re1 60. Kxb5 d1=Q 61. Rxd1 Rxd1 62. b4 Kg3 63. a3 h2 64. c4 h1=Q 65. c5 Rc2 66. Kb6 Rd7 67. c6 Qxc6+ 68. Ka5 Ra7# 0-1
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "80"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "r3kbnr/pp1npbp1/2pq4/3p2Pp/3P3P/8/PPP2P2/RNBQKBNR w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Nf3 e6 11. Bh3 Ne7 12. Nc3 Ng6 13. Ne2 Be7 14. O-O O-O 15. Ng3 Rae8 16. Nxh5 e5 17. Ng3 Be6 18. Bxe6+ Qxe6 19. h5 Nf4 20. Nh2 Qh3 21. Qf3 Bxg5 22. Bxf4 exf4 23. Nh1 Qf5 24. Qg4 Qxg4+ 25. Nxg4 Re2 26. f3 Rxc2 27. Rf2 Rc4 28. Rd1 Re8 29. Rg2 Bf6 30. Nxf6+ Nxf6 31. h6 Re7 32. Nf2 Rc2 33. Nd3 Rxg2+ 34. Kxg2 g5 35. Ne5 Kh7 36. b4 Kxh6 37. a4 Nd7 38. Ng4+ Kg6 39. Rh1 Re2+ 40. Kf1 Rd2 41. Rh6+ Kf7 42. Rh7+ Ke6 43. Rh6+ Ke7 44. Rh7+ Ke8 45. Rh8+ Nf8 46. Ne5 Rxd4 47. Ng6 Kf7 48. Nxf8 Rxb4 49. Nd7 Ke7 50. Nc5 Kd6 51. Nd3 Rxa4 52. Rg8 a5 53. Rxg5 Ra1+ 54. Ke2 a4 55. Rg7 Rb1 56. Rg6+ Kc7 57. Rg8 b5 58. Kd2 Rf1 59. Ke2 Rh1 60. Kd2 a3 61. Ra8 a2 62. Nc1 Rh2+ 63. Kc3 Rf2 64. Rxa2 Rxf3+ 65. Kd4 Re3 66. Nd3 Re4+ 67. Kc3 Kb6 68. Rf2 c5 69. Nxf4 b4+ 70. Kc2 Kc6 71. Nd3 Kb5 72. Rf5 Kc4 73. Ne5+ Kb5 74. Nd3 Rd4 75. Nf4 Kc4 76. Kc1 b3 77. Rf8 Re4 78. Kd2 Rd4+ 79. Kc1 Re4 80. Kd2 d4 81. Nd3 Rh4 82. Nb2+ Kd5 83. Rd8+ Kc6 84. Rc8+ Kb5 85. Rb8+ Kc6 86. Rc8+ Kd5 87. Rd8+ Kc6 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "81"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r4rk1/pp1nnppp/2p1b3/b7/3P1B2/P1N2N1P/1P3PP1/R3KB1R w KQ - 0 10"]
+[SetUp "1"]
+
+10. Bd3 Nd5 11. Bd2 Rfe8 12. O-O Nxc3 13. bxc3 Nb6 14. Rfb1 Bc4 15. Bf1 Bxf1 16. Kxf1 Re7 17. a4 Nc4 18. Rb3 Rae8 19. Bf4 f6 20. Nd2 Nb6 21. Bd6 Re2 22. Nf3 Rc2 23. Bb4 Bxb4 24. Rxb4 Ree2 25. Kg1 Rxf2 26. Ne1 Ra2 27. Rxa2 Rxa2 28. Nd3 Rxa4 29. Rb3 Ra1+ 30. Kf2 Ra2+ 31. Kf3 Rc2 32. Nc5 h5 33. Nxb7 Nc4 34. Ke4 Rxg2 35. Rb4 Nb6 36. c4 Re2+ 37. Kd3 Rh2 38. Na5 Rxh3+ 39. Ke4 Rh4+ 40. Kd3 Rh1 41. Nxc6 h4 42. c5 h3 43. cxb6 axb6 44. Rb2 h2 45. Rd2 Rc1 46. Rxh2 Rxc6 47. d5 Rd6 48. Kd4 Kf7 49. Rc2 g5 50. Rc7+ Ke8 51. Ke4 Kd8 52. Rf7 Kc8 53. Kd4 Kd8 54. Ke4 Ke8 55. Rc7 Kf8 56. Kd4 g4 57. Ke4 g3 58. Rc8+ Kf7 59. Rc7+ Ke8 60. Rg7 b5 61. Rxg3 Rb6 62. Kd4 b4 63. Kc5 Rb7 64. Kc6 Ra7 65. d6 Ra6+ 66. Kc7 Ra7+ 67. Kc8 Ra8+ 68. Kc7 Ra7+ 69. Kc6 Ra6+ 70. Kc7 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "82"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "r4rk1/pp1nnppp/2p1b3/b7/3P1B2/P1N2N1P/1P3PP1/R3KB1R w KQ - 0 10"]
+[SetUp "1"]
+
+10. Bd3 Nd5 11. Bd2 Rfe8 12. O-O Nxc3 13. bxc3 Nb6 14. Rfb1 Bc4 15. Bf1 Bxf1 16. Kxf1 Re7 17. Rb3 Nc4 18. a4 Rae8 19. Bf4 f6 20. Nd2 Nb6 21. Be3 Nd5 22. Rc1 Nxe3+ 23. fxe3 Bd8 24. Nc4 b6 25. Ke2 Bc7 26. Kd3 h5 27. Rf1 Kf7 28. Rbb1 h4 29. Rf3 Kg6 30. Nd2 f5 31. Rbf1 Bg3 32. Nc4 Rf8 33. Nd2 Rfe8 34. Nc4 Rf8 35. Nd2 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "83"]
+[White "neurochess"]
+[Black "small"]
+[Result "1-0"]
+[FEN "rnb1k2r/ppp5/3q1n2/3p1pp1/3P3p/2P1PN1P/PP1N1KP1/R2Q1B1R w kq - 0 10"]
+[SetUp "1"]
+
+10. Kg1 Nc6 11. Nxg5 Bd7 12. Qe1 Ne4 13. Ngxe4 fxe4 14. c4 O-O-O 15. cxd5 Qxd5 16. Bc4 Qg5 17. Nxe4 Qh6 18. Nc5 Rhe8 19. Qd2 Rxe3 20. Rf1 Be8 21. Rf3 Nxd4 22. Rxe3 Nf3+ 23. gxf3 Qg5+ 24. Kf1 Rxd2 25. Rxe8+ Rd8 26. Be6+ Kb8 27. Nd7+ Ka8 28. Rxd8+ Qxd8 29. Rg1 a5 30. Rg8 Qxg8 31. Bxg8 Ka7 32. f4 a4 33. f5 a3 34. bxa3 Ka6 35. f6 Kb5 36. f7 Kc6 37. f8=Q Kxd7 38. Qc5 b6 39. Qd5+ Ke7 40. Qe6+ Kd8 41. Bf7 c6 42. Qd6+ Kc8 43. Qxc6+ Kd8 44. Qd6+ Kc8 45. Bd5 b5 46. Qe7 b4 47. axb4 Kb8 48. Qb7# 1-0
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "84"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "rnb1k2r/ppp5/3q1n2/3p1pp1/3P3p/2P1PN1P/PP1N1KP1/R2Q1B1R w kq - 0 10"]
+[SetUp "1"]
+
+10. Kg1 Nc6 11. Nxg5 Bd7 12. Qe1 Ne4 13. Ngxe4 fxe4 14. c4 O-O-O 15. cxd5 Qxd5 16. Bc4 Qg5 17. Nxe4 Qh6 18. Nc5 Rhe8 19. Rd1 Rxe3 20. Qf2 Rf8 21. Qd2 Qg5 22. Be6 Nb8 23. Re1 Rxe1+ 24. Qxe1 Qf4 25. Qe5 Qxe5 26. dxe5 Bxe6 27. Nxe6 Re8 28. Nd4 Rxe5 29. Nf3 Re2 30. Nxh4 Rxb2 31. Kh2 Rxa2 32. Nf5 b5 33. h4 Nd7 34. h5 Nf6 35. h6 Ng4+ 36. Kg3 Nxh6 37. Rxh6 b4 38. Rh1 a5 39. Kf3 b3 40. g4 b2 41. Rb1 Ra3+ 42. Ne3 Rb3 43. g5 Kd7 44. g6 Ke6 45. Ke4 a4 46. Nc4 Rb4 47. Kd3 Kf6 48. Kc3 Rb3+ 49. Kc2 Kxg6 50. Rxb2 Rxb2+ 51. Kxb2 Kf5 52. Ka3 Ke4 53. Kxa4 c6 54. Kb4 c5+ 55. Kxc5 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "85"]
+[White "neurochess"]
+[Black "small"]
+[Result "0-1"]
+[FEN "r1b1kb1r/ppqn1ppp/2pp1n2/4p3/2PP4/4P2P/PP1B1PP1/RN1QKBNR w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Nc3 g6 11. Nf3 Bg7 12. Be2 O-O 13. O-O Re8 14. Qc2 a5 15. Rfd1 e4 16. Nh2 h5 17. Be1 Nf8 18. Rab1 N8h7 19. b4 axb4 20. Rxb4 Bf8 21. d5 Qe7 22. a4 c5 23. Rb3 Bg7 24. Rdb1 Ng5 25. Ra3 Nd7 26. a5 Ne5 27. Kh1 Nd3 28. Bxd3 exd3 29. Qd1 Bf5 30. Nf1 d2 31. Bxd2 Bxb1 32. Qxb1 Ne4 33. Nxe4 Qxe4 34. Qb3 Reb8 35. Kg1 b6 36. a6 Ra7 37. Be1 Qe8 38. Qb5 Rba8 39. Nd2 Qc8 40. Ne4 Rxa6 41. Nxd6 Rxa3 42. Nxc8 Rxc8 43. Kf1 Ra1 44. Ke2 Rca8 45. d6 R8a2+ 46. Kf3 Bf6 47. d7 Rxe1 48. Qxb6 Rd1 49. Qxf6 Rxd7 50. g4 Rdd2 51. Kg3 hxg4 52. hxg4 Rxf2 53. Qxf2 Rxf2 54. Kxf2 Kg7 55. Kf3 Kf6 56. Ke4 Ke6 57. g5 f6 58. Kf4 fxg5+ 59. Kxg5 Kf7 60. Kg4 Kf6 61. Kf4 g5+ 62. Kg4 Kg6 63. e4 Kf6 64. Kh5 Ke5 65. Kxg5 Kxe4 66. Kg4 Kd4 67. Kf3 Kxc4 68. Ke2 Kc3 69. Kd1 Kb2 70. Ke1 c4 71. Kd2 c3+ 72. Ke3 c2 73. Kf4 c1=Q+ 74. Ke5 Kc3 75. Kf6 Kd4 76. Ke6 Qf4 77. Kd7 Kd5 78. Ke7 Qf5 79. Kd8 Kd6 80. Ke8 Qf3 81. Kd8 Qf8# 0-1
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "86"]
+[White "small"]
+[Black "neurochess"]
+[Result "1-0"]
+[FEN "r1b1kb1r/ppqn1ppp/2pp1n2/4p3/2PP4/4P2P/PP1B1PP1/RN1QKBNR w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Nc3 g6 11. Nf3 Bg7 12. Be2 O-O 13. O-O Re8 14. Qc2 a5 15. Rfd1 exd4 16. exd4 Nf8 17. Bd3 Bd7 18. Rac1 Ne6 19. Be3 d5 20. cxd5 cxd5 21. Ne5 Bc6 22. Nb5 Qe7 23. Nxc6 bxc6 24. Qxc6 Red8 25. b3 h5 26. Re1 a4 27. bxa4 Rxa4 28. Nc7 Ra3 29. Nxe6 Qxe6 30. Qxe6 fxe6 31. Bxg6 Rxa2 32. Rc6 Rda8 33. Rxe6 Ra1 34. Rxa1 Rxa1+ 35. Kh2 h4 36. Bg5 Nd7 37. Re8+ Nf8 38. Bxh4 Bxd4 39. Bh5 Kg7 40. Re7+ Kh6 41. g4 Ra7 42. Rxa7 Bxa7 43. Bf7 d4 44. Bc4 Ng6 45. Bg3 Kg5 46. Bd3 Nf4 47. Bf5 Bb8 48. h4+ Kf6 49. Be4 Be5 50. g5+ Ke6 51. Bxf4 Bxf4+ 52. Kh3 Ke5 53. Bd3 Bxg5 54. hxg5 Ke6 55. Kg4 Kf7 56. g6+ Ke6 57. Kg5 Kd5 58. g7 Kc6 59. g8=Q Kc5 60. Qc4+ Kd6 61. Kf6 Kd7 62. Qc5 Kd8 63. Bf5 d3 64. Qc8# 1-0
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "87"]
+[White "neurochess"]
+[Black "small"]
+[Result "1-0"]
+[FEN "r1bq1rk1/1p1n1ppp/2pp1n2/p1b1p3/2B1P3/P1NP1N2/1PP2PPP/R1BQ1RK1 w - - 0 10"]
+[SetUp "1"]
+
+10. Ba2 Re8 11. Ng5 Re7 12. Kh1 h6 13. f4 exf4 14. Nh3 g5 15. Nxf4 gxf4 16. Bxf4 Bd4 17. Bxh6 Nf8 18. Ne2 Bxb2 19. Rb1 Ng4 20. Bg5 Bg7 21. h3 Be6 22. Bxe6 Nxe6 23. Bxe7 Qxe7 24. hxg4 Qh4+ 25. Kg1 Nd4 26. Nf4 Be5 27. c3 Ne6 28. Qd2 Nxf4 29. Rxf4 Qh6 30. g5 Qxg5 31. Rf2 Qxd2 32. Rxd2 Bxc3 33. Rc2 Bd4+ 34. Kf1 Ra7 35. a4 Kf8 36. Rc4 c5 37. Ke2 Ke7 38. Rcc1 Kd7 39. Rf1 f6 40. Rh1 Kc6 41. Rh7 Bc3 42. Rf7 Bb4 43. Rh1 Ra8 44. Rhh7 Rb8 45. Rc7+ Kb6 46. Rcd7 Kc6 47. g4 b5 48. axb5+ Kxb5 49. Rxd6 Bc3 50. Rh1 Ka4 51. Rc1 Bd4 52. Rxd4+ cxd4 53. Ra1+ Kb4 54. Rb1+ Kc3 55. Rxb8 a4 56. Ra8 Kb4 57. Kd2 a3 58. Kc2 a2 59. Rxa2 Kc5 60. Ra6 Kb4 61. Rxf6 Kc5 62. g5 Kb4 63. g6 Kc5 64. g7 Kb4 65. g8=Q Kb5 66. Qc4+ Ka5 67. Ra6# 1-0
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "88"]
+[White "small"]
+[Black "neurochess"]
+[Result "1-0"]
+[FEN "r1bq1rk1/1p1n1ppp/2pp1n2/p1b1p3/2B1P3/P1NP1N2/1PP2PPP/R1BQ1RK1 w - - 0 10"]
+[SetUp "1"]
+
+10. Ba2 Re8 11. Ng5 Re7 12. Kh1 h6 13. f4 exf4 14. Nh3 g5 15. Nxf4 gxf4 16. Bxf4 Bd4 17. Bxh6 Nf8 18. Ne2 Bxb2 19. Rb1 Ng4 20. Bg5 Bg7 21. h3 Be6 22. Bxe6 Nxe6 23. Bxe7 Qxe7 24. hxg4 Qh4+ 25. Kg1 Nd4 26. c3 Be5 27. Nf4 b5 28. Qd2 Ne6 29. d4 Nxf4 30. Rxf4 Bxf4 31. Qxf4 Re8 32. Rf1 Qh7 33. Qxd6 Qxe4 34. Qf6 Qg6 35. Qxg6+ fxg6 36. Rf6 Re1+ 37. Kf2 Ra1 38. Rxg6+ Kf7 39. Rxc6 Rxa3 40. g5 a4 41. d5 Ra2+ 42. Kf3 Rd2 43. g6+ Kg7 44. Ke4 a3 45. Ra6 a2 46. g4 Kh6 47. Ke5 Kg7 48. Ke6 Kxg6 49. d6 Re2+ 50. Kd7 Rc2 51. Ke7 Re2+ 52. Kd8 Rc2 53. d7+ Kg5 54. Ke7 Re2+ 55. Kd6 Rd2+ 56. Kc7 b4 57. cxb4 Rc2+ 58. Kb6 Rd2 59. Rxa2 Rxd7 60. b5 Kxg4 61. Kc6 Rd1 62. b6 Rc1+ 63. Kb7 Kf5 64. Ka7 Rb1 65. b7 Ke4 66. b8=Q Rxb8 67. Kxb8 Kd5 68. Kc7 Ke4 69. Kd6 Kd4 70. Ra4+ Ke3 71. Ke5 Kd3 72. Re4 Kc3 73. Rd4 Kc2 74. Ke4 Kc3 75. Ke3 Kc2 76. Rc4+ Kb3 77. Kd3 Kb2 78. Rb4+ Ka3 79. Kc3 Ka2 80. Ra4+ Kb1 81. Ra6 Kc1 82. Ra1# 1-0
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "89"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r2qk2r/ppp2ppp/3bpn2/3p1b2/3P4/2NPPN2/PP3PPP/R1BQ1RK1 w kq - 0 10"]
+[SetUp "1"]
+
+10. Re1 Bg4 11. e4 Be7 12. h3 Bxf3 13. Qxf3 O-O 14. Be3 c6 15. Rac1 a5 16. Rc2 a4 17. a3 h6 18. Qg3 Kh7 19. Qf3 Kg8 20. Qg3 Kh7 21. Qf3 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "90"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "r2qk2r/ppp2ppp/3bpn2/3p1b2/3P4/2NPPN2/PP3PPP/R1BQ1RK1 w kq - 0 10"]
+[SetUp "1"]
+
+10. Re1 Bg4 11. e4 Be7 12. h3 Bxf3 13. Qxf3 O-O 14. Be3 c6 15. Rac1 a5 16. Rc2 a4 17. a3 h6 18. Qg3 Kh7 19. Qf3 Kg8 20. Qg3 Kh7 21. Qf3 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "91"]
+[White "neurochess"]
+[Black "small"]
+[Result "1-0"]
+[FEN "r1bq1rk1/pppp1ppp/2n2n2/4p3/4P3/2P2N2/PPP1BPPP/R1BQK2R w KQ - 0 10"]
+[SetUp "1"]
+
+10. Bg5 h6 11. Bh4 d6 12. Nd2 Qe7 13. f3 Nd8 14. Nf1 Ne6 15. Ne3 Nf4 16. Qd2 g5 17. Bf2 Be6 18. h4 g4 19. h5 d5 20. Bh4 dxe4 21. fxe4 Rfd8 22. Bd3 Rd7 23. O-O-O Rad8 24. Qf2 Rxd3 25. cxd3 Rxd3 26. g3 Nxe4 27. Qc2 Rxd1+ 28. Rxd1 Ng5 29. gxf4 exf4 30. Ng2 f3 31. Ne3 Qc5 32. Qd3 Qe5 33. Nf1 Ne4 34. Qe3 Qxh5 35. Rd8+ Kg7 36. Qd4+ f6 37. Qxe4 Qe5 38. Qxe5 fxe5 39. Bg3 Kf6 40. Rh8 Kg7 41. Bxe5+ Kg6 42. Rf8 Bf7 43. Bxc7 h5 44. Bg3 Bxa2 45. Bh4 Kg7 46. Rf4 Bf7 47. Ng3 Bg6 48. Kd2 Be8 49. Ke3 Bg6 50. Rd4 Be8 51. Rd6 a5 52. Nf5+ Kf7 53. Rf6+ Kg8 54. Kf4 f2 55. Bxf2 g3 56. Bxg3 h4 57. Bxh4 Bd7 58. Ne7+ Kg7 59. Ke5 a4 60. Bg5 a3 61. Bh6+ Kh7 62. bxa3 Be8 63. Bf8 Bg6 64. Rxg6 b6 65. Rh6# 1-0
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "92"]
+[White "small"]
+[Black "neurochess"]
+[Result "1-0"]
+[FEN "r1bq1rk1/pppp1ppp/2n2n2/4p3/4P3/2P2N2/PPP1BPPP/R1BQK2R w KQ - 0 10"]
+[SetUp "1"]
+
+10. Bg5 h6 11. Bh4 d6 12. Nd2 Qe7 13. f3 Nd8 14. Nf1 Ne6 15. Ne3 Nf4 16. Qd2 g5 17. Bf2 Be6 18. h4 g4 19. O-O-O Kh7 20. h5 Rg8 21. Bh4 g3 22. Bd3 Rg5 23. Bxg5 hxg5 24. Qe1 g4 25. Qxg3 Rg8 26. Qf2 g3 27. Qd2 Nd7 28. Kb1 Nc5 29. Bc4 Bxc4 30. Nxc4 Nce6 31. Ne3 Qg5 32. h6 a5 33. c4 b6 34. Nf5 Qf6 35. a3 Qg5 36. Rh4 Qd8 37. Rdh1 Rg5 38. Ng7 Rg6 39. Ka2 Nd4 40. Rxf4 Qg5 41. Nh5 exf4 42. Qxd4 Rxh6 43. Nf6+ Qxf6 44. Qxf6 Rxh1 45. Qxf7+ Kh8 46. Qxf4 Kg7 47. Qxg3+ Kf7 48. Qf4+ Ke7 49. Qg5+ Kd7 50. Qf5+ Kd8 51. g4 Ke7 52. g5 Rg1 53. g6 Kd8 54. Qf7 Kc8 55. g7 Kb7 56. g8=Q Rxg8 57. Qxg8 a4 58. f4 b5 59. cxb5 d5 60. Qxd5+ c6 61. Qxc6+ Kb8 62. Qd7 Ka8 63. b6 Kb8 64. Qc7+ Ka8 65. Qc8# 1-0
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "93"]
+[White "neurochess"]
+[Black "small"]
+[Result "0-1"]
+[FEN "r1b1kb1r/pp3ppp/2n1pq2/2p5/2P5/2P2N2/P2P1PPP/R1BQKB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Bd3 Bd6 11. Be4 O-O 12. O-O e5 13. d3 h6 14. Rb1 Rb8 15. Re1 Bd7 16. h3 b6 17. Rb2 Rbe8 18. Rbe2 Qd8 19. d4 cxd4 20. cxd4 exd4 21. Nxd4 Nxd4 22. Qxd4 Bc5 23. Qc3 Qh4 24. Bb2 Qg5 25. Bc1 Qh4 26. Bb2 Qg5 27. h4 Qg4 28. Bf5 Bxf2+ 29. Rxf2 Rxe1+ 30. Qxe1 Bxf5 31. Qe5 Be4 32. Qf4 Qxf4 33. Rxf4 Re8 34. Rg4 Bg6 35. Kf2 h5 36. Rd4 Rc8 37. a4 f6 38. Ba3 Bf7 39. c5 bxc5 40. Rd7 a6 41. Rd6 c4 42. Rxa6 c3 43. a5 Rc4 44. g3 Ra4 45. Bc1 Ra2+ 46. Kf3 Ra1 47. Bf4 Bd5+ 48. Kf2 c2 49. Rd6 Rxa5 50. Rd8+ Kh7 51. Rc8 Be4 52. Rc4 Bd3 53. Rc3 Bf5 54. Rc7 Rd5 55. Rc4 Rd1 56. Rc5 Kg6 57. Rc7 Be4 58. Ke2 Bd3+ 59. Kf3 Rf1+ 60. Kg2 Re1 61. Kf2 Ra1 62. Kf3 Rd1 63. Rc3 Bf5 64. Ke2 Rh1 65. Rc7 Be4 66. Rc5 Rg1 67. Rc7 Rd1 68. Rc5 Bd3+ 69. Kf2 Rf1+ 70. Kg2 Re1 71. Kf3 Bf5 72. Kf2 Rh1 73. Ke2 Be4 74. Rc7 Rg1 75. Rc5 Rg2+ 76. Ke3 Bf5 77. Kf3 Rg1 78. Kf2 Rb1 79. Ke2 Be4 80. Rc4 Kf5 81. Rc5+ Kg4 82. Rc4 Bf5 83. Kf2 Kh3 84. Rc5 Bd3 85. Rc3 Rd1 86. Kf3 Rf1+ 87. Ke3 c1=Q+ 88. Rxc1 Rxc1 89. Kxd3 Rg1 90. Ke4 Rxg3 91. Bxg3 Kxg3 92. Kf5 Kxh4 93. Kf4 g5+ 94. Kf5 g4 95. Ke6 g3 96. Kf5 g2 97. Ke6 Kg5 98. Kd7 h4 99. Kc6 h3 100. Kb7 h2 101. Kc6 g1=Q 102. Kb7 h1=Q+ 103. Kc7 Qc5+ 104. Kb8 Qb6+ 105. Kc8 Qhb7# 0-1
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "94"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "r1b1kb1r/pp3ppp/2n1pq2/2p5/2P5/2P2N2/P2P1PPP/R1BQKB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Bd3 Bd6 11. Be4 O-O 12. O-O e5 13. d3 h6 14. Rb1 Rb8 15. Re1 Bd7 16. h3 b6 17. Rb2 Rbe8 18. Rbe2 Qd8 19. d4 cxd4 20. cxd4 exd4 21. Nxd4 Nxd4 22. Qxd4 Bc5 23. Qc3 Qh4 24. Bb2 Qg5 25. h4 Qg4 26. Bf5 Bxf2+ 27. Rxf2 Rxe1+ 28. Qxe1 Bxf5 29. Qe5 Be4 30. Qf4 Qxf4 31. Rxf4 Re8 32. Rg4 Bg6 33. Kf2 h5 34. Rd4 Rc8 35. a4 f6 36. Ba3 Bf7 37. c5 bxc5 38. Rd7 a6 39. Rd6 c4 40. Rxa6 c3 41. Bc1 c2 42. a5 Rc5 43. Ra8+ Kh7 44. a6 Rf5+ 45. Ke3 Ra5 46. Rc8 Bg6 47. Rc6 Ra4 48. g3 Bf5 49. Kd2 Be4 50. Re6 Kg6 51. a7 Kf5 52. Re7 g5 53. Bb2 gxh4 54. gxh4 Ra6 55. Ke3 Ra4 56. Kd2 Ra2 57. Kc1 Ra6 58. Bd4 Kf4 59. Bxf6 Ra4 60. Be5+ Kf3 61. Bb2 Ke3 62. Bf6 Kf3 63. Kd2 Ra6 64. Bd4 Ra4 65. Bb2 Ra6 66. Rf7+ Kg4 67. Be5 Kxh4 68. Rf4+ Kg5 69. Rxe4 Rxa7 70. Kxc2 Kf5 71. Re1 Re7 72. Bc3 Rxe1 73. Bxe1 h4 74. Bxh4 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "95"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r1bqk1nr/1pp2ppp/p1nb4/3p4/Q7/2P2N2/PP2PPPP/RNB1KB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Bg5 f6 11. Bh4 h5 12. Bg3 Ne7 13. Nbd2 g5 14. O-O-O h4 15. Bxd6 Qxd6 16. e3 Bf5 17. Nd4 Bg6 18. Nxc6 Nxc6 19. Nf3 O-O-O 20. Bd3 Bxd3 21. Rxd3 Qe6 22. h3 Ne5 23. Nxe5 fxe5 24. Rhd1 Rhf8 25. f3 e4 26. fxe4 Qxe4 27. Qxe4 dxe4 28. Rxd8+ Rxd8 29. Rxd8+ Kxd8 30. Kc2 Kd7 31. Kb3 Kd6 32. Kc4 c5 33. a4 b6 34. b4 Kc6 35. Kb3 cxb4 36. cxb4 b5 37. axb5+ axb5 38. Kc3 Kd5 39. Kb3 Ke6 40. Kc3 Ke5 41. Kc2 Ke6 42. Kc3 Kd5 43. Kb3 Kd6 44. Kc3 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "96"]
+[White "small"]
+[Black "neurochess"]
+[Result "0-1"]
+[FEN "r1bqk1nr/1pp2ppp/p1nb4/3p4/Q7/2P2N2/PP2PPPP/RNB1KB1R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Bg5 f6 11. Bh4 h5 12. Bg3 Ne7 13. Nbd2 g5 14. O-O-O h4 15. Bxd6 Qxd6 16. e3 Bf5 17. Nd4 Bg6 18. Nxc6 Nxc6 19. Nf3 O-O-O 20. Bd3 Bxd3 21. Rxd3 Qe6 22. h3 Ne5 23. Nxe5 fxe5 24. Rhd1 Rhf8 25. f3 e4 26. fxe4 Qxe4 27. Qxe4 dxe4 28. Rxd8+ Rxd8 29. Rxd8+ Kxd8 30. Kc2 Kd7 31. Kb3 Kd6 32. Kc4 c5 33. a4 b6 34. Kb3 Kc7 35. c4 Kc6 36. Kc2 Kc7 37. a5 b5 38. cxb5 axb5 39. b4 cxb4 40. Kb3 Kb7 41. Kxb4 Ka6 42. Kc5 Kxa5 43. Kd4 b4 44. Kxe4 b3 45. Kd3 Kb4 46. e4 Ka3 47. e5 b2 48. Kc2 Ka2 49. Kd3 b1=Q+ 50. Kd4 Qb2+ 51. Kd5 Qxg2+ 52. Kd6 Qxh3 53. e6 Qf5 54. e7 Qc8 55. e8=Q Qxe8 56. Kc7 h3 57. Kd6 h2 58. Kc7 h1=Q 59. Kb6 Qhc6+ 60. Ka7 Qea8# 0-1
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "97"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "r1bqk2r/ppp1bppp/2np1n2/8/2BNP3/2N5/PPP2PPP/R1BQK2R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Nxc6 bxc6 11. O-O O-O 12. h3 Nd7 13. Be3 a5 14. f4 a4 15. Qf3 Nb6 16. Bd3 Ba6 17. Rad1 Qc8 18. b3 Bxd3 19. Rxd3 axb3 20. axb3 Nd7 21. e5 d5 22. Ne2 Nc5 23. Rdd1 Ne4 24. Nd4 Qd7 25. f5 Bc5 26. f6 g6 27. Qf4 Rfe8 28. Rfe1 g5 29. Qh2 h6 30. h4 Qg4 31. hxg5 hxg5 32. Rd3 Ra2 33. b4 Bxb4 34. Rf1 Ng3 35. e6 Rxe6 36. Nxe6 Ne2+ 37. Kh1 Ng3+ 38. Kg1 Bd6 39. Qh6 Ne2+ 40. Kh1 Ng3+ 41. Kg1 Ne2+ 42. Kh1 Ng3+ 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "98"]
+[White "small"]
+[Black "neurochess"]
+[Result "1/2-1/2"]
+[FEN "r1bqk2r/ppp1bppp/2np1n2/8/2BNP3/2N5/PPP2PPP/R1BQK2R w KQkq - 0 10"]
+[SetUp "1"]
+
+10. Nxc6 bxc6 11. O-O O-O 12. h3 Nd7 13. Be3 a5 14. f4 a4 15. Qf3 Nb6 16. Bd3 Ba6 17. Rad1 Qc8 18. b3 Bxd3 19. Rxd3 axb3 20. axb3 Nd7 21. e5 d5 22. Ne2 Nc5 23. Rdd1 Ne4 24. Nd4 Qd7 25. f5 Bc5 26. f6 g6 27. Ne2 Ng5 28. Qf4 Ne6 29. Qh6 Bxe3+ 30. Qxe3 Kh8 31. Nd4 Rg8 32. Nxe6 Qxe6 33. Rd4 g5 34. Rg4 h6 35. Re1 Rg6 36. Ra4 Re8 37. Ra7 Rxf6 38. Rxc7 Rf5 39. Qc3 Rxe5 40. Rxe5 Qxe5 41. Qxe5+ Rxe5 42. Rxc6 Kg7 43. Kf2 h5 44. b4 Re4 45. b5 Rb4 46. Rc5 Kf6 47. Rxd5 Rc4 48. Ke3 Rxc2 49. Rd2 Rc8 50. b6 Ke5 51. Rb2 Rb8 52. b7 Kd5 53. Kf3 f6 54. Rb6 Kd4 55. Rb5 Kc4 56. Rb1 Kd4 57. Rb6 Kd5 58. Rb4 Kc5 59. Rb1 Kd4 60. g4 h4 61. Rb5 Kc4 62. Rb2 Kc3 63. Rb6 Kd4 64. Rb1 Kd5 65. Ke3 Re8+ 66. Kd3 Rb8 67. Rb2 Ke5 68. Ke3 Kd5 69. Kf3 Kd4 70. Rb6 Kc5 71. Rxf6 Rxb7 72. Ke4 Rb3 73. Kf5 Rxh3 74. Kxg5 Rh1 75. Kh5 h3 76. Rf2 Kd6 77. Kh4 Ke5 78. Kg3 Ke6 79. Kh4 Ke5 80. Rf5+ Ke6 81. Rf2 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "99"]
+[White "neurochess"]
+[Black "small"]
+[Result "1/2-1/2"]
+[FEN "3r1rk1/pb1qppbp/1pn2np1/2p5/5B2/2P1PN1P/PPQNBPP1/R2R2K1 w - - 0 10"]
+[SetUp "1"]
+
+10. Nc4 Qc8 11. a4 Rxd1+ 12. Rxd1 Rd8 13. Rxd8+ Nxd8 14. Bg3 Ne6 15. Nfd2 Ng5 16. f3 Ne6 17. Nf1 Nh5 18. Bh2 Nf6 19. e4 Bh6 20. Nfe3 Bf4 21. Bxf4 Nxf4 22. Bf1 Qc7 23. Qd2 Bc6 24. b3 h5 25. h4 Ne6 26. Qe1 Nd7 27. Nd5 Qd8 28. Qd2 Kg7 29. g3 Nc7 30. Nf4 Qb8 31. Bh3 Nf8 32. Ne5 Be8 33. Nc4 Bc6 34. Kf2 Ne8 35. Nd3 Nd6 36. Qf4 Qd8 37. Nde5 Be8 38. Qd2 Nb7 39. Qxd8 Nxd8 40. Nd3 f6 41. a5 Bb5 42. axb6 axb6 43. Ndb2 Bxc4 44. Nxc4 b5 45. Nb6 e6 46. Bf1 b4 47. cxb4 cxb4 48. Ke3 g5 49. hxg5 fxg5 50. f4 gxf4+ 51. gxf4 Nb7 52. Nc4 Nc5 53. Na5 Ng6 54. e5 Ne7 55. Kd4 Nd7 56. Bh3 Kf7 57. Nb7 Nf5+ 58. Bxf5 exf5 59. Nd6+ Ke6 60. Ne8 Kf7 61. Nd6+ Ke6 62. Ne8 Kf7 1/2-1/2
+
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "100"]
+[White "small"]
+[Black "neurochess"]
+[Result "1-0"]
+[FEN "3r1rk1/pb1qppbp/1pn2np1/2p5/5B2/2P1PN1P/PPQNBPP1/R2R2K1 w - - 0 10"]
+[SetUp "1"]
+
+10. Nc4 Qc8 11. a4 Rxd1+ 12. Rxd1 Rd8 13. Rxd8+ Nxd8 14. Bg3 Ne6 15. Nfd2 Ng5 16. f3 Ne6 17. Nf1 Nh5 18. Bh2 Nf6 19. e4 Bh6 20. Nfe3 Bf4 21. Bxf4 Nxf4 22. Bf1 Qc7 23. Qd2 Bc6 24. b3 h5 25. h4 Ne6 26. Qe1 Nd7 27. Nd5 Qd8 28. Qd2 Kg7 29. g3 Nc7 30. Nf4 Qb8 31. Nxh5+ gxh5 32. Qg5+ Kh7 33. Qxh5+ Kg7 34. Qg5+ Kh7 35. Qxe7 Qf8 36. Qxf8 Nxf8 37. Nd6 f6 38. Nc8 b5 39. a5 a6 40. Kf2 Ng6 41. Bh3 Ne5 42. Ke3 Bd7 43. Bxd7 Nxd7 44. f4 Nb8 45. Ne7 Kg7 46. g4 Kf7 47. Nd5 Ne8 48. b4 cxb4 49. cxb4 Nc6 50. f5 Nd6 51. Kf4 Nc4 52. g5 fxg5+ 53. hxg5 Kg7 54. g6 Kh6 55. Nf6 N4e5 56. Ne8 Nd3+ 57. Ke3 Ndxb4 58. g7 Kh7 59. f6 Ne5 60. Kd4 Nbc6+ 61. Kc3 Kg8 62. Nc7 b4+ 63. Kb3 Nxa5+ 64. Kxb4 Nac6+ 65. Kc5 a5 66. Nd5 a4 67. Kd6 a3 68. Ne7+ Nxe7 69. fxe7 Nc4+ 70. Kc7 Kxg7 71. e8=Q a2 72. Qa4 Ne5 73. Qxa2 Kf6 74. Qf2+ Ke7 75. Qf5 Nf7 76. e5 Ke8 77. e6 Nh8 78. Qf6 Nf7 79. Qxf7# 1-0
+
