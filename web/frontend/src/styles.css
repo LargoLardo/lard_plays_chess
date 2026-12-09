@@ -322,7 +322,7 @@ a:hover { color: var(--accent-strong); text-decoration-color: currentColor; }
 .result-actions .primary { padding: 11px; font-size: 14.5px; }
 .result .link { margin-top: 12px; }
 
-.waking {
+.notice {
   position: absolute;
   left: 50%;
   bottom: 14px;

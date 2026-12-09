@@ -57,7 +57,7 @@ const PROMOTIONS = ['q', 'r', 'b', 'n']
 
 export default function BoardArea({
   engine, player, fen, orientation, squareStyles, canDrag, onDrop, onSquareClick, onPieceDrag,
-  topProps, bottomProps, evalProps, promotion, onPromote, onCancelPromotion, overlay, waking,
+  topProps, bottomProps, evalProps, promotion, onPromote, onCancelPromotion, overlay, notice,
 }) {
   return (
     <div className="stage">
@@ -103,9 +103,9 @@ export default function BoardArea({
 
           {overlay}
 
-          {waking && (
-            <div className="waking" role="status">
-              <span className="spinner" /> Waking the engine up. The first move can take up to half a minute.
+          {notice && (
+            <div className="notice" role="status">
+              <span className="spinner" /> {notice}
             </div>
           )}
         </div>

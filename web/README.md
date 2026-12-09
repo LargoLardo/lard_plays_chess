@@ -1,40 +1,49 @@
 # Play the networks
 
-A website for playing `small`, `rec2` and `plain2`. `server/` is the engine API
-(FastAPI). `frontend/` is the page (React, Vite).
+A website for playing `small`, `rec2` and `plain2`. It is a static page (React,
+Vite), and the networks run in the visitor's browser: on the GPU through WebGPU
+when the browser has it, otherwise on the CPU with WebAssembly. Nothing runs on
+a server.
+
+## How it works
+
+- `scripts/export_onnx.py` (in the repository root) converts each network to ONNX,
+  with 16-bit weights, and checks it against PyTorch.
+- [onnxruntime-web](https://onnxruntime.ai/docs/tutorials/web/) runs the network.
+- `frontend/src/engine/` is the search, ported from `neurochess/mcts.py` with the
+  same settings (batches of 32, no tree reuse), in a Web Worker. Given the same
+  positions it visits the same nodes as the Python search and picks the same moves.
+- A visitor downloads the runtime (7 MB compressed) and each network they play
+  (10 to 29 MB) once. After that, the browser's cache keeps them.
+
+On an M4 Pro the looped network searches about 2,000 positions a second on the GPU
+and 400 to 500 on the CPU.
 
 ## Running it locally
 
-The 16-bit weights must be in `weights/fp16` (see the main README).
-
 ```sh
-uv pip install --python .venv/bin/python fastapi uvicorn
-(cd web/frontend && npm install && npm run build)
-.venv/bin/python web/server/app.py --static web/frontend/dist
+cd web/frontend
+npm install
+npm run dev
 ```
 
-Then open http://127.0.0.1:8000. While working on the page, run `npm run dev` in
-`web/frontend` instead; it sends `/api` to the server on port 8000.
+Before starting, `npm run dev` and `npm run build` download any network missing
+from `public/models` and check it against `models.json`. To use networks you
+exported yourself instead:
 
-## The API
-
-Each request carries the whole game, so the server keeps no state.
-
-- `GET /api/health` gives the device and the engines.
-- `POST /api/move` with `{"engine": "rec2", "moves": ["e2e4", "c7c5"], "movetime": 1}`
-  gives the engine's move, its evaluation, its expected line and the moves it
-  weighed. Thinking time is capped at 4 s.
+```sh
+python scripts/export_onnx.py --weights-dir weights/fp16 --out web/frontend/public/models
+```
 
 ## Putting it online
 
-`server/modal_app.py` deploys to [Modal](https://modal.com) on 4 CPU cores. If
-`web/frontend/dist` exists, the site is served from the same address:
+`npm run build` writes the site to `web/frontend/dist`. Any static host works. It
+must send these two headers, which let the CPU fallback use more than one thread:
 
-```sh
-modal deploy web/server/modal_app.py
+```
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Embedder-Policy: require-corp
 ```
 
-The server shuts down after five idle minutes, so the first move after a quiet
-spell takes longer while it starts. To host the page somewhere else instead, such
-as Vercel, build it with `VITE_API_BASE_URL` set to the Modal address and set
-`ALLOWED_ORIGINS` on the server to the page's address.
+`frontend/vercel.json` sets them on [Vercel](https://vercel.com). Make a project
+with `web/frontend` as its root directory, or run `npx vercel` in that directory.

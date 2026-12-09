@@ -5,6 +5,7 @@ export const ENGINES = [
     id: 'small',
     name: 'Small',
     code: 'small',
+    download: '29 MB',
     blocks: 8,
     loops: 1,
     weights: '14.5M',
@@ -16,6 +17,7 @@ export const ENGINES = [
     id: 'rec2',
     name: 'Looped',
     code: 'rec2',
+    download: '11 MB',
     blocks: 2,
     loops: 4,
     weights: '5.1M',
@@ -28,6 +30,7 @@ export const ENGINES = [
     id: 'plain2',
     name: 'Plain',
     code: 'plain2',
+    download: '10 MB',
     blocks: 2,
     loops: 1,
     weights: '5.0M',
@@ -40,3 +43,6 @@ export const ENGINES = [
 export const engineById = (id) => ENGINES.find((engine) => engine.id === id) || ENGINES[0]
 
 export const THINKING_TIMES = [0.1, 0.5, 1, 2, 4]
+
+// Where a network runs: onnxruntime-web's WebGPU backend, or WebAssembly on the CPU.
+export const deviceName = (backend) => (backend === 'webgpu' ? 'GPU' : 'CPU')

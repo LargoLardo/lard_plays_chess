@@ -1,0 +1,14 @@
+{
+  "small": {
+    "bytes": 29448237,
+    "sha256": "71f86278cafb70ea9f7422e865d86bd457bd6ecf181daefdb195ceeac461dc71"
+  },
+  "rec2": {
+    "bytes": 10566874,
+    "sha256": "5002c15811a62bb6bd57c5a59f49c6b84e8e870357e50f12a534169616e64a0b"
+  },
+  "plain2": {
+    "bytes": 10121024,
+    "sha256": "16cc7370d51a986606b493738a6c8c543f9370dd480f7acb72f9873482be58fe"
+  }
+}

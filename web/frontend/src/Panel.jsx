@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 import Glyph from './Glyph.jsx'
 import Icon from './Icon.jsx'
-import { ENGINES, THINKING_TIMES } from './engines.js'
+import { deviceName, ENGINES, THINKING_TIMES } from './engines.js'
 
 function Segmented({ label, value, options, onChange }) {
   return (
@@ -19,8 +19,25 @@ function Segmented({ label, value, options, onChange }) {
   )
 }
 
-export function Setup({ settings, setSettings, onStart, health }) {
+// What the setup panel says about the chosen network, which runs in this browser.
+function deviceNote(engine, status) {
+  switch (status.phase) {
+    case 'ready':
+      return `${engine.name} is loaded and thinks on your ${deviceName(status.backend)}.`
+    case 'downloading':
+      return `Downloading ${engine.name}${status.total ? `: ${Math.floor((100 * status.loaded) / status.total)}%.` : '…'} It runs on your device, so this only happens once.`
+    case 'starting':
+      return `Starting ${engine.name} on your device…`
+    case 'error':
+      return `${engine.name} couldn't start. ${status.message || ''} You can still press Play to try again.`
+    default:
+      return `${engine.name} runs on your device: a ${engine.download} download the first time, then it thinks on your GPU, or your CPU if the browser has no WebGPU.`
+  }
+}
+
+export function Setup({ settings, setSettings, onStart, status }) {
   const set = (key) => (value) => setSettings((current) => ({ ...current, [key]: value }))
+  const chosen = ENGINES.find((engine) => engine.id === settings.engine) || ENGINES[0]
   return (
     <div className="panel-body setup">
       <div className="intro">
@@ -62,13 +79,7 @@ export function Setup({ settings, setSettings, onStart, health }) {
         options={[{ value: 'w', label: 'White' }, { value: 'random', label: 'Random' }, { value: 'b', label: 'Black' }]} />
 
       <button className="primary" onClick={onStart}>Play</button>
-      {health !== 'ready' && (
-        <p className="field-note center">
-          {health === 'offline'
-            ? "The engine server isn't answering right now. You can still start; it will keep trying."
-            : 'The engine sleeps when nobody is playing, so its first move can take about 20 s.'}
-        </p>
-      )}
+      <p className="field-note center">{deviceNote(chosen, status)}</p>
     </div>
   )
 }
@@ -129,6 +140,7 @@ function EngineView({ analysis, player, show, onToggle, engine }) {
           {analysis && (
             <span className="cap">
               {analysis.sims.toLocaleString()} positions searched in {analysis.seconds.toFixed(1)} s
+              {analysis.backend && ` on your ${deviceName(analysis.backend)}`}
             </span>
           )}
         </div>

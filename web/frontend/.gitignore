@@ -1,2 +1,4 @@
 node_modules/
 dist/
+# Downloaded by scripts/fetch-models.mjs, or made by scripts/export_onnx.py.
+public/models/

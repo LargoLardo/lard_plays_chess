@@ -3,8 +3,8 @@ import { Chess } from 'chess.js'
 import BoardArea from './BoardArea.jsx'
 import Icon from './Icon.jsx'
 import { InGame, Setup } from './Panel.jsx'
-import { health as checkHealth, requestMove } from './api.js'
-import { engineById } from './engines.js'
+import { loadEngine, requestMove, useEngineStatus } from './engine/client.js'
+import { deviceName, engineById } from './engines.js'
 import { kingSquare, material, outcome, pgn, replay, uciToMove } from './chess.js'
 
 const LICHESS_BOT = 'https://lichess.org/@/RecurrentLardo'
@@ -45,6 +45,22 @@ function restoreGame() {
 
 const DEFAULT_SETTINGS = { engine: 'rec2', movetime: 1, color: 'w' }
 
+// The top bar's summary of the current network's state.
+function enginePill(status) {
+  switch (status.phase) {
+    case 'downloading':
+      return { tone: 'checking', text: status.total ? `Downloading ${Math.floor((100 * status.loaded) / status.total)}%` : 'Downloading' }
+    case 'starting':
+      return { tone: 'checking', text: 'Starting up' }
+    case 'ready':
+      return { tone: 'ready', text: `On your ${deviceName(status.backend)}` }
+    case 'error':
+      return { tone: 'offline', text: 'Engine failed' }
+    default:
+      return { tone: 'idle', text: 'Runs on your device' }
+  }
+}
+
 function resultText(over, player, engine) {
   if (!over) return null
   if (over.winner == null) return { title: 'Draw', detail: `By ${over.reason}.`, tone: 'draw' }
@@ -63,7 +79,7 @@ export default function App() {
   const [thinking, setThinking] = useState(false)
   const [elapsed, setElapsed] = useState(0)
   const [error, setError] = useState(null)
-  const [health, setHealth] = useState('checking')
+  const statuses = useEngineStatus()
   const [selected, setSelected] = useState(null)
   const [promotion, setPromotion] = useState(null)
   const [showEval, setShowEval] = useState(() => stored('showEval', true))
@@ -82,24 +98,12 @@ export default function App() {
   useEffect(() => store('showEval', showEval), [showEval])
   useEffect(() => store('game', game), [game])
 
-  // Is the engine server up? On a cold start this first call is what wakes it.
-  useEffect(() => {
-    let cancelled = false
-    let timer
-    const attempt = (delay) => {
-      checkHealth()
-        .then(() => !cancelled && setHealth('ready'))
-        .catch(() => {
-          if (cancelled) return
-          setHealth('offline')
-          timer = setTimeout(() => attempt(Math.min(delay * 2, 60)), delay * 1000)
-        })
-    }
-    attempt(5)
-    return () => { cancelled = true; clearTimeout(timer) }
-  }, [])
+  // The networks run in this browser. Fetch the one the visitor will most likely
+  // play as soon as the page opens, so its first move doesn't wait for the download.
+  useEffect(() => { loadEngine(engineById(game ? game.engine : settings.engine).id) }, [])
 
   const engine = engineById(game ? game.engine : settings.engine)
+  const engineStatus = statuses[engine.id] || { phase: 'idle' }
   const player = game ? game.player : settings.color === 'b' ? 'b' : 'w'
   const plies = game ? game.plies : []
   const last = plies.length - 1
@@ -123,7 +127,6 @@ export default function App() {
     try {
       const reply = await requestMove(current.engine, current.plies.map((p) => p.uci), current.movetime)
       if (token !== requestRef.current) return
-      setHealth('ready')
       setGame((g) => {
         if (!g || g.id !== current.id || g.plies.length !== current.plies.length) return g
         const board = replay(g.plies)
@@ -326,9 +329,20 @@ export default function App() {
     }
   }
 
+  // While the network for this game is still on its way, say so on the board.
+  let notice = null
+  if (thinking && engineStatus.phase === 'downloading') {
+    const pct = engineStatus.total ? `: ${Math.floor((100 * engineStatus.loaded) / engineStatus.total)}%` : '…'
+    notice = `Downloading ${engine.name}${pct}`
+  } else if (thinking && engineStatus.phase === 'starting') {
+    notice = `Starting ${engine.name} on your device…`
+  }
+  const pill = enginePill(engineStatus)
+
   let status
   if (!game) status = null
   else if (result) status = { tone: result.tone, text: `${result.title}. ${result.detail}` }
+  else if (thinking && notice) status = { tone: 'busy', text: `Loading ${engine.name}…` }
   else if (thinking) status = { tone: 'busy', text: `${engine.name} is thinking…` }
   else if (error) status = null
   else if (!atLive) status = { tone: 'idle', text: `Looking at move ${Math.floor(cursor / 2) + 1}. Press → to go forward.` }
@@ -352,7 +366,6 @@ export default function App() {
     </div>
   )
 
-  const waking = thinking && elapsed > (game?.movetime ?? 1) + 4
 
   return (
     <div className="app">
@@ -362,9 +375,10 @@ export default function App() {
           <span>Recurrent<em>Lardo</em></span>
         </div>
         <div className="topbar-right">
-          <span className={`pill pill-${health}`} title="Engine server">
+          <span className={`pill pill-${pill.tone}`}
+            title={`${engine.name} runs in your browser, on the GPU with WebGPU, or on the CPU otherwise.`}>
             <span className="dot" />
-            {health === 'ready' ? 'Engine ready' : health === 'offline' ? 'Engine offline' : 'Waking up'}
+            {pill.text}
           </span>
           <button className="icon-btn" onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
             aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`}>
@@ -391,7 +405,7 @@ export default function App() {
           onPromote={(type) => { const { from, to } = promotion; setPromotion(null); play(from, to, type) }}
           onCancelPromotion={() => setPromotion(null)}
           overlay={overlay}
-          waking={waking}
+          notice={notice}
         />
 
         <aside className="panel">
@@ -416,7 +430,7 @@ export default function App() {
               onRetry={() => { pendingRef.current = null; setError(null) }}
             />
           ) : (
-            <Setup settings={settings} setSettings={setSettings} onStart={() => startGame()} health={health} />
+            <Setup settings={settings} setSettings={setSettings} onStart={() => startGame()} status={engineStatus} />
           )}
         </aside>
       </main>
