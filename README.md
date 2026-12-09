@@ -1,4 +1,11 @@
-# lard_plays_chess
+<h1 align="center">lard_plays_chess</h1>
+
+<p align="center">
+  <a href="https://github.com/LargoLardo/lard_plays_chess/actions/workflows/tests.yml"><img alt="tests" src="https://img.shields.io/github/actions/workflow/status/LargoLardo/lard_plays_chess/tests.yml?branch=main&label=tests&logo=github"></a>
+  <img alt="python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-orange?logo=python&logoColor=white">
+  <a href="https://lichess.org/@/RecurrentLardo"><img alt="lichess rapid" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Flichess.org%2Fapi%2Fuser%2FRecurrentLardo&query=%24.perfs.rapid.rating&label=lichess%20rapid&logo=lichess&logoColor=white&color=brightgreen"></a>
+  <a href="https://lichess.org/@/RecurrentLardo"><img alt="games played" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Flichess.org%2Fapi%2Fuser%2FRecurrentLardo&query=%24.count.all&label=games%20played&logo=lichess&logoColor=white&color=blue"></a>
+</p>
 
 Can a chess network be just as strong with fewer weights, if it reuses them?
 
