@@ -359,7 +359,7 @@ export default function App() {
       <header className="topbar">
         <div className="wordmark">
           <img src="/favicon.svg" alt="" width="26" height="26" />
-          <span>lard plays <em>chess</em></span>
+          <span>Recurrent<em>Lardo</em></span>
         </div>
         <div className="topbar-right">
           <span className={`pill pill-${health}`} title="Engine server">

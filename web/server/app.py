@@ -35,7 +35,7 @@ def create_app(weights_dir: str | Path, device: str | None = None,
         torch.set_num_threads(int(threads))
 
     engines = Engines(weights_dir, device)
-    app = FastAPI(title="lard_plays_chess", docs_url=None, redoc_url=None)
+    app = FastAPI(title="RecurrentLardo", docs_url=None, redoc_url=None)
     app.add_middleware(CORSMiddleware, allow_origins=os.getenv("ALLOWED_ORIGINS", "*").split(","),
                        allow_methods=["GET", "POST"], allow_headers=["Content-Type"])
 

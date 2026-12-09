@@ -50,7 +50,7 @@ export function kingSquare(game, color) {
 
 export function pgn(plies, player, engineName, result) {
   const game = replay(plies)
-  game.setHeader('Event', 'lard plays chess')
+  game.setHeader('Event', 'RecurrentLardo')
   game.setHeader('Site', typeof location === 'undefined' ? '' : location.origin)
   game.setHeader('Date', new Date().toISOString().slice(0, 10).replaceAll('-', '.'))
   game.setHeader('White', player === 'w' ? 'You' : engineName)

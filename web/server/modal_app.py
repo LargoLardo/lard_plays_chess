@@ -34,7 +34,7 @@ if SITE.is_dir():
 for name in WEIGHTS:
     image = image.add_local_file(ROOT / "weights" / "fp16" / name, f"/weights/{name}")
 
-app = modal.App("lard-plays-chess")
+app = modal.App("recurrent-lardo")
 
 
 @app.function(

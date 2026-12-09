@@ -1,4 +1,4 @@
-<h1 align="center">lard_plays_chess</h1>
+<h1 align="center">RecurrentLardo</h1>
 
 <p align="center">
   <a href="https://github.com/LargoLardo/lard_plays_chess/actions/workflows/tests.yml"><img alt="tests" src="https://img.shields.io/github/actions/workflow/status/LargoLardo/lard_plays_chess/tests.yml?branch=main&label=tests&logo=github"></a>
