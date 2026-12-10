@@ -15,8 +15,8 @@ times, so it does the same amount of work per position with a fraction of the we
 This repo tests that idea on [neurochess](https://github.com/evanzyang91/neurochess),
 Evan Yang's transformer chess engine.
 
-The short answer: looping makes a small network much stronger, but not as strong as a big
-one, and it doesn't make it any faster.
+The short answer: looping makes a small network's evaluation much stronger, but not as strong as a big
+one, and it doesn't make it any faster, meaning a plain small network of the same size will catch up in overall move strength by being faster.
 
 ## Result
 
