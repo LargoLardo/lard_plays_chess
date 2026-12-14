@@ -28,29 +28,13 @@ from the Lichess evaluation database):
   `small`, with a third of the weights.
 - `plain2`: the same 2 blocks, run once.
 
-Each box is one pass through a block. Within a network, boxes with the same letter are the
-same block, with the same weights.
+Each box below is one pass through a block. The number says which block, so boxes with the
+same number share their weights.
 
-```mermaid
-flowchart TB
-  subgraph small["small · 14.5M weights"]
-    direction LR
-    s0([board]) --> s1[1] --> s2[2] --> s3[3] --> s4[4] --> s5[5] --> s6[6] --> s7[7] --> s8[8] --> s9([move + eval])
-  end
-  subgraph rec2["rec2 · 5.1M weights"]
-    direction LR
-    r0([board]) --> r1[A] --> r2[B] --> r3[A] --> r4[B] --> r5[A] --> r6[B] --> r7[A] --> r8[B] --> r9([move + eval])
-  end
-  subgraph plain2["plain2 · 5.0M weights"]
-    direction LR
-    p0([board]) --> p1[A] --> p2[B] --> p9([move + eval])
-  end
-  small ~~~ rec2 ~~~ plain2
-  classDef a fill:#f2b84b,stroke:#b07d12,color:#1d1a14
-  classDef b fill:#5b8def,stroke:#2f5fc0,color:#ffffff
-  class r1,r3,r5,r7,p1 a
-  class r2,r4,r6,r8,p2 b
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/networks-dark.svg">
+  <img alt="small runs eight different blocks, numbered 1 to 8. rec2 runs blocks 1 and 2 four times over: the same eight passes with a third of the weights. plain2 runs blocks 1 and 2 once." src="docs/diagrams/networks-light.svg">
+</picture>
 
 Each played `small` for 400 games: 200 openings, each played with both colours. The last
 two columns give Elo against `small`, with 95% intervals.
@@ -92,6 +76,25 @@ Each run has its own folder in `runs/`, in this order:
 
 `runs/pl`, `runs/params`, `runs/full`, `runs/followup`, `runs/time1s` and `runs/ckpt` each have a plan,
 written before any of their games were played, and the games themselves.
+
+## Inside the engine
+
+neurochess follows Lc0's transformer design: one token per square, attention between all
+64 squares, and a policy head that scores each move by matching its from-square to its
+to-square. This is `rec2`. `small` and `plain2` differ only in their blocks, as above.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/rec2-dark.svg">
+  <img alt="Inside rec2: the board, seen from the side to move, becomes one token per square. The tokens go through block 1 and block 2 four times; before each loop after the first, the state is normalised and the board is added back in. A policy head gives 4,288 move odds and a value head an evaluation. Each block is attention with 8 heads, steered by smolgen, then a feed-forward layer, each with a skip connection." src="docs/diagrams/rec2-light.svg">
+</picture>
+
+To pick a move, the engine searches a tree of positions, asking the network about 32 of them
+at a time:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/search-dark.svg">
+  <img alt="The search: select 32 positions not yet in the tree, evaluate them with the network in one batch, pass each evaluation back up its path with the sign flipped at every move, and repeat. When the time is up, play the move searched the most." src="docs/diagrams/search-light.svg">
+</picture>
 
 ## Running it
 
