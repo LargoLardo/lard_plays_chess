@@ -28,6 +28,30 @@ from the Lichess evaluation database):
   `small`, with a third of the weights.
 - `plain2`: the same 2 blocks, run once.
 
+Each box is one pass through a block. Within a network, boxes with the same letter are the
+same block, with the same weights.
+
+```mermaid
+flowchart TB
+  subgraph small["small · 14.5M weights"]
+    direction LR
+    s0([board]) --> s1[1] --> s2[2] --> s3[3] --> s4[4] --> s5[5] --> s6[6] --> s7[7] --> s8[8] --> s9([move + eval])
+  end
+  subgraph rec2["rec2 · 5.1M weights"]
+    direction LR
+    r0([board]) --> r1[A] --> r2[B] --> r3[A] --> r4[B] --> r5[A] --> r6[B] --> r7[A] --> r8[B] --> r9([move + eval])
+  end
+  subgraph plain2["plain2 · 5.0M weights"]
+    direction LR
+    p0([board]) --> p1[A] --> p2[B] --> p9([move + eval])
+  end
+  small ~~~ rec2 ~~~ plain2
+  classDef a fill:#f2b84b,stroke:#b07d12,color:#1d1a14
+  classDef b fill:#5b8def,stroke:#2f5fc0,color:#ffffff
+  class r1,r3,r5,r7,p1 a
+  class r2,r4,r6,r8,p2 b
+```
+
 Each played `small` for 400 games: 200 openings, each played with both colours. The last
 two columns give Elo against `small`, with 95% intervals.
 

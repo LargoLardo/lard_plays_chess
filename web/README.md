@@ -7,6 +7,23 @@ a server.
 
 ## How it works
 
+```mermaid
+flowchart LR
+  subgraph build["Vercel, on every push"]
+    direction TB
+    repo["this repo<br/>page and search code"] --> npm["npm run build"]
+    release["fp16-weights release<br/>web-*.onnx networks"] --> npm
+  end
+  subgraph browser["The visitor's browser"]
+    direction TB
+    page["page"] -- "position, thinking time" --> search["search (MCTS)<br/>in a Web Worker"]
+    search -- "batches of 32 positions" --> net["network<br/>GPU via WebGPU,<br/>or CPU via WebAssembly"]
+    net -- "move odds, evaluations" --> search
+    search -- "move, evaluation, expected line" --> page
+  end
+  build -- "static files,<br/>downloaded once, then cached" --> browser
+```
+
 - `scripts/export_onnx.py` (in the repository root) converts each network to ONNX,
   with 16-bit weights, and checks it against PyTorch.
 - [onnxruntime-web](https://onnxruntime.ai/docs/tutorials/web/) runs the network.
