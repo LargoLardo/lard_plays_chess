@@ -28,9 +28,6 @@ from the Lichess evaluation database):
   `small`, with a third of the weights.
 - `plain2`: the same 2 blocks, run once.
 
-Each box below is one pass through a block. The number says which block, so boxes with the
-same number share their weights.
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/networks-dark.svg">
   <img alt="small runs eight different blocks, numbered 1 to 8. rec2 runs blocks 1 and 2 four times over: the same eight passes with a third of the weights. plain2 runs blocks 1 and 2 once." src="docs/diagrams/networks-light.svg">
@@ -88,13 +85,7 @@ to-square. This is `rec2`. `small` and `plain2` differ only in their blocks, as 
   <img alt="Inside rec2: the board, seen from the side to move, becomes one token per square. The tokens go through block 1 and block 2 four times; before each loop after the first, the state is normalised and the board is added back in. A policy head gives 4,288 move odds and a value head an evaluation. Each block is attention with 8 heads, steered by smolgen, then a feed-forward layer, each with a skip connection." src="docs/diagrams/rec2-light.svg">
 </picture>
 
-To pick a move, the engine searches a tree of positions, asking the network about 32 of them
-at a time:
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/search-dark.svg">
-  <img alt="The search: select 32 positions not yet in the tree, evaluate them with the network in one batch, pass each evaluation back up its path with the sign flipped at every move, and repeat. When the time is up, play the move searched the most." src="docs/diagrams/search-light.svg">
-</picture>
+To pick a move, the engine searches a tree of positions using Monte-Carlo Tree Search and evaluates them in batches of 32.
 
 ## Running it
 
